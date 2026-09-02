@@ -1,0 +1,18 @@
+{
+  "id": "",
+  "trigger": "",
+  "purpose": "",
+  "technique": "none|css-native|svg-canvas-webgl|generated-video",
+  "start_state": "",
+  "end_state": "",
+  "anchors": [],
+  "duration_ms": 0,
+  "easing": "",
+  "interrupt_behavior": "",
+  "loop": false,
+  "reduced_motion": "",
+  "poster_frame": "",
+  "background_strategy": "",
+  "performance_budget": [],
+  "verification": []
+}

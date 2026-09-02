@@ -1,0 +1,6 @@
+interface:
+  display_name: "Design Direction Explorer"
+  short_description: "Seeded, materially different visual directions before implementation."
+  default_prompt: "Explore several genuinely different visual directions with external entropy and the deterministic matrix, then select the strongest one."
+policy:
+  allow_implicit_invocation: false

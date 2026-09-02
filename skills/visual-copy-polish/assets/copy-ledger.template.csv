@@ -1,0 +1,4 @@
+id,location,current_text,role,protected,source_of_truth,problem,proposed_text,status,notes
+copy-001,hero heading,,persuasive,false,,,,pending,
+copy-002,primary CTA,,navigational,false,,,,pending,
+copy-003,legal disclaimer,,fixed,true,,,,pending,

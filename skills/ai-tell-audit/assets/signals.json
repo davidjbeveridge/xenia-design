@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "source_extensions": [".css", ".scss", ".sass", ".less", ".html", ".htm", ".js", ".jsx", ".mjs", ".cjs", ".ts", ".tsx", ".vue", ".svelte", ".astro", ".mdx"],
+  "exclude_directories": [".git", ".hg", ".svn", "node_modules", "dist", "build", "coverage", ".next", ".nuxt", ".svelte-kit", ".output", "vendor", "target"],
+  "signals": [
+    {
+      "id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "pattern": "(?:linear|radial|conic)-gradient\\s*\\("
+    },
+    {
+      "id": "backdrop-blur",
+      "category": "surface",
+      "severity": "medium",
+      "description": "Backdrop blur or glass treatment; verify contrast, performance, and purpose.",
+      "pattern": "(?:backdrop-filter|-webkit-backdrop-filter)\\s*:[^;]*(?:blur|saturate)"
+    },
+    {
+      "id": "large-blur",
+      "category": "surface",
+      "severity": "low",
+      "description": "Large blur often supports ambient blobs or glow; inspect the rendered result.",
+      "pattern": "(?:filter\\s*:[^;]*blur\\s*\\((?:[3-9]\\d|\\d{3,})px|blur-(?:2xl|3xl))"
+    },
+    {
+      "id": "glow-shadow",
+      "category": "surface",
+      "severity": "medium",
+      "description": "Broad colored shadow or glow; retain only when it is a deliberate signature treatment.",
+      "pattern": "(?:box-shadow|text-shadow)\\s*:[^;]*(?:rgba?\\([^)]*(?:0\\.[3-9]|1\\)|#[0-9a-fA-F]{6,8})[^;]*(?:2[4-9]|[3-9]\\d|\\d{3,})px)"
+    },
+    {
+      "id": "extreme-radius",
+      "category": "component-anatomy",
+      "severity": "low",
+      "description": "Very large radius or full rounding; inspect for indiscriminate pills and soft cards.",
+      "pattern": "(?:border-radius\\s*:\\s*(?:9999|[4-9]\\d|\\d{3,})px|rounded-(?:full|3xl|\\[9999px\\]))"
+    },
+    {
+      "id": "transition-all",
+      "category": "motion",
+      "severity": "low",
+      "description": "Transitioning all properties is imprecise and can create ambient motion or performance problems.",
+      "pattern": "(?:transition\\s*:\\s*all\\b|transition-all\\b)"
+    },
+    {
+      "id": "infinite-animation",
+      "category": "motion",
+      "severity": "medium",
+      "description": "Infinite animation; verify that persistent movement communicates something useful.",
+      "pattern": "(?:animation\\s*:[^;]*\\binfinite\\b|animate-(?:spin|pulse|bounce|ping)\\b)"
+    },
+    {
+      "id": "sparkle-decoration",
+      "category": "decoration",
+      "severity": "medium",
+      "description": "Sparkle/star decoration is a common generic AI-product motif.",
+      "pattern": "(?:✨|✦|✧|sparkles?|stars?-(?:icon|outline)|lucide-sparkles|Sparkles)"
+    },
+    {
+      "id": "ambient-blob-language",
+      "category": "decoration",
+      "severity": "low",
+      "description": "Ambient blob/orb/glow naming; inspect whether decorative forms are doing real work.",
+      "pattern": "(?:ambient[-_ ]?(?:blob|orb|glow)|gradient[-_ ]?(?:blob|orb)|floating[-_ ]?(?:blob|orb))"
+    },
+    {
+      "id": "generic-ai-marketing-copy",
+      "category": "copy",
+      "severity": "medium",
+      "description": "Interchangeable AI-product marketing phrase.",
+      "pattern": "\\b(?:unlock|unleash|supercharge|elevate|reimagine|revolutionize|transform)\\s+(?:your|the|how|what|every|business|workflow|potential|possibilities)\\b"
+    },
+    {
+      "id": "future-now-copy",
+      "category": "copy",
+      "severity": "medium",
+      "description": "Generic futurist claim that usually lacks product evidence.",
+      "pattern": "\\b(?:the future of|future is here|experience the future|next generation of|next-gen)\\b"
+    },
+    {
+      "id": "vague-quality-copy",
+      "category": "copy",
+      "severity": "low",
+      "description": "Vague quality adjective; replace with a verifiable product fact when possible.",
+      "pattern": "\\b(?:seamless(?:ly)?|effortless(?:ly)?|powerful|cutting-edge|world-class|game-changing|next-level|best-in-class)\\b"
+    },
+    {
+      "id": "ai-powered-label",
+      "category": "copy",
+      "severity": "low",
+      "description": "AI-powered label without a named capability may be empty positioning.",
+      "pattern": "\\bAI[- ]powered\\b"
+    },
+    {
+      "id": "generic-cta",
+      "category": "copy",
+      "severity": "low",
+      "description": "Generic CTA; inspect whether it tells the user what will happen.",
+      "pattern": ">\\s*(?:Get started|Learn more|Explore more|Discover more|Try now)\\s*<"
+    }
+  ],
+  "cluster_rules": [
+    {
+      "id": "synthetic-saas-surface",
+      "description": "Gradient/glass/glow/full-radius styling appears together.",
+      "requires_any": ["gradient-declaration", "backdrop-blur", "glow-shadow", "extreme-radius"],
+      "minimum_distinct": 3,
+      "severity": "high"
+    },
+    {
+      "id": "ambient-decoration-stack",
+      "description": "Persistent motion and decorative sparkles/blobs appear together.",
+      "requires_any": ["sparkle-decoration", "ambient-blob-language", "infinite-animation", "large-blur"],
+      "minimum_distinct": 3,
+      "severity": "medium"
+    },
+    {
+      "id": "generic-ai-voice",
+      "description": "Multiple families of interchangeable AI-product copy appear together.",
+      "requires_any": ["generic-ai-marketing-copy", "future-now-copy", "vague-quality-copy", "ai-powered-label", "generic-cta"],
+      "minimum_distinct": 3,
+      "severity": "high"
+    }
+  ],
+  "aggregate_rules": [
+    {
+      "id": "container-vocabulary-saturation",
+      "category": "component-anatomy",
+      "severity": "medium",
+      "description": "Heavy card/tile/panel vocabulary can indicate container-first composition.",
+      "pattern": "\\b(?:card|tile|panel)(?:s|[-_A-Z][A-Za-z0-9_-]*)?\\b",
+      "minimum_matches": 18
+    },
+    {
+      "id": "badge-pill-saturation",
+      "category": "component-anatomy",
+      "severity": "medium",
+      "description": "Heavy badge/chip/pill vocabulary can indicate ornamental metadata everywhere.",
+      "pattern": "\\b(?:badge|chip|pill)(?:s|[-_A-Z][A-Za-z0-9_-]*)?\\b",
+      "minimum_matches": 12
+    }
+  ]
+}

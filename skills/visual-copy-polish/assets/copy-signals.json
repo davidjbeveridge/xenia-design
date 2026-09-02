@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "extensions": [".txt", ".md", ".mdx", ".html", ".htm", ".json", ".js", ".jsx", ".ts", ".tsx", ".vue", ".svelte", ".astro"],
+  "exclude_directories": [".git", "node_modules", "dist", "build", "coverage", ".next", ".nuxt", ".svelte-kit", ".output", "vendor", "target"],
+  "phrase_signals": [
+    {
+      "id": "vague-quality-claim",
+      "severity": "medium",
+      "description": "Vague quality claim; replace with mechanism or evidence.",
+      "pattern": "\\b(?:seamless(?:ly)?|effortless(?:ly)?|powerful|cutting-edge|world-class|best-in-class|game-changing|next-level|robust|innovative)\\b"
+    },
+    {
+      "id": "generic-transformation-claim",
+      "severity": "medium",
+      "description": "Generic transformation language that is usually interchangeable.",
+      "pattern": "\\b(?:unlock|unleash|supercharge|elevate|reimagine|revolutionize|transform)\\b"
+    },
+    {
+      "id": "generic-future-claim",
+      "severity": "medium",
+      "description": "Generic futurist positioning; name the actual change instead.",
+      "pattern": "\\b(?:the future of|future is here|experience the future|next generation|next-gen)\\b"
+    },
+    {
+      "id": "generic-ai-label",
+      "severity": "low",
+      "description": "AI label without a concrete capability or mechanism.",
+      "pattern": "\\b(?:AI[- ]powered|powered by AI|intelligent platform|smart solution)\\b"
+    },
+    {
+      "id": "filler-introduction",
+      "severity": "low",
+      "description": "Filler opening that delays the useful statement.",
+      "pattern": "^(?:Welcome to|Introducing|Say hello to|Meet the|In today's fast-paced world)\\b"
+    },
+    {
+      "id": "false-ease-risk",
+      "severity": "medium",
+      "description": "Ease claim may conceal setup, risk, or complexity; verify it.",
+      "pattern": "\\b(?:in seconds|with one click|zero effort|no expertise required|set it and forget it)\\b"
+    },
+    {
+      "id": "hype-punctuation",
+      "severity": "low",
+      "description": "Repeated exclamation marks usually add noise rather than meaning.",
+      "pattern": "!{2,}"
+    },
+    {
+      "id": "ornamental-ellipsis",
+      "severity": "low",
+      "description": "Ellipsis can create vague or artificial suspense in UI copy.",
+      "pattern": "(?:\\.{3}|…)"
+    }
+  ],
+  "weak_ctas": ["get started", "learn more", "click here", "explore", "discover", "submit", "continue", "try now", "read more"],
+  "generic_headings": ["everything you need", "how it works", "why choose us", "built for you", "designed for success", "the smarter way", "one platform, endless possibilities"]
+}

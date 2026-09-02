@@ -1,0 +1,131 @@
+{
+  "composition": [
+    "asymmetric editorial spread",
+    "continuous spatial canvas",
+    "precision instrument panel",
+    "layered field guide",
+    "cinematic stage with one focal object",
+    "typographic poster system",
+    "workbench with tools arranged by task",
+    "archive index with progressive disclosure",
+    "radial navigation around a central state",
+    "long-form visual score",
+    "map-like topology",
+    "open list-and-rail composition"
+  ],
+  "geometry": [
+    "strict rectilinear grid",
+    "offset modular grid",
+    "radial geometry",
+    "cut-paper planes",
+    "skeletal lines and joints",
+    "soft continuous contours",
+    "architectural bays",
+    "irregular measured fragments"
+  ],
+  "material": [
+    "uncoated paper and ink",
+    "machined aluminum and rubber",
+    "frosted resin and embedded light",
+    "linen and stitched notation",
+    "smoked glass and hard reflections",
+    "slate and chalk",
+    "wireframe and phosphor pixels",
+    "porcelain and graphite",
+    "raw timber and brass gauges",
+    "flat printed spot color"
+  ],
+  "typography": [
+    "technical grotesk with tabular numerals",
+    "humanist sans with quiet warmth",
+    "high-contrast editorial serif",
+    "monospaced notation with restrained display type",
+    "compressed industrial display with plain body text",
+    "bookish serif with utilitarian labels",
+    "geometric sans with extreme scale contrast",
+    "neutral system type used with unusually disciplined hierarchy"
+  ],
+  "color_strategy": [
+    "near-monochrome with one signal color",
+    "mineral neutrals with reflected color",
+    "two deliberately dissonant spot colors",
+    "high-key paper whites and ink blacks",
+    "low-key charcoal with luminous data",
+    "material-derived earth and metal tones",
+    "faded print palette with sharp annotations",
+    "environmental light shifting across neutral surfaces"
+  ],
+  "image_language": [
+    "macro material textures",
+    "scientific plates and annotations",
+    "documentary photography",
+    "isolated product renders",
+    "cut-and-pasted editorial collage",
+    "cinematic environmental scenes",
+    "diagrammatic line art",
+    "no imagery; typography and data carry the surface"
+  ],
+  "interaction_model": [
+    "direct manipulation",
+    "progressive reveal",
+    "scrub through states",
+    "assemble pieces into a whole",
+    "navigate a spatial map",
+    "tune parameters like an instrument",
+    "compare before and after",
+    "annotate and layer evidence",
+    "focus mode that removes everything nonessential"
+  ],
+  "motion": [
+    "fast mechanical snap",
+    "slow weighted glide",
+    "hinge and fold",
+    "spring then settle",
+    "subtle pulse only at live state",
+    "depth parallax tied to navigation",
+    "generated physical transition between keyframes",
+    "nearly static; state changes are immediate"
+  ],
+  "density": [
+    "sparse and focal",
+    "balanced with generous breathing room",
+    "information-dense but rigorously aligned",
+    "progressive disclosure from calm to dense"
+  ],
+  "tension": [
+    "ceremonial and workmanlike",
+    "soft and precise",
+    "playful and severe",
+    "ancient and computational",
+    "domestic and industrial",
+    "quiet and electric",
+    "fragile and authoritative",
+    "handmade and exact",
+    "spacious and information-rich",
+    "familiar and slightly unsettling"
+  ],
+  "signature_move": [
+    "one object changes material to reflect state",
+    "navigation behaves like an annotated map",
+    "content assembles into a single larger diagram",
+    "a continuous scale replaces separate cards",
+    "the primary action physically reconfigures the composition",
+    "type becomes the dominant visual asset",
+    "one rail carries context across every section",
+    "detail is revealed through focus rather than added containers",
+    "a restrained live signal marks changing data",
+    "sections transition through a shared environmental light"
+  ],
+  "risk": [
+    "metaphor may obscure familiar controls",
+    "material effects may become decorative noise",
+    "asymmetry may weaken reading order",
+    "dense information may collapse poorly on small screens",
+    "generated assets may dominate the product story",
+    "motion may interfere with task speed",
+    "typographic personality may reduce legibility",
+    "novel navigation may require excessive explanation",
+    "minimalism may hide necessary context",
+    "the tension may read as inconsistency rather than intent"
+  ]
+}

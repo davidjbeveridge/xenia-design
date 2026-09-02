@@ -1,0 +1,62 @@
+{
+  "name": "visual-design-skills",
+  "version": "1.0.0",
+  "description": "A modular deterministic-first visual design workflow with one automatic director and independently callable techniques.",
+  "primary_skill": "visual-design-director",
+  "agent_skills_standard": true,
+  "generic_utilities": [
+    "creative-seeds",
+    "web-visual-proof"
+  ],
+  "skills": [
+    "visual-design-director",
+    "creative-seeds",
+    "design-direction-explorer",
+    "design-brief-forge",
+    "visual-critic-loop",
+    "image-design-enrichment",
+    "motion-design-enrichment",
+    "design-subtraction",
+    "ai-tell-audit",
+    "visual-copy-polish",
+    "web-visual-proof",
+    "production-design-gate"
+  ],
+  "dependencies": {
+    "visual-design-director": [
+      "creative-seeds",
+      "design-direction-explorer",
+      "design-brief-forge",
+      "visual-critic-loop",
+      "image-design-enrichment",
+      "motion-design-enrichment",
+      "design-subtraction",
+      "ai-tell-audit",
+      "visual-copy-polish",
+      "web-visual-proof",
+      "production-design-gate"
+    ],
+    "design-direction-explorer": [
+      "creative-seeds"
+    ],
+    "visual-critic-loop": [
+      "web-visual-proof"
+    ],
+    "design-subtraction": [
+      "web-visual-proof"
+    ],
+    "ai-tell-audit": [
+      "web-visual-proof"
+    ],
+    "visual-copy-polish": [
+      "web-visual-proof"
+    ],
+    "production-design-gate": [
+      "web-visual-proof"
+    ]
+  },
+  "implicit_invocation": {
+    "visual-design-director": true,
+    "leaf_skills": false
+  }
+}
