@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xenia Design Experience Lab"
+  short_description: "Explore and preserve strong rendered design experiments"
+  default_prompt: "Use $xenia-experience-lab to compare meaningful experience variables and archive the strongest exact rendered version with reproducibility evidence."
+policy:
+  allow_implicit_invocation: false

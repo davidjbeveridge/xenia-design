@@ -1,0 +1,4714 @@
+{
+  "schema_version": 1,
+  "kind": "xenia-web-proof-inspection",
+  "requested_url": "http://127.0.0.1:8766",
+  "generated_at": "2026-09-12T03:35:44.942Z",
+  "thresholds": {
+    "minimum_font_px": 12,
+    "minimum_contrast": 4.5,
+    "max_evidence": 50
+  },
+  "reports": [
+    {
+      "name": "user",
+      "theme": "light",
+      "url": "http://127.0.0.1:8766/",
+      "title": "Xenia — Make something that stays with people.",
+      "viewport": {
+        "width": 1096,
+        "height": 1035
+      },
+      "document": {
+        "width": 1096,
+        "height": 7132,
+        "horizontal_overflow_px": 0
+      },
+      "counts": {
+        "dom_elements": 499,
+        "visible_elements": 449,
+        "text_elements": 135,
+        "images": 1,
+        "interactive": 54,
+        "horizontal_overflow_elements": 0,
+        "clipped_text": 0,
+        "tiny_text": 47,
+        "low_contrast_text": 0,
+        "missing_alt": 0,
+        "unnamed_interactive": 0,
+        "gradients": 4,
+        "backdrop_filters": 50,
+        "shadows": 3,
+        "fixed_or_sticky": 3,
+        "animated": 0,
+        "transitioned": 0,
+        "large_radius": 10,
+        "pill_like": 8,
+        "vocabulary": {
+          "card": 0,
+          "panel": 1,
+          "tile": 0,
+          "badge": 0,
+          "chip": 0,
+          "pill": 0
+        }
+      },
+      "evidence": {
+        "horizontal_overflow_elements": [],
+        "clipped_text": [],
+        "tiny_text": [
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > p.eyebrow:nth-of-type(1)",
+            "tag": "p",
+            "text": "A COLONY OF CREATIVE POSSIBILITIES",
+            "rect": {
+              "x": 71.2,
+              "y": 285.1,
+              "width": 953.5,
+              "height": 17
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-foot:nth-of-type(4) > p",
+            "tag": "p",
+            "text": "Creative direction for your AI agent. Unusual ideas. Coherent worlds. Work that works.",
+            "rect": {
+              "x": 71.2,
+              "y": 966.9,
+              "width": 246.9,
+              "height": 34.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-foot:nth-of-type(4) > span",
+            "tag": "span",
+            "text": "01 — THE LIVING IDEA",
+            "rect": {
+              "x": 913.9,
+              "y": 987.1,
+              "width": 110.9,
+              "height": 13.9
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > p.eyebrow",
+            "tag": "p",
+            "text": "FOR THE IDEA YOU HAVEN'T QUITE MADE YET",
+            "rect": {
+              "x": 71.2,
+              "y": 1150,
+              "width": 953.5,
+              "height": 17
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2) > span:nth-of-type(1)",
+            "tag": "span",
+            "text": "For founders with something to say.",
+            "rect": {
+              "x": 71.2,
+              "y": 1648.7,
+              "width": 176.2,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2) > span:nth-of-type(2)",
+            "tag": "span",
+            "text": "For designers chasing a feeling.",
+            "rect": {
+              "x": 471.1,
+              "y": 1648.7,
+              "width": 155.3,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2) > span:nth-of-type(3)",
+            "tag": "span",
+            "text": "For makers who refuse the default.",
+            "rect": {
+              "x": 850.2,
+              "y": 1648.7,
+              "width": 174.6,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen > figcaption",
+            "tag": "figcaption",
+            "text": "XENIA / SOFT CORAL, STRONG IDEA An artistic interpretation, not a biological simulation.",
+            "rect": {
+              "x": 71.2,
+              "y": 2531.9,
+              "width": 427.5,
+              "height": 32.4
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen > figcaption > span",
+            "tag": "span",
+            "text": "An artistic interpretation, not a biological simulation.",
+            "rect": {
+              "x": 71.2,
+              "y": 2551.1,
+              "width": 217.5,
+              "height": 10
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > div.brand-story > p.eyebrow:nth-of-type(1)",
+            "tag": "p",
+            "text": "WHY XENIA?",
+            "rect": {
+              "x": 597.3,
+              "y": 1896.9,
+              "width": 427.5,
+              "height": 17
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.brand.section-shell:nth-of-type(3) > div.brand-story > div.brand-principles > div:nth-of-type(1) > span",
+            "tag": "span",
+            "text": "01 / PULSE",
+            "rect": {
+              "x": 597.3,
+              "y": 2436,
+              "width": 110,
+              "height": 21.4
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "section.brand.section-shell:nth-of-type(3) > div.brand-story > div.brand-principles > div:nth-of-type(2) > span",
+            "tag": "span",
+            "text": "02 / COLONY",
+            "rect": {
+              "x": 597.3,
+              "y": 2488.5,
+              "width": 110,
+              "height": 21.4
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "section.brand.section-shell:nth-of-type(3) > div.brand-story > div.brand-principles > div:nth-of-type(3) > span",
+            "tag": "span",
+            "text": "03 / GROWTH",
+            "rect": {
+              "x": 597.3,
+              "y": 2540.9,
+              "width": 110,
+              "height": 21.4
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > div.brand-story > p.source-note:nth-of-type(5)",
+            "tag": "p",
+            "text": "Inspired by real coral. Meet Xenia umbellata ↗ The colony is our design metaphor—not a claim about how AI thinks.",
+            "rect": {
+              "x": 597.3,
+              "y": 2598.3,
+              "width": 427.5,
+              "height": 34
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "main > section.brand.section-shell:nth-of-type(3) > div.brand-story > p.source-note:nth-of-type(5) > a",
+            "tag": "a",
+            "text": "Meet Xenia umbellata ↗",
+            "rect": {
+              "x": 699.1,
+              "y": 2601.3,
+              "width": 110.8,
+              "height": 11
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "main > section.lab.section-shell:nth-of-type(4) > div.section-heading:nth-of-type(1) > div > p.eyebrow",
+            "tag": "p",
+            "text": "02 — A LITTLE UNCERTAINTY. A NEW POSSIBILITY.",
+            "rect": {
+              "x": 71.2,
+              "y": 2862.3,
+              "width": 482.4,
+              "height": 17
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.lab.section-shell:nth-of-type(4) > div.reef-stage:nth-of-type(2) > div.stage-coordinate:nth-of-type(1)",
+            "tag": "div",
+            "text": "X / LIVING SYSTEM SEED 3847",
+            "rect": {
+              "x": 98.2,
+              "y": 3098.8,
+              "width": 99.3,
+              "height": 36
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "#stage-seed",
+            "tag": "span",
+            "text": "SEED 3847",
+            "rect": {
+              "x": 98.2,
+              "y": 3120.8,
+              "width": 54,
+              "height": 10
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.lab.section-shell:nth-of-type(4) > div.reef-stage:nth-of-type(2) > div.stage-caption:nth-of-type(2)",
+            "tag": "div",
+            "text": "Move gently. The colony follows your current.",
+            "rect": {
+              "x": 792.9,
+              "y": 3098.8,
+              "width": 204.9,
+              "height": 16.5
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.lab.section-shell:nth-of-type(4) > div.reef-stage:nth-of-type(2) > div.stage-controls:nth-of-type(3) > div.mode-group > button:nth-of-type(1)",
+            "tag": "button",
+            "text": "Reef",
+            "rect": {
+              "x": 96.2,
+              "y": 3683.8,
+              "width": 34,
+              "height": 34
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "section.lab.section-shell:nth-of-type(4) > div.reef-stage:nth-of-type(2) > div.stage-controls:nth-of-type(3) > div.mode-group > button:nth-of-type(2)",
+            "tag": "button",
+            "text": "Specimen",
+            "rect": {
+              "x": 158.3,
+              "y": 3683.8,
+              "width": 59.2,
+              "height": 34
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "section.lab.section-shell:nth-of-type(4) > div.reef-stage:nth-of-type(2) > div.stage-controls:nth-of-type(3) > div.mode-group > button:nth-of-type(3)",
+            "tag": "button",
+            "text": "Bloom",
+            "rect": {
+              "x": 245.4,
+              "y": 3683.8,
+              "width": 42.4,
+              "height": 34
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "#motion-toggle",
+            "tag": "button",
+            "text": "Reduced motion",
+            "rect": {
+              "x": 908.3,
+              "y": 3683.8,
+              "width": 91.4,
+              "height": 34
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "main > section.lab.section-shell:nth-of-type(4) > div.lab-console:nth-of-type(3) > div:nth-of-type(1) > label",
+            "tag": "label",
+            "text": "A repeatable accident",
+            "rect": {
+              "x": 71.2,
+              "y": 3757.8,
+              "width": 156.6,
+              "height": 16.5
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "#replay-seed",
+            "tag": "button",
+            "text": "Replay",
+            "rect": {
+              "x": 186.2,
+              "y": 3779.3,
+              "width": 41.6,
+              "height": 29
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "#sound-toggle",
+            "tag": "button",
+            "text": "Sound off ◌",
+            "rect": {
+              "x": 819.8,
+              "y": 3761,
+              "width": 100,
+              "height": 44.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "main > section.lab.section-shell:nth-of-type(4) > div.lab-console:nth-of-type(3) > div.sound-control:nth-of-type(2) > label",
+            "tag": "label",
+            "text": "Volume",
+            "rect": {
+              "x": 935.8,
+              "y": 3762.3,
+              "width": 89,
+              "height": 36.5
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "#lab-status",
+            "tag": "p",
+            "text": "Real seeded generative art. Original synthesized sound, only when you turn it on. No provider calls.",
+            "rect": {
+              "x": 71.2,
+              "y": 3833.3,
+              "width": 953.5,
+              "height": 32
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.lab.section-shell:nth-of-type(4) > p.small-note:nth-of-type(2)",
+            "tag": "p",
+            "text": "Keep up to two compositions in this page session to compare and restore. Seeds reproduce the structure; motion and pointer position can change the exact frame. Downloads preserve t",
+            "rect": {
+              "x": 71.2,
+              "y": 3900.3,
+              "width": 953.5,
+              "height": 36.3
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.bridge.section-shell:nth-of-type(5) > p.eyebrow:nth-of-type(1)",
+            "tag": "p",
+            "text": "THE SITE IS PART OF THE STORY",
+            "rect": {
+              "x": 71.2,
+              "y": 4107.6,
+              "width": 953.5,
+              "height": 17
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "main > section.skills-section.section-shell:nth-of-type(6) > div.section-heading:nth-of-type(1) > div > p.eyebrow",
+            "tag": "p",
+            "text": "03 — MEET THE COLONY",
+            "rect": {
+              "x": 71.2,
+              "y": 4664.8,
+              "width": 451.7,
+              "height": 17
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "div.atlas-root:nth-of-type(2) > div.atlas-main:nth-of-type(2) > article.atlas-feature > div.atlas-heading:nth-of-type(2) > p.atlas-index:nth-of-type(1)",
+            "tag": "p",
+            "text": "01 / XENIA",
+            "rect": {
+              "x": 100.2,
+              "y": 5020.3,
+              "width": 503.2,
+              "height": 12
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > article.atlas-feature > div.atlas-heading:nth-of-type(2) > div.atlas-stepper > span",
+            "tag": "span",
+            "text": "Explore the colony",
+            "rect": {
+              "x": 162.2,
+              "y": 5328.1,
+              "width": 91.9,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "div.atlas-root:nth-of-type(2) > div.atlas-main:nth-of-type(2) > section.atlas-demo > div.atlas-demo-head > span.atlas-demo-label:nth-of-type(1)",
+            "tag": "span",
+            "text": "TRY THE IDEA",
+            "rect": {
+              "x": 103.8,
+              "y": 5566.1,
+              "width": 80.1,
+              "height": 16.5
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "div.atlas-root:nth-of-type(2) > div.atlas-main:nth-of-type(2) > section.atlas-demo > div.atlas-demo-head > span.atlas-demo-note:nth-of-type(2)",
+            "tag": "span",
+            "text": "Local illustration · no agent or provider call",
+            "rect": {
+              "x": 776.4,
+              "y": 5565.3,
+              "width": 215.8,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > details.atlas-depth > div.atlas-copy-grid > section:nth-of-type(1) > h4",
+            "tag": "h4",
+            "text": "The problem it solves",
+            "rect": {
+              "x": 94.2,
+              "y": 5852.9,
+              "width": 278.5,
+              "height": 12
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > details.atlas-depth > div.atlas-copy-grid > section:nth-of-type(2) > h4",
+            "tag": "h4",
+            "text": "What it makes possible",
+            "rect": {
+              "x": 408.7,
+              "y": 5852.9,
+              "width": 278.5,
+              "height": 12
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > details.atlas-depth > div.atlas-copy-grid > section:nth-of-type(3) > h4",
+            "tag": "h4",
+            "text": "How it works",
+            "rect": {
+              "x": 723.3,
+              "y": 5852.9,
+              "width": 278.5,
+              "height": 12
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > details.atlas-depth > div.atlas-copy-grid > section:nth-of-type(4) > h4",
+            "tag": "h4",
+            "text": "What you leave with",
+            "rect": {
+              "x": 94.2,
+              "y": 6066.9,
+              "width": 278.5,
+              "height": 12
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > details.atlas-depth > div.atlas-copy-grid > section:nth-of-type(5) > h4",
+            "tag": "h4",
+            "text": "When to use it",
+            "rect": {
+              "x": 408.7,
+              "y": 6066.9,
+              "width": 278.5,
+              "height": 12
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.install.section-shell:nth-of-type(7) > div:nth-of-type(1) > p.eyebrow:nth-of-type(1)",
+            "tag": "p",
+            "text": "YOUR NEXT IDEA DOESN'T HAVE TO STAY AN IDEA",
+            "rect": {
+              "x": 71.2,
+              "y": 6083.9,
+              "width": 437.9,
+              "height": 17
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.install.section-shell:nth-of-type(7) > div.install-panel:nth-of-type(2) > p.eyebrow:nth-of-type(1)",
+            "tag": "p",
+            "text": "GET XENIA INTO YOUR AGENT",
+            "rect": {
+              "x": 607.7,
+              "y": 6093.9,
+              "width": 417,
+              "height": 17
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "#copy-install",
+            "tag": "button",
+            "text": "Copy commands",
+            "rect": {
+              "x": 912.6,
+              "y": 6166.9,
+              "width": 86.1,
+              "height": 30.5
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.install.section-shell:nth-of-type(7) > div.install-panel:nth-of-type(2) > p.small-note:nth-of-type(2)",
+            "tag": "p",
+            "text": "Python 3. Repository access required while the project is private. No generation subscription is required to install the suite.",
+            "rect": {
+              "x": 607.7,
+              "y": 6347.6,
+              "width": 417,
+              "height": 36.3
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.install.section-shell:nth-of-type(7) > div.install-panel:nth-of-type(2) > p.small-note:nth-of-type(3)",
+            "tag": "p",
+            "text": "Use the image, video and music tools you already have. Xenia checks capability and cost before generation; it never silently signs you up for something else.",
+            "rect": {
+              "x": 607.7,
+              "y": 6704.5,
+              "width": 417,
+              "height": 36.3
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > footer.site-footer > p",
+            "tag": "p",
+            "text": "Distinct voices. Shared direction. Made by David Beveridge · MIT licensed.",
+            "rect": {
+              "x": 531,
+              "y": 7004,
+              "width": 198.6,
+              "height": 36.3
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > footer.site-footer > a:nth-of-type(2)",
+            "tag": "a",
+            "text": "A little more alive.",
+            "rect": {
+              "x": 931.7,
+              "y": 7013.1,
+              "width": 93.1,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          }
+        ],
+        "low_contrast_text": [],
+        "missing_alt": [],
+        "unnamed_interactive": [],
+        "gradients": [
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.water-light:nth-of-type(2)",
+            "tag": "div",
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1096,
+              "height": 1035
+            },
+            "background_image": "radial-gradient(at 75% 0%, rgba(129, 216, 219, 0.145), rgba(0, 0, 0, 0) 58%)"
+          },
+          {
+            "selector": "#living-lab",
+            "tag": "section",
+            "text": "02 — A LITTLE UNCERTAINTY. A NEW POSSIBILITY. Don't just look. Change the current. Meet a colony that never has to be the same twice. Change its form, feel its rhythm, then keep th",
+            "rect": {
+              "x": 0,
+              "y": 2747.3,
+              "width": 1096,
+              "height": 1259.3
+            },
+            "background_image": "radial-gradient(at 60% 40%, rgb(23, 53, 61), rgb(12, 25, 31) 65%)"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.lab.section-shell:nth-of-type(4) > div.reef-stage:nth-of-type(2)",
+            "tag": "div",
+            "text": "X / LIVING SYSTEM SEED 3847 Move gently. The colony follows your current. Reef Specimen Bloom Reduced motion",
+            "rect": {
+              "x": 71.2,
+              "y": 3072.8,
+              "width": 953.5,
+              "height": 660
+            },
+            "background_image": "radial-gradient(at 60% 40%, rgb(28, 53, 64), rgb(7, 21, 27) 75%)"
+          },
+          {
+            "selector": "#skills",
+            "tag": "section",
+            "text": "03 — MEET THE COLONY Find your next creative obsession. Nineteen ways to get somewhere you haven’t been. Pick a skill. Change something. See what happens. Explore Orient Invent Sha",
+            "rect": {
+              "x": 0,
+              "y": 4549.8,
+              "width": 1096,
+              "height": 1419.1
+            },
+            "background_image": "linear-gradient(rgb(12, 25, 31), rgb(23, 43, 46) 55%, rgb(12, 25, 31))"
+          }
+        ],
+        "backdrop_filters": [
+          {
+            "selector": "html",
+            "tag": "html",
+            "text": "Skip to content xenia The idea Living lab The skills Start creating ↗ A COLONY OF CREATIVE POSSIBILITIES Make something that stays with people. You can see it in your head. Let's m",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1096,
+              "height": 7132.2
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion",
+            "tag": "body",
+            "text": "Skip to content xenia The idea Living lab The skills Start creating ↗ A COLONY OF CREATIVE POSSIBILITIES Make something that stays with people. You can see it in your head. Let's m",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1096,
+              "height": 7132.2
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > a.skip-link",
+            "tag": "a",
+            "text": "Skip to content",
+            "rect": {
+              "x": 20,
+              "y": -100,
+              "width": 137.2,
+              "height": 54.4
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header",
+            "tag": "header",
+            "text": "xenia The idea Living lab The skills Start creating ↗",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1096,
+              "height": 93.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.wordmark:nth-of-type(1)",
+            "tag": "a",
+            "text": "xenia",
+            "rect": {
+              "x": 49.3,
+              "y": 28.4,
+              "width": 131,
+              "height": 36
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.wordmark:nth-of-type(1) > svg",
+            "tag": "svg",
+            "text": "",
+            "rect": {
+              "x": 49.3,
+              "y": 29.4,
+              "width": 34,
+              "height": 34
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > header.site-header > a.wordmark:nth-of-type(1) > svg > g",
+            "tag": "g",
+            "text": "",
+            "rect": {
+              "x": 51,
+              "y": 31.1,
+              "width": 30.6,
+              "height": 30.6
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "header.site-header > a.wordmark:nth-of-type(1) > svg > g > path:nth-of-type(1)",
+            "tag": "path",
+            "text": "",
+            "rect": {
+              "x": 51,
+              "y": 31.1,
+              "width": 30.6,
+              "height": 30.6
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "header.site-header > a.wordmark:nth-of-type(1) > svg > g > path:nth-of-type(2)",
+            "tag": "path",
+            "text": "",
+            "rect": {
+              "x": 55.3,
+              "y": 35.3,
+              "width": 22.1,
+              "height": 22.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.wordmark:nth-of-type(1) > span",
+            "tag": "span",
+            "text": "xenia",
+            "rect": {
+              "x": 93.3,
+              "y": 28.4,
+              "width": 87,
+              "height": 36
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > nav",
+            "tag": "nav",
+            "text": "The idea Living lab The skills",
+            "rect": {
+              "x": 445,
+              "y": 36.5,
+              "width": 226.5,
+              "height": 19.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > nav > a:nth-of-type(1)",
+            "tag": "a",
+            "text": "The idea",
+            "rect": {
+              "x": 445,
+              "y": 36.5,
+              "width": 49,
+              "height": 19.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > nav > a:nth-of-type(2)",
+            "tag": "a",
+            "text": "Living lab",
+            "rect": {
+              "x": 529,
+              "y": 36.5,
+              "width": 54.5,
+              "height": 19.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > nav > a:nth-of-type(3)",
+            "tag": "a",
+            "text": "The skills",
+            "rect": {
+              "x": 618.6,
+              "y": 36.5,
+              "width": 53,
+              "height": 19.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.nav-start:nth-of-type(2)",
+            "tag": "a",
+            "text": "Start creating ↗",
+            "rect": {
+              "x": 936.2,
+              "y": 28,
+              "width": 110.5,
+              "height": 36.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.nav-start:nth-of-type(2) > span",
+            "tag": "span",
+            "text": "↗",
+            "rect": {
+              "x": 1034.4,
+              "y": 38,
+              "width": 12.3,
+              "height": 14
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "#main",
+            "tag": "main",
+            "text": "A COLONY OF CREATIVE POSSIBILITIES Make something that stays with people. You can see it in your head. Let's make everyone else feel it. Enter the living lab ↓ Meet your creative c",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1096,
+              "height": 6912.2
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "#top",
+            "tag": "section",
+            "text": "A COLONY OF CREATIVE POSSIBILITIES Make something that stays with people. You can see it in your head. Let's make everyone else feel it. Enter the living lab ↓ Meet your creative c",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1096,
+              "height": 1035
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-world:nth-of-type(1)",
+            "tag": "div",
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1096,
+              "height": 1035
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.water-light:nth-of-type(2)",
+            "tag": "div",
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1096,
+              "height": 1035
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3)",
+            "tag": "div",
+            "text": "A COLONY OF CREATIVE POSSIBILITIES Make something that stays with people. You can see it in your head. Let's make everyone else feel it. Enter the living lab ↓ Meet your creative c",
+            "rect": {
+              "x": 0,
+              "y": 145.1,
+              "width": 1096,
+              "height": 744.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > p.eyebrow:nth-of-type(1)",
+            "tag": "p",
+            "text": "A COLONY OF CREATIVE POSSIBILITIES",
+            "rect": {
+              "x": 71.2,
+              "y": 285.1,
+              "width": 953.5,
+              "height": 17
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > p.eyebrow:nth-of-type(1) > span.live-dot",
+            "tag": "span",
+            "text": "",
+            "rect": {
+              "x": 71.2,
+              "y": 290.1,
+              "width": 6,
+              "height": 6
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "#hero-title",
+            "tag": "h1",
+            "text": "Make something that stays with people.",
+            "rect": {
+              "x": 71.2,
+              "y": 334.1,
+              "width": 900,
+              "height": 253.9
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > h1 > em",
+            "tag": "em",
+            "text": "stays",
+            "rect": {
+              "x": 220.2,
+              "y": 411.7,
+              "width": 176.7,
+              "height": 97
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > p.hero-deck:nth-of-type(2)",
+            "tag": "p",
+            "text": "You can see it in your head. Let's make everyone else feel it.",
+            "rect": {
+              "x": 71.2,
+              "y": 620,
+              "width": 953.5,
+              "height": 56.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > div.hero-actions",
+            "tag": "div",
+            "text": "Enter the living lab ↓ Meet your creative colony ↗",
+            "rect": {
+              "x": 71.2,
+              "y": 711.1,
+              "width": 953.5,
+              "height": 48.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > div.hero-actions > a.button.coral:nth-of-type(1)",
+            "tag": "a",
+            "text": "Enter the living lab ↓",
+            "rect": {
+              "x": 71.2,
+              "y": 711.1,
+              "width": 197.4,
+              "height": 48.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > div.hero-actions > a.button.coral:nth-of-type(1) > span",
+            "tag": "span",
+            "text": "↓",
+            "rect": {
+              "x": 237,
+              "y": 727.1,
+              "width": 8.7,
+              "height": 16.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > div.hero-actions > a.quiet-link:nth-of-type(2)",
+            "tag": "a",
+            "text": "Meet your creative colony ↗",
+            "rect": {
+              "x": 294.6,
+              "y": 725.6,
+              "width": 155.3,
+              "height": 19.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-foot:nth-of-type(4)",
+            "tag": "div",
+            "text": "Creative direction for your AI agent. Unusual ideas. Coherent worlds. Work that works. 01 — THE LIVING IDEA",
+            "rect": {
+              "x": 71.2,
+              "y": 966.9,
+              "width": 953.5,
+              "height": 34.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-foot:nth-of-type(4) > p",
+            "tag": "p",
+            "text": "Creative direction for your AI agent. Unusual ideas. Coherent worlds. Work that works.",
+            "rect": {
+              "x": 71.2,
+              "y": 966.9,
+              "width": 246.9,
+              "height": 34.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-foot:nth-of-type(4) > span",
+            "tag": "span",
+            "text": "01 — THE LIVING IDEA",
+            "rect": {
+              "x": 913.9,
+              "y": 987.1,
+              "width": 110.9,
+              "height": 13.9
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2)",
+            "tag": "section",
+            "text": "FOR THE IDEA YOU HAVEN'T QUITE MADE YET Not another version of everything else. You don't need more output. You need the moment when a half-formed thought becomes something you wan",
+            "rect": {
+              "x": 0,
+              "y": 1035,
+              "width": 1096,
+              "height": 746.9
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > p.eyebrow",
+            "tag": "p",
+            "text": "FOR THE IDEA YOU HAVEN'T QUITE MADE YET",
+            "rect": {
+              "x": 71.2,
+              "y": 1150,
+              "width": 953.5,
+              "height": 17
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "#desire-title",
+            "tag": "h2",
+            "text": "Not another version of everything else.",
+            "rect": {
+              "x": 71.2,
+              "y": 1205,
+              "width": 472.3,
+              "height": 344.7
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > h2 > em",
+            "tag": "em",
+            "text": "everything else.",
+            "rect": {
+              "x": 129,
+              "y": 1321.5,
+              "width": 378.2,
+              "height": 69
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-body:nth-of-type(1)",
+            "tag": "div",
+            "text": "You don't need more output. You need the moment when a half-formed thought becomes something you want to show someone. Xenia helps your agent find a point of view, make it tangible",
+            "rect": {
+              "x": 631.2,
+              "y": 1205,
+              "width": 393.6,
+              "height": 344.7
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-body:nth-of-type(1) > p:nth-of-type(1)",
+            "tag": "p",
+            "text": "You don't need more output. You need the moment when a half-formed thought becomes something you want to show someone.",
+            "rect": {
+              "x": 631.2,
+              "y": 1212,
+              "width": 393.6,
+              "height": 189
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-body:nth-of-type(1) > p:nth-of-type(2)",
+            "tag": "p",
+            "text": "Xenia helps your agent find a point of view, make it tangible, and keep what makes it special all the way to the finished work. A launch people remember. A product that feels like ",
+            "rect": {
+              "x": 631.2,
+              "y": 1426,
+              "width": 393.6,
+              "height": 123.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2)",
+            "tag": "div",
+            "text": "For founders with something to say. For designers chasing a feeling. For makers who refuse the default.",
+            "rect": {
+              "x": 71.2,
+              "y": 1622.7,
+              "width": 953.5,
+              "height": 44.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2) > span:nth-of-type(1)",
+            "tag": "span",
+            "text": "For founders with something to say.",
+            "rect": {
+              "x": 71.2,
+              "y": 1648.7,
+              "width": 176.2,
+              "height": 18.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2) > span:nth-of-type(2)",
+            "tag": "span",
+            "text": "For designers chasing a feeling.",
+            "rect": {
+              "x": 471.1,
+              "y": 1648.7,
+              "width": 155.3,
+              "height": 18.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2) > span:nth-of-type(3)",
+            "tag": "span",
+            "text": "For makers who refuse the default.",
+            "rect": {
+              "x": 850.2,
+              "y": 1648.7,
+              "width": 174.6,
+              "height": 18.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "#brand",
+            "tag": "section",
+            "text": "XENIA / SOFT CORAL, STRONG IDEA An artistic interpretation, not a biological simulation. WHY XENIA? Many parts. One living thing. Xenia coral is made of small, soft polyps with eig",
+            "rect": {
+              "x": 0,
+              "y": 1781.9,
+              "width": 1096,
+              "height": 965.5
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen",
+            "tag": "figure",
+            "text": "XENIA / SOFT CORAL, STRONG IDEA An artistic interpretation, not a biological simulation.",
+            "rect": {
+              "x": 71.2,
+              "y": 1896.9,
+              "width": 427.5,
+              "height": 667.4
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen > img",
+            "tag": "img",
+            "text": "",
+            "rect": {
+              "x": 71.2,
+              "y": 1896.9,
+              "width": 427.5,
+              "height": 620
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen > figcaption",
+            "tag": "figcaption",
+            "text": "XENIA / SOFT CORAL, STRONG IDEA An artistic interpretation, not a biological simulation.",
+            "rect": {
+              "x": 71.2,
+              "y": 2531.9,
+              "width": 427.5,
+              "height": 32.4
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen > figcaption > span",
+            "tag": "span",
+            "text": "An artistic interpretation, not a biological simulation.",
+            "rect": {
+              "x": 71.2,
+              "y": 2551.1,
+              "width": 217.5,
+              "height": 10
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > div.brand-story",
+            "tag": "div",
+            "text": "WHY XENIA? Many parts. One living thing. Xenia coral is made of small, soft polyps with eight feathery tentacles. They open and close in a remarkable pulsing movement. That became ",
+            "rect": {
+              "x": 597.3,
+              "y": 1896.9,
+              "width": 427.5,
+              "height": 735.5
+            },
+            "backdrop_filter": "none"
+          }
+        ],
+        "shadows": [
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1)",
+            "tag": "div",
+            "text": "Explore Orient Invent Shape Prove All 19 skills ↗",
+            "rect": {
+              "x": 83,
+              "y": 4875.3,
+              "width": 930,
+              "height": 64
+            },
+            "box_shadow": "rgba(0, 0, 0, 0.333) 0px 12px 35px 0px",
+            "text_shadow": "none"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > details.atlas-browse > div.atlas-menu",
+            "tag": "div",
+            "text": "XeniaProject SetupDirection ExplorerAmbition AmplifierExperience LabMedia RouterMusic EnrichmentMultimodal SystemBrief ForgeCreative SeedsDesign DirectorImage EnrichmentMotion Enri",
+            "rect": {
+              "x": 320,
+              "y": 4942.3,
+              "width": 680,
+              "height": 471.5
+            },
+            "box_shadow": "rgba(0, 0, 0, 0.467) 0px 20px 60px 0px",
+            "text_shadow": "none"
+          },
+          {
+            "selector": "main > section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-main:nth-of-type(2) > section.atlas-demo",
+            "tag": "section",
+            "text": "TRY THE IDEA Local illustration · no agent or provider call Ask Xenia to reshape this page find a stronger direction prove this release Assemble route",
+            "rect": {
+              "x": 67.8,
+              "y": 5539.3,
+              "width": 960.3,
+              "height": 161.5
+            },
+            "box_shadow": "rgba(0, 0, 0, 0.133) 0px 12px 25px 0px",
+            "text_shadow": "none"
+          }
+        ],
+        "fixed_or_sticky": [
+          {
+            "selector": "html > body.motion-off.reduced-motion > a.skip-link",
+            "tag": "a",
+            "text": "Skip to content",
+            "rect": {
+              "x": 20,
+              "y": -100,
+              "width": 137.2,
+              "height": 54.4
+            },
+            "position": "fixed"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen",
+            "tag": "figure",
+            "text": "XENIA / SOFT CORAL, STRONG IDEA An artistic interpretation, not a biological simulation.",
+            "rect": {
+              "x": 71.2,
+              "y": 1896.9,
+              "width": 427.5,
+              "height": 667.4
+            },
+            "position": "sticky"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1)",
+            "tag": "div",
+            "text": "Explore Orient Invent Shape Prove All 19 skills ↗",
+            "rect": {
+              "x": 83,
+              "y": 4875.3,
+              "width": 930,
+              "height": 64
+            },
+            "position": "sticky"
+          }
+        ],
+        "animated": [],
+        "transitioned": [],
+        "large_radius": [
+          {
+            "selector": "main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > p.eyebrow:nth-of-type(1) > span.live-dot",
+            "tag": "span",
+            "text": "",
+            "rect": {
+              "x": 71.2,
+              "y": 290.1,
+              "width": 6,
+              "height": 6
+            },
+            "border_radius": "50% 50% 50% 50%"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1)",
+            "tag": "div",
+            "text": "Explore Orient Invent Shape Prove All 19 skills ↗",
+            "rect": {
+              "x": 83,
+              "y": 4875.3,
+              "width": 930,
+              "height": 64
+            },
+            "border_radius": "50px 50px 50px 50px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(1)",
+            "tag": "button",
+            "text": "Explore",
+            "rect": {
+              "x": 92,
+              "y": 4884.4,
+              "width": 80.3,
+              "height": 45.8
+            },
+            "border_radius": "30px 30px 30px 30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(2)",
+            "tag": "button",
+            "text": "Orient",
+            "rect": {
+              "x": 175.3,
+              "y": 4884.4,
+              "width": 74,
+              "height": 45.8
+            },
+            "border_radius": "30px 30px 30px 30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(3)",
+            "tag": "button",
+            "text": "Invent",
+            "rect": {
+              "x": 252.3,
+              "y": 4884.4,
+              "width": 73.6,
+              "height": 45.8
+            },
+            "border_radius": "30px 30px 30px 30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(4)",
+            "tag": "button",
+            "text": "Shape",
+            "rect": {
+              "x": 329,
+              "y": 4884.4,
+              "width": 71.9,
+              "height": 45.8
+            },
+            "border_radius": "30px 30px 30px 30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(5)",
+            "tag": "button",
+            "text": "Prove",
+            "rect": {
+              "x": 403.9,
+              "y": 4884.4,
+              "width": 69.7,
+              "height": 45.8
+            },
+            "border_radius": "30px 30px 30px 30px"
+          },
+          {
+            "selector": "main > section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-main:nth-of-type(2) > article.atlas-feature",
+            "tag": "article",
+            "text": "01 / XENIA Your idea. More alive. Start with a feeling. Bring a whole creative practice to making it real. ← Explore the colony →",
+            "rect": {
+              "x": 43.8,
+              "y": 4909.3,
+              "width": 1008.3,
+              "height": 630
+            },
+            "border_radius": "24px 24px 24px 24px"
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > article.atlas-feature > div.atlas-heading:nth-of-type(2) > div.atlas-stepper > button:nth-of-type(1)",
+            "tag": "button",
+            "text": "←",
+            "rect": {
+              "x": 100.2,
+              "y": 5315.2,
+              "width": 44,
+              "height": 44
+            },
+            "border_radius": "50% 50% 50% 50%"
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > article.atlas-feature > div.atlas-heading:nth-of-type(2) > div.atlas-stepper > button:nth-of-type(2)",
+            "tag": "button",
+            "text": "→",
+            "rect": {
+              "x": 272.1,
+              "y": 5315.2,
+              "width": 44,
+              "height": 44
+            },
+            "border_radius": "50% 50% 50% 50%"
+          }
+        ],
+        "pill_like": [
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1)",
+            "tag": "div",
+            "text": "Explore Orient Invent Shape Prove All 19 skills ↗",
+            "rect": {
+              "x": 83,
+              "y": 4875.3,
+              "width": 930,
+              "height": 64
+            },
+            "border_radius": "50px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(1)",
+            "tag": "button",
+            "text": "Explore",
+            "rect": {
+              "x": 92,
+              "y": 4884.4,
+              "width": 80.3,
+              "height": 45.8
+            },
+            "border_radius": "30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(2)",
+            "tag": "button",
+            "text": "Orient",
+            "rect": {
+              "x": 175.3,
+              "y": 4884.4,
+              "width": 74,
+              "height": 45.8
+            },
+            "border_radius": "30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(3)",
+            "tag": "button",
+            "text": "Invent",
+            "rect": {
+              "x": 252.3,
+              "y": 4884.4,
+              "width": 73.6,
+              "height": 45.8
+            },
+            "border_radius": "30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(4)",
+            "tag": "button",
+            "text": "Shape",
+            "rect": {
+              "x": 329,
+              "y": 4884.4,
+              "width": 71.9,
+              "height": 45.8
+            },
+            "border_radius": "30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(5)",
+            "tag": "button",
+            "text": "Prove",
+            "rect": {
+              "x": 403.9,
+              "y": 4884.4,
+              "width": 69.7,
+              "height": 45.8
+            },
+            "border_radius": "30px"
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > article.atlas-feature > div.atlas-heading:nth-of-type(2) > div.atlas-stepper > button:nth-of-type(1)",
+            "tag": "button",
+            "text": "←",
+            "rect": {
+              "x": 100.2,
+              "y": 5315.2,
+              "width": 44,
+              "height": 44
+            },
+            "border_radius": "50%"
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > article.atlas-feature > div.atlas-heading:nth-of-type(2) > div.atlas-stepper > button:nth-of-type(2)",
+            "tag": "button",
+            "text": "→",
+            "rect": {
+              "x": 272.1,
+              "y": 5315.2,
+              "width": 44,
+              "height": 44
+            },
+            "border_radius": "50%"
+          }
+        ]
+      },
+      "notes": [
+        "Contrast is approximate over transparency and does not evaluate images, gradients, canvas, or video.",
+        "Counts are capped by max-evidence; inspect evidence arrays before treating counts as totals.",
+        "This report is not a complete accessibility audit."
+      ]
+    },
+    {
+      "name": "mobile",
+      "theme": "light",
+      "url": "http://127.0.0.1:8766/",
+      "title": "Xenia — Make something that stays with people.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "document": {
+        "width": 390,
+        "height": 8070,
+        "horizontal_overflow_px": 0
+      },
+      "counts": {
+        "dom_elements": 499,
+        "visible_elements": 448,
+        "text_elements": 134,
+        "images": 1,
+        "interactive": 54,
+        "horizontal_overflow_elements": 0,
+        "clipped_text": 0,
+        "tiny_text": 50,
+        "low_contrast_text": 0,
+        "missing_alt": 0,
+        "unnamed_interactive": 0,
+        "gradients": 4,
+        "backdrop_filters": 50,
+        "shadows": 3,
+        "fixed_or_sticky": 2,
+        "animated": 0,
+        "transitioned": 0,
+        "large_radius": 8,
+        "pill_like": 7,
+        "vocabulary": {
+          "card": 0,
+          "panel": 1,
+          "tile": 0,
+          "badge": 0,
+          "chip": 0,
+          "pill": 0
+        }
+      },
+      "evidence": {
+        "horizontal_overflow_elements": [],
+        "clipped_text": [],
+        "tiny_text": [
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > nav > a:nth-of-type(1)",
+            "tag": "a",
+            "text": "The idea",
+            "rect": {
+              "x": 22,
+              "y": 88,
+              "width": 45,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > nav > a:nth-of-type(2)",
+            "tag": "a",
+            "text": "Living lab",
+            "rect": {
+              "x": 168.2,
+              "y": 88,
+              "width": 50,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > nav > a:nth-of-type(3)",
+            "tag": "a",
+            "text": "The skills",
+            "rect": {
+              "x": 319.5,
+              "y": 88,
+              "width": 48.5,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.nav-start:nth-of-type(2)",
+            "tag": "a",
+            "text": "Start creating ↗",
+            "rect": {
+              "x": 265.4,
+              "y": 22,
+              "width": 102.6,
+              "height": 35.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.nav-start:nth-of-type(2) > span",
+            "tag": "span",
+            "text": "↗",
+            "rect": {
+              "x": 356.7,
+              "y": 33,
+              "width": 11.3,
+              "height": 12
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > p.eyebrow:nth-of-type(1)",
+            "tag": "p",
+            "text": "A COLONY OF CREATIVE POSSIBILITIES",
+            "rect": {
+              "x": 24,
+              "y": 180,
+              "width": 260,
+              "height": 15.3
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-foot:nth-of-type(4) > p",
+            "tag": "p",
+            "text": "Creative direction for your AI agent. Unusual ideas. Coherent worlds. Work that works.",
+            "rect": {
+              "x": 24,
+              "y": 861,
+              "width": 224.5,
+              "height": 31
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > p.eyebrow",
+            "tag": "p",
+            "text": "FOR THE IDEA YOU HAVEN'T QUITE MADE YET",
+            "rect": {
+              "x": 24,
+              "y": 985,
+              "width": 342,
+              "height": 17
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2) > span:nth-of-type(1)",
+            "tag": "span",
+            "text": "For founders with something to say.",
+            "rect": {
+              "x": 24,
+              "y": 1577.3,
+              "width": 342,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2) > span:nth-of-type(2)",
+            "tag": "span",
+            "text": "For designers chasing a feeling.",
+            "rect": {
+              "x": 24,
+              "y": 1607.4,
+              "width": 342,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2) > span:nth-of-type(3)",
+            "tag": "span",
+            "text": "For makers who refuse the default.",
+            "rect": {
+              "x": 24,
+              "y": 1637.5,
+              "width": 342,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen > figcaption",
+            "tag": "figcaption",
+            "text": "XENIA / SOFT CORAL, STRONG IDEA An artistic interpretation, not a biological simulation.",
+            "rect": {
+              "x": 24,
+              "y": 3039.6,
+              "width": 342,
+              "height": 32.4
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen > figcaption > span",
+            "tag": "span",
+            "text": "An artistic interpretation, not a biological simulation.",
+            "rect": {
+              "x": 24,
+              "y": 3058.8,
+              "width": 217.5,
+              "height": 10
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > div.brand-story > p.eyebrow:nth-of-type(1)",
+            "tag": "p",
+            "text": "WHY XENIA?",
+            "rect": {
+              "x": 24,
+              "y": 1785.7,
+              "width": 342,
+              "height": 17
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.brand.section-shell:nth-of-type(3) > div.brand-story > div.brand-principles > div:nth-of-type(1) > span",
+            "tag": "span",
+            "text": "01 / PULSE",
+            "rect": {
+              "x": 24,
+              "y": 2304,
+              "width": 95,
+              "height": 42.9
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "section.brand.section-shell:nth-of-type(3) > div.brand-story > div.brand-principles > div:nth-of-type(2) > span",
+            "tag": "span",
+            "text": "02 / COLONY",
+            "rect": {
+              "x": 24,
+              "y": 2377.9,
+              "width": 95,
+              "height": 42.9
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "section.brand.section-shell:nth-of-type(3) > div.brand-story > div.brand-principles > div:nth-of-type(3) > span",
+            "tag": "span",
+            "text": "03 / GROWTH",
+            "rect": {
+              "x": 24,
+              "y": 2451.8,
+              "width": 95,
+              "height": 42.9
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > div.brand-story > p.source-note:nth-of-type(5)",
+            "tag": "p",
+            "text": "Inspired by real coral. Meet Xenia umbellata ↗ The colony is our design metaphor—not a claim about how AI thinks.",
+            "rect": {
+              "x": 24,
+              "y": 2530.6,
+              "width": 342,
+              "height": 34
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "main > section.brand.section-shell:nth-of-type(3) > div.brand-story > p.source-note:nth-of-type(5) > a",
+            "tag": "a",
+            "text": "Meet Xenia umbellata ↗",
+            "rect": {
+              "x": 125.8,
+              "y": 2533.6,
+              "width": 110.8,
+              "height": 11
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "main > section.lab.section-shell:nth-of-type(4) > div.section-heading:nth-of-type(1) > div > p.eyebrow",
+            "tag": "p",
+            "text": "02 — A LITTLE UNCERTAINTY. A NEW POSSIBILITY.",
+            "rect": {
+              "x": 24,
+              "y": 3202,
+              "width": 342,
+              "height": 17
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.lab.section-shell:nth-of-type(4) > div.reef-stage:nth-of-type(2) > div.stage-coordinate:nth-of-type(1)",
+            "tag": "div",
+            "text": "X / LIVING SYSTEM SEED 3847",
+            "rect": {
+              "x": 28,
+              "y": 3535.8,
+              "width": 88.2,
+              "height": 32
+            },
+            "font_size_px": 8
+          },
+          {
+            "selector": "#stage-seed",
+            "tag": "span",
+            "text": "SEED 3847",
+            "rect": {
+              "x": 28,
+              "y": 3554.8,
+              "width": 48,
+              "height": 10
+            },
+            "font_size_px": 8
+          },
+          {
+            "selector": "section.lab.section-shell:nth-of-type(4) > div.reef-stage:nth-of-type(2) > div.stage-controls:nth-of-type(3) > div.mode-group > button:nth-of-type(1)",
+            "tag": "button",
+            "text": "Reef",
+            "rect": {
+              "x": 26,
+              "y": 3962.8,
+              "width": 32,
+              "height": 34
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.lab.section-shell:nth-of-type(4) > div.reef-stage:nth-of-type(2) > div.stage-controls:nth-of-type(3) > div.mode-group > button:nth-of-type(2)",
+            "tag": "button",
+            "text": "Specimen",
+            "rect": {
+              "x": 73,
+              "y": 3962.8,
+              "width": 54.9,
+              "height": 34
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.lab.section-shell:nth-of-type(4) > div.reef-stage:nth-of-type(2) > div.stage-controls:nth-of-type(3) > div.mode-group > button:nth-of-type(3)",
+            "tag": "button",
+            "text": "Bloom",
+            "rect": {
+              "x": 142.9,
+              "y": 3962.8,
+              "width": 39.7,
+              "height": 34
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "#motion-toggle",
+            "tag": "button",
+            "text": "Reduced motion",
+            "rect": {
+              "x": 279.8,
+              "y": 3962.8,
+              "width": 84.2,
+              "height": 34
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "main > section.lab.section-shell:nth-of-type(4) > div.lab-console:nth-of-type(3) > div:nth-of-type(1) > label",
+            "tag": "label",
+            "text": "A repeatable accident",
+            "rect": {
+              "x": 24,
+              "y": 4032.8,
+              "width": 156.6,
+              "height": 16.5
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "#replay-seed",
+            "tag": "button",
+            "text": "Replay",
+            "rect": {
+              "x": 139,
+              "y": 4054.3,
+              "width": 41.6,
+              "height": 29
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "#new-colony",
+            "tag": "button",
+            "text": "Surprise me ↗",
+            "rect": {
+              "x": 195.6,
+              "y": 4036.4,
+              "width": 115.4,
+              "height": 43.4
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "main > section.lab.section-shell:nth-of-type(4) > div.lab-console:nth-of-type(3) > button.button.coral:nth-of-type(1) > span",
+            "tag": "span",
+            "text": "↗",
+            "rect": {
+              "x": 285.9,
+              "y": 4050.4,
+              "width": 11,
+              "height": 15.4
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "#save-colony",
+            "tag": "button",
+            "text": "Keep this version +",
+            "rect": {
+              "x": 24,
+              "y": 4098.3,
+              "width": 138.4,
+              "height": 43.4
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "main > section.lab.section-shell:nth-of-type(4) > div.lab-console:nth-of-type(3) > button.button.line:nth-of-type(2) > span",
+            "tag": "span",
+            "text": "+",
+            "rect": {
+              "x": 141.9,
+              "y": 4112.3,
+              "width": 6.5,
+              "height": 15.4
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "#sound-toggle",
+            "tag": "button",
+            "text": "Sound off ◌",
+            "rect": {
+              "x": 24,
+              "y": 4156.7,
+              "width": 100,
+              "height": 44.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "main > section.lab.section-shell:nth-of-type(4) > div.lab-console:nth-of-type(3) > div.sound-control:nth-of-type(2) > label",
+            "tag": "label",
+            "text": "Volume",
+            "rect": {
+              "x": 180.2,
+              "y": 4166.3,
+              "width": 185.8,
+              "height": 20
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "#lab-status",
+            "tag": "p",
+            "text": "Real seeded generative art. Original synthesized sound, only when you turn it on. No provider calls.",
+            "rect": {
+              "x": 24,
+              "y": 4225.8,
+              "width": 342,
+              "height": 36.3
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.lab.section-shell:nth-of-type(4) > p.small-note:nth-of-type(2)",
+            "tag": "p",
+            "text": "Keep up to two compositions in this page session to compare and restore. Seeds reproduce the structure; motion and pointer position can change the exact frame. Downloads preserve t",
+            "rect": {
+              "x": 24,
+              "y": 4297.1,
+              "width": 342,
+              "height": 72.6
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.bridge.section-shell:nth-of-type(5) > p.eyebrow:nth-of-type(1)",
+            "tag": "p",
+            "text": "THE SITE IS PART OF THE STORY",
+            "rect": {
+              "x": 24,
+              "y": 4500.7,
+              "width": 342,
+              "height": 17
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "main > section.skills-section.section-shell:nth-of-type(6) > div.section-heading:nth-of-type(1) > div > p.eyebrow",
+            "tag": "p",
+            "text": "03 — MEET THE COLONY",
+            "rect": {
+              "x": 25.8,
+              "y": 5068.4,
+              "width": 338.5,
+              "height": 17
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(1)",
+            "tag": "button",
+            "text": "Explore",
+            "rect": {
+              "x": 24,
+              "y": 5396.9,
+              "width": 49.6,
+              "height": 36.5
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(2)",
+            "tag": "button",
+            "text": "Orient",
+            "rect": {
+              "x": 85.8,
+              "y": 5396.9,
+              "width": 44.4,
+              "height": 36.5
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(3)",
+            "tag": "button",
+            "text": "Invent",
+            "rect": {
+              "x": 142.3,
+              "y": 5396.9,
+              "width": 44,
+              "height": 36.5
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(4)",
+            "tag": "button",
+            "text": "Shape",
+            "rect": {
+              "x": 198.5,
+              "y": 5396.9,
+              "width": 42.6,
+              "height": 36.5
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(5)",
+            "tag": "button",
+            "text": "Prove",
+            "rect": {
+              "x": 253.3,
+              "y": 5396.9,
+              "width": 40.7,
+              "height": 36.5
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > details.atlas-browse > summary",
+            "tag": "summary",
+            "text": "All 19 skills ↗",
+            "rect": {
+              "x": 298,
+              "y": 5392.2,
+              "width": 68,
+              "height": 46
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "div.atlas-root:nth-of-type(2) > div.atlas-main:nth-of-type(2) > article.atlas-feature > div.atlas-heading:nth-of-type(2) > p.atlas-index:nth-of-type(1)",
+            "tag": "p",
+            "text": "01 / XENIA",
+            "rect": {
+              "x": 41,
+              "y": 5505.2,
+              "width": 308,
+              "height": 11
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > article.atlas-feature > div.atlas-heading:nth-of-type(2) > div.atlas-stepper > span",
+            "tag": "span",
+            "text": "Explore the colony",
+            "rect": {
+              "x": 97,
+              "y": 5727.6,
+              "width": 91.9,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "div.atlas-root:nth-of-type(2) > div.atlas-main:nth-of-type(2) > section.atlas-demo > div.atlas-demo-head > span.atlas-demo-label:nth-of-type(1)",
+            "tag": "span",
+            "text": "TRY THE IDEA",
+            "rect": {
+              "x": 42,
+              "y": 6137.2,
+              "width": 80.1,
+              "height": 11
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "div.atlas-root:nth-of-type(2) > div.atlas-main:nth-of-type(2) > section.atlas-demo > div.atlas-demo-head > span.atlas-demo-note:nth-of-type(2)",
+            "tag": "span",
+            "text": "Local illustration · no agent or provider call",
+            "rect": {
+              "x": 42,
+              "y": 6160.6,
+              "width": 306,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > details.atlas-depth > div.atlas-copy-grid > section:nth-of-type(1) > h4",
+            "tag": "h4",
+            "text": "The problem it solves",
+            "rect": {
+              "x": 28,
+              "y": 6503.3,
+              "width": 334,
+              "height": 12
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > details.atlas-depth > div.atlas-copy-grid > section:nth-of-type(2) > h4",
+            "tag": "h4",
+            "text": "What it makes possible",
+            "rect": {
+              "x": 28,
+              "y": 6654.3,
+              "width": 334,
+              "height": 12
+            },
+            "font_size_px": 11
+          }
+        ],
+        "low_contrast_text": [],
+        "missing_alt": [],
+        "unnamed_interactive": [],
+        "gradients": [
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.water-light:nth-of-type(2)",
+            "tag": "div",
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 920
+            },
+            "background_image": "radial-gradient(at 75% 0%, rgba(129, 216, 219, 0.145), rgba(0, 0, 0, 0) 58%)"
+          },
+          {
+            "selector": "#living-lab",
+            "tag": "section",
+            "text": "02 — A LITTLE UNCERTAINTY. A NEW POSSIBILITY. Don't just look. Change the current. Meet a colony that never has to be the same twice. Change its form, feel its rhythm, then keep th",
+            "rect": {
+              "x": 0,
+              "y": 3137,
+              "width": 390,
+              "height": 1297.7
+            },
+            "background_image": "radial-gradient(at 60% 40%, rgb(23, 53, 61), rgb(12, 25, 31) 65%)"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.lab.section-shell:nth-of-type(4) > div.reef-stage:nth-of-type(2)",
+            "tag": "div",
+            "text": "X / LIVING SYSTEM SEED 3847 Move gently. The colony follows your current. Reef Specimen Bloom Reduced motion",
+            "rect": {
+              "x": 12,
+              "y": 3517.8,
+              "width": 366,
+              "height": 490
+            },
+            "background_image": "radial-gradient(at 60% 40%, rgb(28, 53, 64), rgb(7, 21, 27) 75%)"
+          },
+          {
+            "selector": "#skills",
+            "tag": "section",
+            "text": "03 — MEET THE COLONY Find your next creative obsession. Nineteen ways to get somewhere you haven’t been. Pick a skill. Change something. See what happens. Explore Orient Invent Sha",
+            "rect": {
+              "x": 0,
+              "y": 5003.4,
+              "width": 390,
+              "height": 1556
+            },
+            "background_image": "linear-gradient(rgb(12, 25, 31), rgb(23, 43, 46) 55%, rgb(12, 25, 31))"
+          }
+        ],
+        "backdrop_filters": [
+          {
+            "selector": "html",
+            "tag": "html",
+            "text": "Skip to content xenia The idea Living lab The skills Start creating ↗ A COLONY OF CREATIVE POSSIBILITIES Make something that stays with people. You can see it in your head. Let's m",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 8070.2
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion",
+            "tag": "body",
+            "text": "Skip to content xenia The idea Living lab The skills Start creating ↗ A COLONY OF CREATIVE POSSIBILITIES Make something that stays with people. You can see it in your head. Let's m",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 8070.2
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > a.skip-link",
+            "tag": "a",
+            "text": "Skip to content",
+            "rect": {
+              "x": 20,
+              "y": -100,
+              "width": 137.2,
+              "height": 54.4
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header",
+            "tag": "header",
+            "text": "xenia The idea Living lab The skills Start creating ↗",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 80.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.wordmark:nth-of-type(1)",
+            "tag": "a",
+            "text": "xenia",
+            "rect": {
+              "x": 22,
+              "y": 22.6,
+              "width": 110,
+              "height": 34
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.wordmark:nth-of-type(1) > svg",
+            "tag": "svg",
+            "text": "",
+            "rect": {
+              "x": 22,
+              "y": 22.6,
+              "width": 26,
+              "height": 34
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > header.site-header > a.wordmark:nth-of-type(1) > svg > g",
+            "tag": "g",
+            "text": "",
+            "rect": {
+              "x": 23.3,
+              "y": 27.9,
+              "width": 23.4,
+              "height": 23.4
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "header.site-header > a.wordmark:nth-of-type(1) > svg > g > path:nth-of-type(1)",
+            "tag": "path",
+            "text": "",
+            "rect": {
+              "x": 23.3,
+              "y": 27.9,
+              "width": 23.4,
+              "height": 23.4
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "header.site-header > a.wordmark:nth-of-type(1) > svg > g > path:nth-of-type(2)",
+            "tag": "path",
+            "text": "",
+            "rect": {
+              "x": 26.5,
+              "y": 31.1,
+              "width": 16.9,
+              "height": 16.9
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.wordmark:nth-of-type(1) > span",
+            "tag": "span",
+            "text": "xenia",
+            "rect": {
+              "x": 58,
+              "y": 24.3,
+              "width": 74,
+              "height": 30.6
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > nav",
+            "tag": "nav",
+            "text": "The idea Living lab The skills",
+            "rect": {
+              "x": 22,
+              "y": 88,
+              "width": 346,
+              "height": 18.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > nav > a:nth-of-type(1)",
+            "tag": "a",
+            "text": "The idea",
+            "rect": {
+              "x": 22,
+              "y": 88,
+              "width": 45,
+              "height": 18.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > nav > a:nth-of-type(2)",
+            "tag": "a",
+            "text": "Living lab",
+            "rect": {
+              "x": 168.2,
+              "y": 88,
+              "width": 50,
+              "height": 18.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > nav > a:nth-of-type(3)",
+            "tag": "a",
+            "text": "The skills",
+            "rect": {
+              "x": 319.5,
+              "y": 88,
+              "width": 48.5,
+              "height": 18.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.nav-start:nth-of-type(2)",
+            "tag": "a",
+            "text": "Start creating ↗",
+            "rect": {
+              "x": 265.4,
+              "y": 22,
+              "width": 102.6,
+              "height": 35.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.nav-start:nth-of-type(2) > span",
+            "tag": "span",
+            "text": "↗",
+            "rect": {
+              "x": 356.7,
+              "y": 33,
+              "width": 11.3,
+              "height": 12
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "#main",
+            "tag": "main",
+            "text": "A COLONY OF CREATIVE POSSIBILITIES Make something that stays with people. You can see it in your head. Let's make everyone else feel it. Enter the living lab ↓ Meet your creative c",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 7805.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "#top",
+            "tag": "section",
+            "text": "A COLONY OF CREATIVE POSSIBILITIES Make something that stays with people. You can see it in your head. Let's make everyone else feel it. Enter the living lab ↓ Meet your creative c",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 920
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-world:nth-of-type(1)",
+            "tag": "div",
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 920
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.water-light:nth-of-type(2)",
+            "tag": "div",
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 920
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3)",
+            "tag": "div",
+            "text": "A COLONY OF CREATIVE POSSIBILITIES Make something that stays with people. You can see it in your head. Let's make everyone else feel it. Enter the living lab ↓ Meet your creative c",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 809
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > p.eyebrow:nth-of-type(1)",
+            "tag": "p",
+            "text": "A COLONY OF CREATIVE POSSIBILITIES",
+            "rect": {
+              "x": 24,
+              "y": 180,
+              "width": 260,
+              "height": 15.3
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > p.eyebrow:nth-of-type(1) > span.live-dot",
+            "tag": "span",
+            "text": "",
+            "rect": {
+              "x": 24,
+              "y": 183,
+              "width": 6,
+              "height": 6
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "#hero-title",
+            "tag": "h1",
+            "text": "Make something that stays with people.",
+            "rect": {
+              "x": 24,
+              "y": 220.3,
+              "width": 342,
+              "height": 233.6
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > h1 > em",
+            "tag": "em",
+            "text": "stays",
+            "rect": {
+              "x": 125.3,
+              "y": 332.1,
+              "width": 120.5,
+              "height": 67
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > p.hero-deck:nth-of-type(2)",
+            "tag": "p",
+            "text": "You can see it in your head. Let's make everyone else feel it.",
+            "rect": {
+              "x": 24,
+              "y": 483.9,
+              "width": 342,
+              "height": 49.5
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > div.hero-actions",
+            "tag": "div",
+            "text": "Enter the living lab ↓ Meet your creative colony ↗",
+            "rect": {
+              "x": 24,
+              "y": 568.4,
+              "width": 342,
+              "height": 90.6
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > div.hero-actions > a.button.coral:nth-of-type(1)",
+            "tag": "a",
+            "text": "Enter the living lab ↓",
+            "rect": {
+              "x": 24,
+              "y": 568.4,
+              "width": 197.4,
+              "height": 48.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > div.hero-actions > a.button.coral:nth-of-type(1) > span",
+            "tag": "span",
+            "text": "↓",
+            "rect": {
+              "x": 189.7,
+              "y": 584.4,
+              "width": 8.7,
+              "height": 16.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > div.hero-actions > a.quiet-link:nth-of-type(2)",
+            "tag": "a",
+            "text": "Meet your creative colony ↗",
+            "rect": {
+              "x": 24,
+              "y": 639.2,
+              "width": 155.3,
+              "height": 19.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-foot:nth-of-type(4)",
+            "tag": "div",
+            "text": "Creative direction for your AI agent. Unusual ideas. Coherent worlds. Work that works.",
+            "rect": {
+              "x": 24,
+              "y": 861,
+              "width": 342,
+              "height": 31
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-foot:nth-of-type(4) > p",
+            "tag": "p",
+            "text": "Creative direction for your AI agent. Unusual ideas. Coherent worlds. Work that works.",
+            "rect": {
+              "x": 24,
+              "y": 861,
+              "width": 224.5,
+              "height": 31
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2)",
+            "tag": "section",
+            "text": "FOR THE IDEA YOU HAVEN'T QUITE MADE YET Not another version of everything else. You don't need more output. You need the moment when a half-formed thought becomes something you wan",
+            "rect": {
+              "x": 0,
+              "y": 920,
+              "width": 390,
+              "height": 800.7
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > p.eyebrow",
+            "tag": "p",
+            "text": "FOR THE IDEA YOU HAVEN'T QUITE MADE YET",
+            "rect": {
+              "x": 24,
+              "y": 985,
+              "width": 342,
+              "height": 17
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "#desire-title",
+            "tag": "h2",
+            "text": "Not another version of everything else.",
+            "rect": {
+              "x": 24,
+              "y": 1030,
+              "width": 342,
+              "height": 142.5
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > h2 > em",
+            "tag": "em",
+            "text": "everything else.",
+            "rect": {
+              "x": 69.2,
+              "y": 1121,
+              "width": 295.8,
+              "height": 55
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-body:nth-of-type(1)",
+            "tag": "div",
+            "text": "You don't need more output. You need the moment when a half-formed thought becomes something you want to show someone. Xenia helps your agent find a point of view, make it tangible",
+            "rect": {
+              "x": 24,
+              "y": 1200.5,
+              "width": 342,
+              "height": 317.7
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-body:nth-of-type(1) > p:nth-of-type(1)",
+            "tag": "p",
+            "text": "You don't need more output. You need the moment when a half-formed thought becomes something you want to show someone.",
+            "rect": {
+              "x": 24,
+              "y": 1207.5,
+              "width": 342,
+              "height": 162
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-body:nth-of-type(1) > p:nth-of-type(2)",
+            "tag": "p",
+            "text": "Xenia helps your agent find a point of view, make it tangible, and keep what makes it special all the way to the finished work. A launch people remember. A product that feels like ",
+            "rect": {
+              "x": 24,
+              "y": 1394.5,
+              "width": 342,
+              "height": 123.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2)",
+            "tag": "div",
+            "text": "For founders with something to say. For designers chasing a feeling. For makers who refuse the default.",
+            "rect": {
+              "x": 24,
+              "y": 1551.3,
+              "width": 342,
+              "height": 104.4
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2) > span:nth-of-type(1)",
+            "tag": "span",
+            "text": "For founders with something to say.",
+            "rect": {
+              "x": 24,
+              "y": 1577.3,
+              "width": 342,
+              "height": 18.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2) > span:nth-of-type(2)",
+            "tag": "span",
+            "text": "For designers chasing a feeling.",
+            "rect": {
+              "x": 24,
+              "y": 1607.4,
+              "width": 342,
+              "height": 18.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2) > span:nth-of-type(3)",
+            "tag": "span",
+            "text": "For makers who refuse the default.",
+            "rect": {
+              "x": 24,
+              "y": 1637.5,
+              "width": 342,
+              "height": 18.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "#brand",
+            "tag": "section",
+            "text": "XENIA / SOFT CORAL, STRONG IDEA An artistic interpretation, not a biological simulation. WHY XENIA? Many parts. One living thing. Xenia coral is made of small, soft polyps with eig",
+            "rect": {
+              "x": 0,
+              "y": 1720.7,
+              "width": 390,
+              "height": 1416.3
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen",
+            "tag": "figure",
+            "text": "XENIA / SOFT CORAL, STRONG IDEA An artistic interpretation, not a biological simulation.",
+            "rect": {
+              "x": 24,
+              "y": 2614.6,
+              "width": 342,
+              "height": 457.4
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen > img",
+            "tag": "img",
+            "text": "",
+            "rect": {
+              "x": 24,
+              "y": 2614.6,
+              "width": 342,
+              "height": 410
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen > figcaption",
+            "tag": "figcaption",
+            "text": "XENIA / SOFT CORAL, STRONG IDEA An artistic interpretation, not a biological simulation.",
+            "rect": {
+              "x": 24,
+              "y": 3039.6,
+              "width": 342,
+              "height": 32.4
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen > figcaption > span",
+            "tag": "span",
+            "text": "An artistic interpretation, not a biological simulation.",
+            "rect": {
+              "x": 24,
+              "y": 3058.8,
+              "width": 217.5,
+              "height": 10
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > div.brand-story",
+            "tag": "div",
+            "text": "WHY XENIA? Many parts. One living thing. Xenia coral is made of small, soft polyps with eight feathery tentacles. They open and close in a remarkable pulsing movement. That became ",
+            "rect": {
+              "x": 24,
+              "y": 1785.7,
+              "width": 342,
+              "height": 779
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > div.brand-story > p.eyebrow:nth-of-type(1)",
+            "tag": "p",
+            "text": "WHY XENIA?",
+            "rect": {
+              "x": 24,
+              "y": 1785.7,
+              "width": 342,
+              "height": 17
+            },
+            "backdrop_filter": "none"
+          }
+        ],
+        "shadows": [
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1)",
+            "tag": "div",
+            "text": "Explore Orient Invent Shape Prove All 19 skills ↗",
+            "rect": {
+              "x": 16,
+              "y": 5384.2,
+              "width": 358,
+              "height": 62
+            },
+            "box_shadow": "rgba(0, 0, 0, 0.333) 0px 12px 35px 0px",
+            "text_shadow": "none"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > details.atlas-browse > div.atlas-menu",
+            "tag": "div",
+            "text": "XeniaProject SetupDirection ExplorerAmbition AmplifierExperience LabMedia RouterMusic EnrichmentMultimodal SystemBrief ForgeCreative SeedsDesign DirectorImage EnrichmentMotion Enri",
+            "rect": {
+              "x": 8,
+              "y": 5450.2,
+              "width": 358,
+              "height": 506.4
+            },
+            "box_shadow": "rgba(0, 0, 0, 0.467) 0px 20px 60px 0px",
+            "text_shadow": "none"
+          },
+          {
+            "selector": "main > section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-main:nth-of-type(2) > section.atlas-demo",
+            "tag": "section",
+            "text": "TRY THE IDEA Local illustration · no agent or provider call Ask Xenia to reshape this page find a stronger direction prove this release Assemble route",
+            "rect": {
+              "x": 24,
+              "y": 6106.2,
+              "width": 342,
+              "height": 262
+            },
+            "box_shadow": "rgba(0, 0, 0, 0.133) 0px 12px 25px 0px",
+            "text_shadow": "none"
+          }
+        ],
+        "fixed_or_sticky": [
+          {
+            "selector": "html > body.motion-off.reduced-motion > a.skip-link",
+            "tag": "a",
+            "text": "Skip to content",
+            "rect": {
+              "x": 20,
+              "y": -100,
+              "width": 137.2,
+              "height": 54.4
+            },
+            "position": "fixed"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1)",
+            "tag": "div",
+            "text": "Explore Orient Invent Shape Prove All 19 skills ↗",
+            "rect": {
+              "x": 16,
+              "y": 5384.2,
+              "width": 358,
+              "height": 62
+            },
+            "position": "sticky"
+          }
+        ],
+        "animated": [],
+        "transitioned": [],
+        "large_radius": [
+          {
+            "selector": "main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > p.eyebrow:nth-of-type(1) > span.live-dot",
+            "tag": "span",
+            "text": "",
+            "rect": {
+              "x": 24,
+              "y": 183,
+              "width": 6,
+              "height": 6
+            },
+            "border_radius": "50% 50% 50% 50%"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(1)",
+            "tag": "button",
+            "text": "Explore",
+            "rect": {
+              "x": 24,
+              "y": 5396.9,
+              "width": 49.6,
+              "height": 36.5
+            },
+            "border_radius": "30px 30px 30px 30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(2)",
+            "tag": "button",
+            "text": "Orient",
+            "rect": {
+              "x": 85.8,
+              "y": 5396.9,
+              "width": 44.4,
+              "height": 36.5
+            },
+            "border_radius": "30px 30px 30px 30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(3)",
+            "tag": "button",
+            "text": "Invent",
+            "rect": {
+              "x": 142.3,
+              "y": 5396.9,
+              "width": 44,
+              "height": 36.5
+            },
+            "border_radius": "30px 30px 30px 30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(4)",
+            "tag": "button",
+            "text": "Shape",
+            "rect": {
+              "x": 198.5,
+              "y": 5396.9,
+              "width": 42.6,
+              "height": 36.5
+            },
+            "border_radius": "30px 30px 30px 30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(5)",
+            "tag": "button",
+            "text": "Prove",
+            "rect": {
+              "x": 253.3,
+              "y": 5396.9,
+              "width": 40.7,
+              "height": 36.5
+            },
+            "border_radius": "30px 30px 30px 30px"
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > article.atlas-feature > div.atlas-heading:nth-of-type(2) > div.atlas-stepper > button:nth-of-type(1)",
+            "tag": "button",
+            "text": "←",
+            "rect": {
+              "x": 41,
+              "y": 5714.7,
+              "width": 44,
+              "height": 44
+            },
+            "border_radius": "50% 50% 50% 50%"
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > article.atlas-feature > div.atlas-heading:nth-of-type(2) > div.atlas-stepper > button:nth-of-type(2)",
+            "tag": "button",
+            "text": "→",
+            "rect": {
+              "x": 200.9,
+              "y": 5714.7,
+              "width": 44,
+              "height": 44
+            },
+            "border_radius": "50% 50% 50% 50%"
+          }
+        ],
+        "pill_like": [
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(1)",
+            "tag": "button",
+            "text": "Explore",
+            "rect": {
+              "x": 24,
+              "y": 5396.9,
+              "width": 49.6,
+              "height": 36.5
+            },
+            "border_radius": "30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(2)",
+            "tag": "button",
+            "text": "Orient",
+            "rect": {
+              "x": 85.8,
+              "y": 5396.9,
+              "width": 44.4,
+              "height": 36.5
+            },
+            "border_radius": "30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(3)",
+            "tag": "button",
+            "text": "Invent",
+            "rect": {
+              "x": 142.3,
+              "y": 5396.9,
+              "width": 44,
+              "height": 36.5
+            },
+            "border_radius": "30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(4)",
+            "tag": "button",
+            "text": "Shape",
+            "rect": {
+              "x": 198.5,
+              "y": 5396.9,
+              "width": 42.6,
+              "height": 36.5
+            },
+            "border_radius": "30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(5)",
+            "tag": "button",
+            "text": "Prove",
+            "rect": {
+              "x": 253.3,
+              "y": 5396.9,
+              "width": 40.7,
+              "height": 36.5
+            },
+            "border_radius": "30px"
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > article.atlas-feature > div.atlas-heading:nth-of-type(2) > div.atlas-stepper > button:nth-of-type(1)",
+            "tag": "button",
+            "text": "←",
+            "rect": {
+              "x": 41,
+              "y": 5714.7,
+              "width": 44,
+              "height": 44
+            },
+            "border_radius": "50%"
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > article.atlas-feature > div.atlas-heading:nth-of-type(2) > div.atlas-stepper > button:nth-of-type(2)",
+            "tag": "button",
+            "text": "→",
+            "rect": {
+              "x": 200.9,
+              "y": 5714.7,
+              "width": 44,
+              "height": 44
+            },
+            "border_radius": "50%"
+          }
+        ]
+      },
+      "notes": [
+        "Contrast is approximate over transparency and does not evaluate images, gradients, canvas, or video.",
+        "Counts are capped by max-evidence; inspect evidence arrays before treating counts as totals.",
+        "This report is not a complete accessibility audit."
+      ]
+    },
+    {
+      "name": "narrow",
+      "theme": "light",
+      "url": "http://127.0.0.1:8766/",
+      "title": "Xenia — Make something that stays with people.",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "document": {
+        "width": 320,
+        "height": 8705,
+        "horizontal_overflow_px": 0
+      },
+      "counts": {
+        "dom_elements": 499,
+        "visible_elements": 448,
+        "text_elements": 134,
+        "images": 1,
+        "interactive": 54,
+        "horizontal_overflow_elements": 0,
+        "clipped_text": 0,
+        "tiny_text": 50,
+        "low_contrast_text": 0,
+        "missing_alt": 0,
+        "unnamed_interactive": 0,
+        "gradients": 4,
+        "backdrop_filters": 50,
+        "shadows": 3,
+        "fixed_or_sticky": 2,
+        "animated": 0,
+        "transitioned": 0,
+        "large_radius": 8,
+        "pill_like": 7,
+        "vocabulary": {
+          "card": 0,
+          "panel": 1,
+          "tile": 0,
+          "badge": 0,
+          "chip": 0,
+          "pill": 0
+        }
+      },
+      "evidence": {
+        "horizontal_overflow_elements": [],
+        "clipped_text": [],
+        "tiny_text": [
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > nav > a:nth-of-type(1)",
+            "tag": "a",
+            "text": "The idea",
+            "rect": {
+              "x": 22,
+              "y": 88,
+              "width": 45,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > nav > a:nth-of-type(2)",
+            "tag": "a",
+            "text": "Living lab",
+            "rect": {
+              "x": 133.2,
+              "y": 88,
+              "width": 50,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > nav > a:nth-of-type(3)",
+            "tag": "a",
+            "text": "The skills",
+            "rect": {
+              "x": 249.5,
+              "y": 88,
+              "width": 48.5,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.nav-start:nth-of-type(2)",
+            "tag": "a",
+            "text": "Start creating ↗",
+            "rect": {
+              "x": 195.4,
+              "y": 22,
+              "width": 102.6,
+              "height": 35.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.nav-start:nth-of-type(2) > span",
+            "tag": "span",
+            "text": "↗",
+            "rect": {
+              "x": 286.7,
+              "y": 33,
+              "width": 11.3,
+              "height": 12
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > p.eyebrow:nth-of-type(1)",
+            "tag": "p",
+            "text": "A COLONY OF CREATIVE POSSIBILITIES",
+            "rect": {
+              "x": 20,
+              "y": 180,
+              "width": 260,
+              "height": 15.3
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-foot:nth-of-type(4) > p",
+            "tag": "p",
+            "text": "Creative direction for your AI agent. Unusual ideas. Coherent worlds. Work that works.",
+            "rect": {
+              "x": 24,
+              "y": 861,
+              "width": 224.5,
+              "height": 31
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > p.eyebrow",
+            "tag": "p",
+            "text": "FOR THE IDEA YOU HAVEN'T QUITE MADE YET",
+            "rect": {
+              "x": 24,
+              "y": 985,
+              "width": 272,
+              "height": 34
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2) > span:nth-of-type(1)",
+            "tag": "span",
+            "text": "For founders with something to say.",
+            "rect": {
+              "x": 24,
+              "y": 1703.8,
+              "width": 272,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2) > span:nth-of-type(2)",
+            "tag": "span",
+            "text": "For designers chasing a feeling.",
+            "rect": {
+              "x": 24,
+              "y": 1734,
+              "width": 272,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2) > span:nth-of-type(3)",
+            "tag": "span",
+            "text": "For makers who refuse the default.",
+            "rect": {
+              "x": 24,
+              "y": 1764.1,
+              "width": 272,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen > figcaption",
+            "tag": "figcaption",
+            "text": "XENIA / SOFT CORAL, STRONG IDEA An artistic interpretation, not a biological simulation.",
+            "rect": {
+              "x": 24,
+              "y": 3292.5,
+              "width": 272,
+              "height": 32.4
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen > figcaption > span",
+            "tag": "span",
+            "text": "An artistic interpretation, not a biological simulation.",
+            "rect": {
+              "x": 24,
+              "y": 3311.7,
+              "width": 217.5,
+              "height": 10
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > div.brand-story > p.eyebrow:nth-of-type(1)",
+            "tag": "p",
+            "text": "WHY XENIA?",
+            "rect": {
+              "x": 24,
+              "y": 1912.3,
+              "width": 272,
+              "height": 17
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.brand.section-shell:nth-of-type(3) > div.brand-story > div.brand-principles > div:nth-of-type(1) > span",
+            "tag": "span",
+            "text": "01 / PULSE",
+            "rect": {
+              "x": 24,
+              "y": 2539.9,
+              "width": 95,
+              "height": 42.9
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "section.brand.section-shell:nth-of-type(3) > div.brand-story > div.brand-principles > div:nth-of-type(2) > span",
+            "tag": "span",
+            "text": "02 / COLONY",
+            "rect": {
+              "x": 24,
+              "y": 2613.8,
+              "width": 95,
+              "height": 42.9
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "section.brand.section-shell:nth-of-type(3) > div.brand-story > div.brand-principles > div:nth-of-type(3) > span",
+            "tag": "span",
+            "text": "03 / GROWTH",
+            "rect": {
+              "x": 24,
+              "y": 2687.6,
+              "width": 95,
+              "height": 42.9
+            },
+            "font_size_px": 9
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > div.brand-story > p.source-note:nth-of-type(5)",
+            "tag": "p",
+            "text": "Inspired by real coral. Meet Xenia umbellata ↗ The colony is our design metaphor—not a claim about how AI thinks.",
+            "rect": {
+              "x": 24,
+              "y": 2766.5,
+              "width": 272,
+              "height": 51
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "main > section.brand.section-shell:nth-of-type(3) > div.brand-story > p.source-note:nth-of-type(5) > a",
+            "tag": "a",
+            "text": "Meet Xenia umbellata ↗",
+            "rect": {
+              "x": 125.8,
+              "y": 2769.5,
+              "width": 110.8,
+              "height": 11
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "main > section.lab.section-shell:nth-of-type(4) > div.section-heading:nth-of-type(1) > div > p.eyebrow",
+            "tag": "p",
+            "text": "02 — A LITTLE UNCERTAINTY. A NEW POSSIBILITY.",
+            "rect": {
+              "x": 24,
+              "y": 3454.9,
+              "width": 272,
+              "height": 34
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.lab.section-shell:nth-of-type(4) > div.reef-stage:nth-of-type(2) > div.stage-coordinate:nth-of-type(1)",
+            "tag": "div",
+            "text": "X / LIVING SYSTEM SEED 3847",
+            "rect": {
+              "x": 28,
+              "y": 3815.6,
+              "width": 88.2,
+              "height": 32
+            },
+            "font_size_px": 8
+          },
+          {
+            "selector": "#stage-seed",
+            "tag": "span",
+            "text": "SEED 3847",
+            "rect": {
+              "x": 28,
+              "y": 3834.6,
+              "width": 48,
+              "height": 10
+            },
+            "font_size_px": 8
+          },
+          {
+            "selector": "section.lab.section-shell:nth-of-type(4) > div.reef-stage:nth-of-type(2) > div.stage-controls:nth-of-type(3) > div.mode-group > button:nth-of-type(1)",
+            "tag": "button",
+            "text": "Reef",
+            "rect": {
+              "x": 26,
+              "y": 4242.6,
+              "width": 32,
+              "height": 34
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.lab.section-shell:nth-of-type(4) > div.reef-stage:nth-of-type(2) > div.stage-controls:nth-of-type(3) > div.mode-group > button:nth-of-type(2)",
+            "tag": "button",
+            "text": "Specimen",
+            "rect": {
+              "x": 73,
+              "y": 4242.6,
+              "width": 54.9,
+              "height": 34
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.lab.section-shell:nth-of-type(4) > div.reef-stage:nth-of-type(2) > div.stage-controls:nth-of-type(3) > div.mode-group > button:nth-of-type(3)",
+            "tag": "button",
+            "text": "Bloom",
+            "rect": {
+              "x": 142.9,
+              "y": 4242.6,
+              "width": 39.7,
+              "height": 34
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "#motion-toggle",
+            "tag": "button",
+            "text": "Reduced motion",
+            "rect": {
+              "x": 209.8,
+              "y": 4242.6,
+              "width": 84.2,
+              "height": 34
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "main > section.lab.section-shell:nth-of-type(4) > div.lab-console:nth-of-type(3) > div:nth-of-type(1) > label",
+            "tag": "label",
+            "text": "A repeatable accident",
+            "rect": {
+              "x": 24,
+              "y": 4312.6,
+              "width": 156.6,
+              "height": 16.5
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "#replay-seed",
+            "tag": "button",
+            "text": "Replay",
+            "rect": {
+              "x": 139,
+              "y": 4334.1,
+              "width": 41.6,
+              "height": 29
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "#new-colony",
+            "tag": "button",
+            "text": "Surprise me ↗",
+            "rect": {
+              "x": 24,
+              "y": 4378.1,
+              "width": 115.4,
+              "height": 43.4
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "main > section.lab.section-shell:nth-of-type(4) > div.lab-console:nth-of-type(3) > button.button.coral:nth-of-type(1) > span",
+            "tag": "span",
+            "text": "↗",
+            "rect": {
+              "x": 114.4,
+              "y": 4392.1,
+              "width": 11,
+              "height": 15.4
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "#save-colony",
+            "tag": "button",
+            "text": "Keep this version +",
+            "rect": {
+              "x": 154.4,
+              "y": 4378.1,
+              "width": 138.4,
+              "height": 43.4
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "main > section.lab.section-shell:nth-of-type(4) > div.lab-console:nth-of-type(3) > button.button.line:nth-of-type(2) > span",
+            "tag": "span",
+            "text": "+",
+            "rect": {
+              "x": 272.3,
+              "y": 4392.1,
+              "width": 6.5,
+              "height": 15.4
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "#sound-toggle",
+            "tag": "button",
+            "text": "Sound off ◌",
+            "rect": {
+              "x": 24,
+              "y": 4436.5,
+              "width": 100,
+              "height": 44.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "main > section.lab.section-shell:nth-of-type(4) > div.lab-console:nth-of-type(3) > div.sound-control:nth-of-type(2) > label",
+            "tag": "label",
+            "text": "Volume",
+            "rect": {
+              "x": 24,
+              "y": 4496.6,
+              "width": 185.8,
+              "height": 20
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "#lab-status",
+            "tag": "p",
+            "text": "Real seeded generative art. Original synthesized sound, only when you turn it on. No provider calls.",
+            "rect": {
+              "x": 24,
+              "y": 4546.6,
+              "width": 272,
+              "height": 36.3
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.lab.section-shell:nth-of-type(4) > p.small-note:nth-of-type(2)",
+            "tag": "p",
+            "text": "Keep up to two compositions in this page session to compare and restore. Seeds reproduce the structure; motion and pointer position can change the exact frame. Downloads preserve t",
+            "rect": {
+              "x": 24,
+              "y": 4617.9,
+              "width": 272,
+              "height": 72.6
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.bridge.section-shell:nth-of-type(5) > p.eyebrow:nth-of-type(1)",
+            "tag": "p",
+            "text": "THE SITE IS PART OF THE STORY",
+            "rect": {
+              "x": 24,
+              "y": 4821.5,
+              "width": 272,
+              "height": 17
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "main > section.skills-section.section-shell:nth-of-type(6) > div.section-heading:nth-of-type(1) > div > p.eyebrow",
+            "tag": "p",
+            "text": "03 — MEET THE COLONY",
+            "rect": {
+              "x": 24,
+              "y": 5559.1,
+              "width": 272,
+              "height": 17
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(1)",
+            "tag": "button",
+            "text": "Explore",
+            "rect": {
+              "x": 24,
+              "y": 5868,
+              "width": 49.6,
+              "height": 36.5
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(2)",
+            "tag": "button",
+            "text": "Orient",
+            "rect": {
+              "x": 80.1,
+              "y": 5868,
+              "width": 44.4,
+              "height": 36.5
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(3)",
+            "tag": "button",
+            "text": "Invent",
+            "rect": {
+              "x": 130.9,
+              "y": 5868,
+              "width": 44,
+              "height": 36.5
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(4)",
+            "tag": "button",
+            "text": "Shape",
+            "rect": {
+              "x": 181.4,
+              "y": 5868,
+              "width": 42.6,
+              "height": 36.5
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(5)",
+            "tag": "button",
+            "text": "Prove",
+            "rect": {
+              "x": 24,
+              "y": 5904.5,
+              "width": 40.7,
+              "height": 36.5
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > details.atlas-browse > summary",
+            "tag": "summary",
+            "text": "All 19 skills ↗",
+            "rect": {
+              "x": 228,
+              "y": 5881.5,
+              "width": 68,
+              "height": 46
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "div.atlas-root:nth-of-type(2) > div.atlas-main:nth-of-type(2) > article.atlas-feature > div.atlas-heading:nth-of-type(2) > p.atlas-index:nth-of-type(1)",
+            "tag": "p",
+            "text": "01 / XENIA",
+            "rect": {
+              "x": 41,
+              "y": 6008,
+              "width": 238,
+              "height": 11
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > article.atlas-feature > div.atlas-heading:nth-of-type(2) > div.atlas-stepper > span",
+            "tag": "span",
+            "text": "Explore the colony",
+            "rect": {
+              "x": 97,
+              "y": 6230.5,
+              "width": 91.9,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "div.atlas-root:nth-of-type(2) > div.atlas-main:nth-of-type(2) > section.atlas-demo > div.atlas-demo-head > span.atlas-demo-label:nth-of-type(1)",
+            "tag": "span",
+            "text": "TRY THE IDEA",
+            "rect": {
+              "x": 42,
+              "y": 6640,
+              "width": 80.1,
+              "height": 11
+            },
+            "font_size_px": 10
+          },
+          {
+            "selector": "div.atlas-root:nth-of-type(2) > div.atlas-main:nth-of-type(2) > section.atlas-demo > div.atlas-demo-head > span.atlas-demo-note:nth-of-type(2)",
+            "tag": "span",
+            "text": "Local illustration · no agent or provider call",
+            "rect": {
+              "x": 42,
+              "y": 6663.4,
+              "width": 236,
+              "height": 18.1
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > details.atlas-depth > div.atlas-copy-grid > section:nth-of-type(1) > h4",
+            "tag": "h4",
+            "text": "The problem it solves",
+            "rect": {
+              "x": 28,
+              "y": 7025.4,
+              "width": 264,
+              "height": 12
+            },
+            "font_size_px": 11
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > details.atlas-depth > div.atlas-copy-grid > section:nth-of-type(2) > h4",
+            "tag": "h4",
+            "text": "What it makes possible",
+            "rect": {
+              "x": 28,
+              "y": 7201.9,
+              "width": 264,
+              "height": 12
+            },
+            "font_size_px": 11
+          }
+        ],
+        "low_contrast_text": [],
+        "missing_alt": [],
+        "unnamed_interactive": [],
+        "gradients": [
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.water-light:nth-of-type(2)",
+            "tag": "div",
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 920
+            },
+            "background_image": "radial-gradient(at 75% 0%, rgba(129, 216, 219, 0.145), rgba(0, 0, 0, 0) 58%)"
+          },
+          {
+            "selector": "#living-lab",
+            "tag": "section",
+            "text": "02 — A LITTLE UNCERTAINTY. A NEW POSSIBILITY. Don't just look. Change the current. Meet a colony that never has to be the same twice. Change its form, feel its rhythm, then keep th",
+            "rect": {
+              "x": 0,
+              "y": 3389.9,
+              "width": 320,
+              "height": 1365.6
+            },
+            "background_image": "radial-gradient(at 60% 40%, rgb(23, 53, 61), rgb(12, 25, 31) 65%)"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.lab.section-shell:nth-of-type(4) > div.reef-stage:nth-of-type(2)",
+            "tag": "div",
+            "text": "X / LIVING SYSTEM SEED 3847 Move gently. The colony follows your current. Reef Specimen Bloom Reduced motion",
+            "rect": {
+              "x": 12,
+              "y": 3797.6,
+              "width": 296,
+              "height": 490
+            },
+            "background_image": "radial-gradient(at 60% 40%, rgb(28, 53, 64), rgb(7, 21, 27) 75%)"
+          },
+          {
+            "selector": "#skills",
+            "tag": "section",
+            "text": "03 — MEET THE COLONY Find your next creative obsession. Nineteen ways to get somewhere you haven’t been. Pick a skill. Change something. See what happens. Explore Orient Invent Sha",
+            "rect": {
+              "x": 0,
+              "y": 5494.1,
+              "width": 320,
+              "height": 1587.3
+            },
+            "background_image": "linear-gradient(rgb(12, 25, 31), rgb(23, 43, 46) 55%, rgb(12, 25, 31))"
+          }
+        ],
+        "backdrop_filters": [
+          {
+            "selector": "html",
+            "tag": "html",
+            "text": "Skip to content xenia The idea Living lab The skills Start creating ↗ A COLONY OF CREATIVE POSSIBILITIES Make something that stays with people. You can see it in your head. Let's m",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 8704.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion",
+            "tag": "body",
+            "text": "Skip to content xenia The idea Living lab The skills Start creating ↗ A COLONY OF CREATIVE POSSIBILITIES Make something that stays with people. You can see it in your head. Let's m",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 8704.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > a.skip-link",
+            "tag": "a",
+            "text": "Skip to content",
+            "rect": {
+              "x": 20,
+              "y": -100,
+              "width": 137.2,
+              "height": 54.4
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header",
+            "tag": "header",
+            "text": "xenia The idea Living lab The skills Start creating ↗",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 80.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.wordmark:nth-of-type(1)",
+            "tag": "a",
+            "text": "xenia",
+            "rect": {
+              "x": 22,
+              "y": 22.6,
+              "width": 110,
+              "height": 34
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.wordmark:nth-of-type(1) > svg",
+            "tag": "svg",
+            "text": "",
+            "rect": {
+              "x": 22,
+              "y": 22.6,
+              "width": 26,
+              "height": 34
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > header.site-header > a.wordmark:nth-of-type(1) > svg > g",
+            "tag": "g",
+            "text": "",
+            "rect": {
+              "x": 23.3,
+              "y": 27.9,
+              "width": 23.4,
+              "height": 23.4
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "header.site-header > a.wordmark:nth-of-type(1) > svg > g > path:nth-of-type(1)",
+            "tag": "path",
+            "text": "",
+            "rect": {
+              "x": 23.3,
+              "y": 27.9,
+              "width": 23.4,
+              "height": 23.4
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "header.site-header > a.wordmark:nth-of-type(1) > svg > g > path:nth-of-type(2)",
+            "tag": "path",
+            "text": "",
+            "rect": {
+              "x": 26.5,
+              "y": 31.1,
+              "width": 16.9,
+              "height": 16.9
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.wordmark:nth-of-type(1) > span",
+            "tag": "span",
+            "text": "xenia",
+            "rect": {
+              "x": 58,
+              "y": 24.3,
+              "width": 74,
+              "height": 30.6
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > nav",
+            "tag": "nav",
+            "text": "The idea Living lab The skills",
+            "rect": {
+              "x": 22,
+              "y": 88,
+              "width": 276,
+              "height": 18.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > nav > a:nth-of-type(1)",
+            "tag": "a",
+            "text": "The idea",
+            "rect": {
+              "x": 22,
+              "y": 88,
+              "width": 45,
+              "height": 18.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > nav > a:nth-of-type(2)",
+            "tag": "a",
+            "text": "Living lab",
+            "rect": {
+              "x": 133.2,
+              "y": 88,
+              "width": 50,
+              "height": 18.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > nav > a:nth-of-type(3)",
+            "tag": "a",
+            "text": "The skills",
+            "rect": {
+              "x": 249.5,
+              "y": 88,
+              "width": 48.5,
+              "height": 18.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.nav-start:nth-of-type(2)",
+            "tag": "a",
+            "text": "Start creating ↗",
+            "rect": {
+              "x": 195.4,
+              "y": 22,
+              "width": 102.6,
+              "height": 35.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > header.site-header > a.nav-start:nth-of-type(2) > span",
+            "tag": "span",
+            "text": "↗",
+            "rect": {
+              "x": 286.7,
+              "y": 33,
+              "width": 11.3,
+              "height": 12
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "#main",
+            "tag": "main",
+            "text": "A COLONY OF CREATIVE POSSIBILITIES Make something that stays with people. You can see it in your head. Let's make everyone else feel it. Enter the living lab ↓ Meet your creative c",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 8440.4
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "#top",
+            "tag": "section",
+            "text": "A COLONY OF CREATIVE POSSIBILITIES Make something that stays with people. You can see it in your head. Let's make everyone else feel it. Enter the living lab ↓ Meet your creative c",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 920
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-world:nth-of-type(1)",
+            "tag": "div",
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 920
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.water-light:nth-of-type(2)",
+            "tag": "div",
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 920
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3)",
+            "tag": "div",
+            "text": "A COLONY OF CREATIVE POSSIBILITIES Make something that stays with people. You can see it in your head. Let's make everyone else feel it. Enter the living lab ↓ Meet your creative c",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 793.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > p.eyebrow:nth-of-type(1)",
+            "tag": "p",
+            "text": "A COLONY OF CREATIVE POSSIBILITIES",
+            "rect": {
+              "x": 20,
+              "y": 180,
+              "width": 260,
+              "height": 15.3
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > p.eyebrow:nth-of-type(1) > span.live-dot",
+            "tag": "span",
+            "text": "",
+            "rect": {
+              "x": 20,
+              "y": 183,
+              "width": 6,
+              "height": 6
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "#hero-title",
+            "tag": "h1",
+            "text": "Make something that stays with people.",
+            "rect": {
+              "x": 20,
+              "y": 220.3,
+              "width": 280,
+              "height": 217.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > h1 > em",
+            "tag": "em",
+            "text": "stays",
+            "rect": {
+              "x": 114.5,
+              "y": 325.2,
+              "width": 112.3,
+              "height": 62
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > p.hero-deck:nth-of-type(2)",
+            "tag": "p",
+            "text": "You can see it in your head. Let's make everyone else feel it.",
+            "rect": {
+              "x": 20,
+              "y": 468,
+              "width": 280,
+              "height": 49.5
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > div.hero-actions",
+            "tag": "div",
+            "text": "Enter the living lab ↓ Meet your creative colony ↗",
+            "rect": {
+              "x": 20,
+              "y": 552.5,
+              "width": 280,
+              "height": 90.6
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > div.hero-actions > a.button.coral:nth-of-type(1)",
+            "tag": "a",
+            "text": "Enter the living lab ↓",
+            "rect": {
+              "x": 20,
+              "y": 552.5,
+              "width": 197.4,
+              "height": 48.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > div.hero-actions > a.button.coral:nth-of-type(1) > span",
+            "tag": "span",
+            "text": "↓",
+            "rect": {
+              "x": 185.7,
+              "y": 568.5,
+              "width": 8.7,
+              "height": 16.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > div.hero-actions > a.quiet-link:nth-of-type(2)",
+            "tag": "a",
+            "text": "Meet your creative colony ↗",
+            "rect": {
+              "x": 20,
+              "y": 623.3,
+              "width": 155.3,
+              "height": 19.8
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-foot:nth-of-type(4)",
+            "tag": "div",
+            "text": "Creative direction for your AI agent. Unusual ideas. Coherent worlds. Work that works.",
+            "rect": {
+              "x": 24,
+              "y": 861,
+              "width": 272,
+              "height": 31
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.hero:nth-of-type(1) > div.hero-foot:nth-of-type(4) > p",
+            "tag": "p",
+            "text": "Creative direction for your AI agent. Unusual ideas. Coherent worlds. Work that works.",
+            "rect": {
+              "x": 24,
+              "y": 861,
+              "width": 224.5,
+              "height": 31
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2)",
+            "tag": "section",
+            "text": "FOR THE IDEA YOU HAVEN'T QUITE MADE YET Not another version of everything else. You don't need more output. You need the moment when a half-formed thought becomes something you wan",
+            "rect": {
+              "x": 0,
+              "y": 920,
+              "width": 320,
+              "height": 927.3
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > p.eyebrow",
+            "tag": "p",
+            "text": "FOR THE IDEA YOU HAVEN'T QUITE MADE YET",
+            "rect": {
+              "x": 24,
+              "y": 985,
+              "width": 272,
+              "height": 34
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "#desire-title",
+            "tag": "h2",
+            "text": "Not another version of everything else.",
+            "rect": {
+              "x": 24,
+              "y": 1047,
+              "width": 272,
+              "height": 170.3
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > h2 > em",
+            "tag": "em",
+            "text": "everything else.",
+            "rect": {
+              "x": 24,
+              "y": 1129.1,
+              "width": 226.3,
+              "height": 90.6
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-body:nth-of-type(1)",
+            "tag": "div",
+            "text": "You don't need more output. You need the moment when a half-formed thought becomes something you want to show someone. Xenia helps your agent find a point of view, make it tangible",
+            "rect": {
+              "x": 24,
+              "y": 1245.3,
+              "width": 272,
+              "height": 399.6
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-body:nth-of-type(1) > p:nth-of-type(1)",
+            "tag": "p",
+            "text": "You don't need more output. You need the moment when a half-formed thought becomes something you want to show someone.",
+            "rect": {
+              "x": 24,
+              "y": 1252.3,
+              "width": 272,
+              "height": 194.3
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-body:nth-of-type(1) > p:nth-of-type(2)",
+            "tag": "p",
+            "text": "Xenia helps your agent find a point of view, make it tangible, and keep what makes it special all the way to the finished work. A launch people remember. A product that feels like ",
+            "rect": {
+              "x": 24,
+              "y": 1471.6,
+              "width": 272,
+              "height": 173.3
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2)",
+            "tag": "div",
+            "text": "For founders with something to say. For designers chasing a feeling. For makers who refuse the default.",
+            "rect": {
+              "x": 24,
+              "y": 1677.8,
+              "width": 272,
+              "height": 104.4
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2) > span:nth-of-type(1)",
+            "tag": "span",
+            "text": "For founders with something to say.",
+            "rect": {
+              "x": 24,
+              "y": 1703.8,
+              "width": 272,
+              "height": 18.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2) > span:nth-of-type(2)",
+            "tag": "span",
+            "text": "For designers chasing a feeling.",
+            "rect": {
+              "x": 24,
+              "y": 1734,
+              "width": 272,
+              "height": 18.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.desire.section-shell:nth-of-type(2) > div.desire-notes:nth-of-type(2) > span:nth-of-type(3)",
+            "tag": "span",
+            "text": "For makers who refuse the default.",
+            "rect": {
+              "x": 24,
+              "y": 1764.1,
+              "width": 272,
+              "height": 18.1
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "#brand",
+            "tag": "section",
+            "text": "XENIA / SOFT CORAL, STRONG IDEA An artistic interpretation, not a biological simulation. WHY XENIA? Many parts. One living thing. Xenia coral is made of small, soft polyps with eig",
+            "rect": {
+              "x": 0,
+              "y": 1847.3,
+              "width": 320,
+              "height": 1542.6
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen",
+            "tag": "figure",
+            "text": "XENIA / SOFT CORAL, STRONG IDEA An artistic interpretation, not a biological simulation.",
+            "rect": {
+              "x": 24,
+              "y": 2867.5,
+              "width": 272,
+              "height": 457.4
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen > img",
+            "tag": "img",
+            "text": "",
+            "rect": {
+              "x": 24,
+              "y": 2867.5,
+              "width": 272,
+              "height": 410
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen > figcaption",
+            "tag": "figcaption",
+            "text": "XENIA / SOFT CORAL, STRONG IDEA An artistic interpretation, not a biological simulation.",
+            "rect": {
+              "x": 24,
+              "y": 3292.5,
+              "width": 272,
+              "height": 32.4
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "main > section.brand.section-shell:nth-of-type(3) > figure.brand-specimen > figcaption > span",
+            "tag": "span",
+            "text": "An artistic interpretation, not a biological simulation.",
+            "rect": {
+              "x": 24,
+              "y": 3311.7,
+              "width": 217.5,
+              "height": 10
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "html > body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > div.brand-story",
+            "tag": "div",
+            "text": "WHY XENIA? Many parts. One living thing. Xenia coral is made of small, soft polyps with eight feathery tentacles. They open and close in a remarkable pulsing movement. That became ",
+            "rect": {
+              "x": 24,
+              "y": 1912.3,
+              "width": 272,
+              "height": 905.3
+            },
+            "backdrop_filter": "none"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.brand.section-shell:nth-of-type(3) > div.brand-story > p.eyebrow:nth-of-type(1)",
+            "tag": "p",
+            "text": "WHY XENIA?",
+            "rect": {
+              "x": 24,
+              "y": 1912.3,
+              "width": 272,
+              "height": 17
+            },
+            "backdrop_filter": "none"
+          }
+        ],
+        "shadows": [
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1)",
+            "tag": "div",
+            "text": "Explore Orient Invent Shape Prove All 19 skills ↗",
+            "rect": {
+              "x": 16,
+              "y": 5860,
+              "width": 288,
+              "height": 89
+            },
+            "box_shadow": "rgba(0, 0, 0, 0.333) 0px 12px 35px 0px",
+            "text_shadow": "none"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > details.atlas-browse > div.atlas-menu",
+            "tag": "div",
+            "text": "XeniaProject SetupDirection ExplorerAmbition AmplifierExperience LabMedia RouterMusic EnrichmentMultimodal SystemBrief ForgeCreative SeedsDesign DirectorImage EnrichmentMotion Enri",
+            "rect": {
+              "x": 8,
+              "y": 5939.5,
+              "width": 288,
+              "height": 540
+            },
+            "box_shadow": "rgba(0, 0, 0, 0.467) 0px 20px 60px 0px",
+            "text_shadow": "none"
+          },
+          {
+            "selector": "main > section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-main:nth-of-type(2) > section.atlas-demo",
+            "tag": "section",
+            "text": "TRY THE IDEA Local illustration · no agent or provider call Ask Xenia to reshape this page find a stronger direction prove this release Assemble route",
+            "rect": {
+              "x": 24,
+              "y": 6609,
+              "width": 272,
+              "height": 262
+            },
+            "box_shadow": "rgba(0, 0, 0, 0.133) 0px 12px 25px 0px",
+            "text_shadow": "none"
+          }
+        ],
+        "fixed_or_sticky": [
+          {
+            "selector": "html > body.motion-off.reduced-motion > a.skip-link",
+            "tag": "a",
+            "text": "Skip to content",
+            "rect": {
+              "x": 20,
+              "y": -100,
+              "width": 137.2,
+              "height": 54.4
+            },
+            "position": "fixed"
+          },
+          {
+            "selector": "body.motion-off.reduced-motion > main > section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1)",
+            "tag": "div",
+            "text": "Explore Orient Invent Shape Prove All 19 skills ↗",
+            "rect": {
+              "x": 16,
+              "y": 5860,
+              "width": 288,
+              "height": 89
+            },
+            "position": "sticky"
+          }
+        ],
+        "animated": [],
+        "transitioned": [],
+        "large_radius": [
+          {
+            "selector": "main > section.hero:nth-of-type(1) > div.hero-content:nth-of-type(3) > p.eyebrow:nth-of-type(1) > span.live-dot",
+            "tag": "span",
+            "text": "",
+            "rect": {
+              "x": 20,
+              "y": 183,
+              "width": 6,
+              "height": 6
+            },
+            "border_radius": "50% 50% 50% 50%"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(1)",
+            "tag": "button",
+            "text": "Explore",
+            "rect": {
+              "x": 24,
+              "y": 5868,
+              "width": 49.6,
+              "height": 36.5
+            },
+            "border_radius": "30px 30px 30px 30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(2)",
+            "tag": "button",
+            "text": "Orient",
+            "rect": {
+              "x": 80.1,
+              "y": 5868,
+              "width": 44.4,
+              "height": 36.5
+            },
+            "border_radius": "30px 30px 30px 30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(3)",
+            "tag": "button",
+            "text": "Invent",
+            "rect": {
+              "x": 130.9,
+              "y": 5868,
+              "width": 44,
+              "height": 36.5
+            },
+            "border_radius": "30px 30px 30px 30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(4)",
+            "tag": "button",
+            "text": "Shape",
+            "rect": {
+              "x": 181.4,
+              "y": 5868,
+              "width": 42.6,
+              "height": 36.5
+            },
+            "border_radius": "30px 30px 30px 30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(5)",
+            "tag": "button",
+            "text": "Prove",
+            "rect": {
+              "x": 24,
+              "y": 5904.5,
+              "width": 40.7,
+              "height": 36.5
+            },
+            "border_radius": "30px 30px 30px 30px"
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > article.atlas-feature > div.atlas-heading:nth-of-type(2) > div.atlas-stepper > button:nth-of-type(1)",
+            "tag": "button",
+            "text": "←",
+            "rect": {
+              "x": 41,
+              "y": 6217.6,
+              "width": 44,
+              "height": 44
+            },
+            "border_radius": "50% 50% 50% 50%"
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > article.atlas-feature > div.atlas-heading:nth-of-type(2) > div.atlas-stepper > button:nth-of-type(2)",
+            "tag": "button",
+            "text": "→",
+            "rect": {
+              "x": 200.9,
+              "y": 6217.6,
+              "width": 44,
+              "height": 44
+            },
+            "border_radius": "50% 50% 50% 50%"
+          }
+        ],
+        "pill_like": [
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(1)",
+            "tag": "button",
+            "text": "Explore",
+            "rect": {
+              "x": 24,
+              "y": 5868,
+              "width": 49.6,
+              "height": 36.5
+            },
+            "border_radius": "30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(2)",
+            "tag": "button",
+            "text": "Orient",
+            "rect": {
+              "x": 80.1,
+              "y": 5868,
+              "width": 44.4,
+              "height": 36.5
+            },
+            "border_radius": "30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(3)",
+            "tag": "button",
+            "text": "Invent",
+            "rect": {
+              "x": 130.9,
+              "y": 5868,
+              "width": 44,
+              "height": 36.5
+            },
+            "border_radius": "30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(4)",
+            "tag": "button",
+            "text": "Shape",
+            "rect": {
+              "x": 181.4,
+              "y": 5868,
+              "width": 42.6,
+              "height": 36.5
+            },
+            "border_radius": "30px"
+          },
+          {
+            "selector": "section.skills-section.section-shell:nth-of-type(6) > div.atlas-root:nth-of-type(2) > div.atlas-toolbar:nth-of-type(1) > nav.atlas-categories > button:nth-of-type(5)",
+            "tag": "button",
+            "text": "Prove",
+            "rect": {
+              "x": 24,
+              "y": 5904.5,
+              "width": 40.7,
+              "height": 36.5
+            },
+            "border_radius": "30px"
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > article.atlas-feature > div.atlas-heading:nth-of-type(2) > div.atlas-stepper > button:nth-of-type(1)",
+            "tag": "button",
+            "text": "←",
+            "rect": {
+              "x": 41,
+              "y": 6217.6,
+              "width": 44,
+              "height": 44
+            },
+            "border_radius": "50%"
+          },
+          {
+            "selector": "div.atlas-main:nth-of-type(2) > article.atlas-feature > div.atlas-heading:nth-of-type(2) > div.atlas-stepper > button:nth-of-type(2)",
+            "tag": "button",
+            "text": "→",
+            "rect": {
+              "x": 200.9,
+              "y": 6217.6,
+              "width": 44,
+              "height": 44
+            },
+            "border_radius": "50%"
+          }
+        ]
+      },
+      "notes": [
+        "Contrast is approximate over transparency and does not evaluate images, gradients, canvas, or video.",
+        "Counts are capped by max-evidence; inspect evidence arrays before treating counts as totals.",
+        "This report is not a complete accessibility audit."
+      ]
+    }
+  ]
+}

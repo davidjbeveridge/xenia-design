@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xenia Design Director"
+  short_description: "Automatically orchestrates distinctive visual design and production polish."
+  default_prompt: "Design or improve this visual surface end to end. Use the full technique ledger, deterministic tools first, and do not make me name each sub-skill."
+policy:
+  allow_implicit_invocation: true

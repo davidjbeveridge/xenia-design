@@ -1,0 +1,122 @@
+{
+  "iteration": 1,
+  "overall_score": 6.9,
+  "summary": "A handsome coral identity and clear floating navigator are present, but the specimens still read as one repeated landing-page template rather than a sufficiently varied living exhibition, with mobile changed states breaking the encounter.",
+  "dimensions": [
+    {
+      "id": "product-fit-clarity",
+      "score": 7.4,
+      "evidence": [
+        "desktop and mobile: named skills, concise benefit copy, the all-skills entry, and a visibly separate local-illustration disclaimer establish what this is."
+      ]
+    },
+    {
+      "id": "concept-coherence",
+      "score": 7.4,
+      "evidence": [
+        "all shown specimens keep the midnight-water, soft-coral, warm-paper, expressive-serif system coherent."
+      ]
+    },
+    {
+      "id": "conceptual-ambition",
+      "score": 6.2,
+      "evidence": [
+        "desktop: Xenia's flower, Direction's cards, Image's photograph, and Copy's type treatment are different outputs, but each is staged in the same dark rounded hero plus peach control tray."
+      ]
+    },
+    {
+      "id": "sensory-realization",
+      "score": 7.5,
+      "evidence": [
+        "desktop Image Enrichment uses a convincing luminous coral photograph and Xenia's pearlescent flower has a tactile, authored surface; motion and sound were not played or heard."
+      ]
+    },
+    {
+      "id": "composition-hierarchy",
+      "score": 6.4,
+      "evidence": [
+        "desktop: the large headline, visual result, and interaction tray establish a readable order, but the identical split layout makes four otherwise distinct exhibits feel interchangeable."
+      ]
+    },
+    {
+      "id": "typography",
+      "score": 7.5,
+      "evidence": [
+        "desktop and mobile: the cream serif with coral italic line is legible and emotionally direct, with compact mono labels providing a useful counterpoint."
+      ]
+    },
+    {
+      "id": "color-material-imagery",
+      "score": 8.0,
+      "evidence": [
+        "the deep teal, coral, pearl, and restrained lavender/mint accents feel deliberate; the underwater backdrop gives the palette material depth rather than acting as a flat theme."
+      ]
+    },
+    {
+      "id": "specificity-differentiation",
+      "score": 7.1,
+      "evidence": [
+        "Direction's three graphic languages and Image's coral crop create specific visual propositions, though the Copy before-state visibly uses the generic phrase 'Explore our innovative solution.'"
+      ]
+    },
+    {
+      "id": "restraint",
+      "score": 7.3,
+      "evidence": [
+        "the palette remains controlled and the floating top navigator replaces a documentation sidebar without adding competing chrome."
+      ]
+    },
+    {
+      "id": "interaction-motion",
+      "score": 5.0,
+      "evidence": [
+        "the supplied before/after stills demonstrate visible state consequences for Xenia and Copy, but no motion, sound, seed replay, saved-frame, or interruption behavior was operated; those qualities remain unverified."
+      ]
+    },
+    {
+      "id": "responsive-accessible",
+      "score": 5.5,
+      "evidence": [
+        "mobile default specimens preserve a clear headline-to-result order, but opened-390 and copy-after-390 show the transformed result covering the hero while the fixed nav becomes visibly clipped and context-poor."
+      ]
+    },
+    {
+      "id": "craft-detail",
+      "score": 6.7,
+      "evidence": [
+        "the large desktop shells, borders, and specimen art are polished; mobile after-states expose awkward cropping rather than an intentionally composed alternate frame."
+      ]
+    }
+  ],
+  "top_gaps": [
+    {
+      "severity": "high",
+      "location": "mobile opened-390 and copy-after-390",
+      "gap": "The changed-state composition is not mobile-authored: the expanded flower or replacement line commandeers the hero, while the top navigator is reduced to clipped fragments and the visitor loses the skill's headline and action context.",
+      "repair_intent": "Design a compact changed-state frame in which the result has a deliberate bounded stage and the active skill, route, and next action remain legible without overlap or clipped navigation.",
+      "preserve": "Keep the bold transformed result and the floating top navigation rather than reverting to a sidebar."
+    },
+    {
+      "severity": "high",
+      "location": "desktop specimen sequence",
+      "gap": "Every shown exhibit repeats the same left-copy/right-result rounded panel and peach tray, so the coral atmosphere becomes a polished skin over a conventional product carousel rather than an exhibition with changing spatial rhythm.",
+      "repair_intent": "Give a small number of specimen types genuinely different stages—e.g. let a typographic result occupy the whole field, make a direction choice a dense editorial wall, and reserve the framed image treatment for image work—while retaining a recognizable control grammar.",
+      "preserve": "Retain the dark-water field, warm paper interaction surface, generous headline scale, and direct hands-on controls."
+    },
+    {
+      "severity": "medium",
+      "location": "Copy Polish before/after exhibit",
+      "gap": "The visible before copy ('Explore our innovative solution') is exactly the generic innovation language the brief rejects, and the resulting 'Make the next move clear.' has too little authored specificity to make the transformation persuasive as a showcase moment.",
+      "repair_intent": "Use a concrete, audience-held-back example and a distinctly sharper rewrite whose typographic staging makes the decision or feeling visibly more precise.",
+      "preserve": "Keep the literal before-to-after comparison and the coral rule as a clear visual consequence."
+    }
+  ],
+  "preserve": [
+    "The floating top navigator is a strong, non-sidebar way to make the atlas feel like a destination rather than documentation.",
+    "The coral material has real presence: pearl center, pale linework, and dark-water depth create a recognizably owned visual world.",
+    "The large cream serif plus coral italic headline treatment is warm, readable, and emotionally inviting across the shown viewports.",
+    "The explicit local-illustration disclaimer and ordinary buttons/selects make the demonstrations feel honest rather than like fake agent output."
+  ],
+  "reference_ranking": [],
+  "confidence": 0.91
+}

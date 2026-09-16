@@ -1,0 +1,1 @@
+{"width":100,"height":50,"states":[{"id":"signal","objects":[{"id":"mark","anchor":"observation","x":0,"y":10,"scale":1,"opacity":1}]},{"id":"decision","objects":[{"id":"mark","anchor":"observation","x":80,"y":10,"scale":1.2,"opacity":1}]}],"transitions":[{"from":"signal","to":"decision"}]}

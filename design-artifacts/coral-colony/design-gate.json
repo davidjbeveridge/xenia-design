@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "kind": "xenia-production-gate",
+  "status": "FAIL",
+  "strict": false,
+  "critic_score": 8.8,
+  "critic_threshold": 9.0,
+  "functional": {
+    "passed": 5,
+    "total": 5
+  },
+  "summary": {
+    "active_failures": 5,
+    "active_warnings": 2,
+    "waived": 0,
+    "by_code": {
+      "copy.duplicates": 1,
+      "copy.findings": 1,
+      "critic.score": 1,
+      "experience-review.listening_evidence": 1,
+      "experience-review.mismatched": 1,
+      "experience-review.protected-quality": 1,
+      "experience-review.status": 1
+    }
+  },
+  "issues": [
+    {
+      "code": "critic.score",
+      "level": "fail",
+      "message": "Critic score 8.80 is below threshold 9.00.",
+      "source": "design-artifacts/coral-colony/final-critic.json",
+      "evidence": {
+        "score": 8.8,
+        "threshold": 9.0
+      },
+      "waived": false,
+      "waiver": null
+    },
+    {
+      "code": "experience-review.status",
+      "level": "fail",
+      "message": "Experience review did not pass (unresolved).",
+      "source": "design-artifacts/coral-colony/experience-review.json",
+      "evidence": {
+        "status": "unresolved"
+      },
+      "waived": false,
+      "waiver": null
+    },
+    {
+      "code": "experience-review.mismatched",
+      "level": "fail",
+      "message": "Baseline and candidate archives do not share matching context.",
+      "source": "design-artifacts/coral-colony/experience-review.json",
+      "evidence": {
+        "matching_context": false
+      },
+      "waived": false,
+      "waiver": null
+    },
+    {
+      "code": "experience-review.protected-quality",
+      "level": "fail",
+      "message": "Protected quality is unverified.",
+      "source": "design-artifacts/coral-colony/experience-review.json",
+      "evidence": {
+        "quality": {
+          "name": "temporal and musical artistic quality",
+          "status": "unverified",
+          "evidence": [
+            "functional.json"
+          ]
+        }
+      },
+      "waived": false,
+      "waiver": null
+    },
+    {
+      "code": "experience-review.listening_evidence",
+      "level": "fail",
+      "message": "Experience review requires listening_evidence as a nonempty list of strings.",
+      "source": "design-artifacts/coral-colony/experience-review.json",
+      "evidence": {
+        "listening_evidence": []
+      },
+      "waived": false,
+      "waiver": null
+    },
+    {
+      "code": "copy.findings",
+      "level": "warn",
+      "message": "Copy lint has 8 unresolved review signals.",
+      "source": "design-artifacts/coral-colony/copy-lint.json",
+      "evidence": {
+        "count": 8,
+        "by_signal": {
+          "long-ui-string": 8
+        }
+      },
+      "waived": false,
+      "waiver": null
+    },
+    {
+      "code": "copy.duplicates",
+      "level": "warn",
+      "message": "Copy inventory has 1 duplicate groups to review.",
+      "source": "design-artifacts/coral-colony/copy-lint.json",
+      "evidence": {
+        "count": 1
+      },
+      "waived": false,
+      "waiver": null
+    }
+  ],
+  "limitations": [
+    "Machine-readable evidence does not replace direct render review.",
+    "Runtime contrast and clipping checks can produce false positives and should be verified before waiver.",
+    "PASS does not claim complete accessibility, browser coverage, or pixel-perfect fidelity."
+  ]
+}

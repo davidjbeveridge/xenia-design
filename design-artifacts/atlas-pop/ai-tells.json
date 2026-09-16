@@ -1,0 +1,387 @@
+{
+  "schema_version": 1,
+  "kind": "ai-tell-review-signals",
+  "authorship_inference": "not-performed",
+  "root": "/Users/davidjbeveridge/src/visual-design-skills/site",
+  "summary": {
+    "files_scanned": 18,
+    "bytes_scanned": 130443,
+    "distinct_signals": 5,
+    "total_signal_matches": 17,
+    "aggregate_findings": 1,
+    "clusters": 1,
+    "category_matches": {
+      "component-anatomy": 1,
+      "decoration": 1,
+      "motion": 4,
+      "surface": 11
+    }
+  },
+  "signals": [
+    {
+      "id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "count": 9
+    },
+    {
+      "id": "infinite-animation",
+      "category": "motion",
+      "severity": "medium",
+      "description": "Infinite animation; verify that persistent movement communicates something useful.",
+      "count": 4
+    },
+    {
+      "id": "backdrop-blur",
+      "category": "surface",
+      "severity": "medium",
+      "description": "Backdrop blur or glass treatment; verify contrast, performance, and purpose.",
+      "count": 2
+    },
+    {
+      "id": "extreme-radius",
+      "category": "component-anatomy",
+      "severity": "low",
+      "description": "Very large radius or full rounding; inspect for indiscriminate pills and soft cards.",
+      "count": 1
+    },
+    {
+      "id": "sparkle-decoration",
+      "category": "decoration",
+      "severity": "medium",
+      "description": "Sparkle/star decoration is a common generic AI-product motif.",
+      "count": 1
+    }
+  ],
+  "aggregate_findings": [
+    {
+      "id": "container-vocabulary-saturation",
+      "category": "component-anatomy",
+      "severity": "medium",
+      "description": "Heavy card/tile/panel vocabulary can indicate container-first composition.",
+      "count": 22,
+      "minimum_matches": 18,
+      "evidence": [
+        {
+          "file": "index.html",
+          "line": 57,
+          "column": 21,
+          "excerpt": "<div class=\"install-panel\"><p class=\"eyebrow\">Get Xenia into your agent</p><div class=\"install-code\"><button id=\"copy-install\" type=\"button\">Copy commands</button><pre><code>git cl…"
+        },
+        {
+          "file": "specimens.css",
+          "line": 1,
+          "column": 998,
+          "excerpt": "…etter-spacing:.08em}.specimen-small-label,.specimen-poster-label,.specimen-panel-label{fill:var(--s-ink);font:600 10px ui-monospace,monospace;letter-spacing:.12em}.specimen-poster-…"
+        },
+        {
+          "file": "specimens.css",
+          "line": 1,
+          "column": 1119,
+          "excerpt": "…-monospace,monospace;letter-spacing:.12em}.specimen-poster-label,.specimen-panel-label{fill:var(--s-paper)}.specimen-card{fill:var(--s-paper)}.specimen-card-title{fill:var(--s-ink)…"
+        },
+        {
+          "file": "specimens.css",
+          "line": 1,
+          "column": 1161,
+          "excerpt": "….specimen-poster-label,.specimen-panel-label{fill:var(--s-paper)}.specimen-card{fill:var(--s-paper)}.specimen-card-title{fill:var(--s-ink);font:600 24px Georgia,serif;letter-spacin…"
+        },
+        {
+          "file": "specimens.css",
+          "line": 1,
+          "column": 1196,
+          "excerpt": "…nel-label{fill:var(--s-paper)}.specimen-card{fill:var(--s-paper)}.specimen-card-title{fill:var(--s-ink);font:600 24px Georgia,serif;letter-spacing:-.03em}.specimen-card-text{fill:v…"
+        },
+        {
+          "file": "specimens.css",
+          "line": 1,
+          "column": 1285,
+          "excerpt": "…l:var(--s-ink);font:600 24px Georgia,serif;letter-spacing:-.03em}.specimen-card-text{fill:var(--s-ink);font:12px ui-monospace,monospace}.specimen-poster{stroke:var(--s-paper);strok…"
+        },
+        {
+          "file": "specimens.css",
+          "line": 1,
+          "column": 1563,
+          "excerpt": "…r-signal{fill:#352f61}.specimen-diptych{fill:#173c43;stroke:#557379}.media-panel{stroke:var(--s-paper);stroke-width:1;transform-origin:center;transition:opacity .3s}.media-image{fi…"
+        },
+        {
+          "file": "specimens.css",
+          "line": 1,
+          "column": 3140,
+          "excerpt": "…men-pulse,.motion-ring,.wave-active{animation:none}.specimen-poster,.media-panel{transition:none}}@media(max-width:600px){.specimen-svg{min-height:280px}.specimen-svg-title{font-si…"
+        },
+        {
+          "file": "specimens.js",
+          "line": 34,
+          "column": 73,
+          "excerpt": "rect(g, 82, 92, 556, 300, { rx: 10, fill: C.paper, class: 'specimen-card' }); rect(g, 112, 125, 110, 9, { fill: C.coral }); text(g, kind === 'brief' ? 'VISUAL CONTRACT' : 'PROJECT …"
+        },
+        {
+          "file": "specimens.js",
+          "line": 34,
+          "column": 231,
+          "excerpt": "…UAL CONTRACT' : 'PROJECT PASSPORT', { x: 112, y: 165, class: 'specimen-card-title' }); const rows = kind === 'brief' ? ['identity invariant', 'signature moment', 'proof condition']…"
+        },
+        {
+          "file": "specimens.js",
+          "line": 34,
+          "column": 534,
+          "excerpt": "…stroke: '#d7cec1' }); text(g, r, { x: 112, y: y + 27, class: 'specimen-card-text' }); circle(g, 568, y + 20, 7, { fill: i === (Number(value.index) || 0) ? C.coral : C.teal }); }); …"
+        },
+        {
+          "file": "specimens.js",
+          "line": 42,
+          "column": 216,
+          "excerpt": "… = 120 + (i % 2) * 52; rect(g, x, y, 250, 190, { rx: 10, class: `media-panel media-${m}`, opacity: mode === m ? 1 : .62 }); text(g, m.toUpperCase(), { x: x + 18, y: y + 30, class: …"
+        },
+        {
+          "file": "specimens.js",
+          "line": 42,
+          "column": 335,
+          "excerpt": "… }); text(g, m.toUpperCase(), { x: x + 18, y: y + 30, class: 'specimen-panel-label' }); if (m === 'image') { circle(g, x + 130, y + 110, 47, { fill: C.coral }); crown(g, x + 95, y …"
+        },
+        {
+          "file": "specimens.js",
+          "line": 56,
+          "column": 65,
+          "excerpt": "rect(g, 78, 96, 564, 275, { fill: C.paper, class: 'specimen-card' }); const marks = kind === 'critic' ? [[145, 155, 'keep'], [360, 205, 'question'], [520, 290, 'replace']] : [[160,…"
+        },
+        {
+          "file": "specimens.js",
+          "line": 58,
+          "column": 412,
+          "excerpt": "…after · specific / usable / true' : 'before · broad / uncommitted', { x: 70, y: 300, class: 'specimen-card-text' }); frame(svg, 'COPY FITS THE JOB', after ? 'polished' : 'before');"
+        },
+        {
+          "file": "specimens.js",
+          "line": 62,
+          "column": 499,
+          "excerpt": "…class: 'specimen-check' }); text(g, item, { x: 226, y: y + 23, class: 'specimen-card-text' }); }); frame(svg, 'SHIP WHAT YOU CAN PROVE', checked ? 'gate passed' : '2 / 4 signals');"
+        },
+        {
+          "file": "styles.css",
+          "line": 1,
+          "column": 8217,
+          "excerpt": "…m:30px}.install-deck{margin-top:30px;color:#4c6060;font-size:15px}.install-panel{padding-top:10px}.install-code{background:#13262b;color:var(--paper);padding:26px;position:relative…"
+        },
+        {
+          "file": "styles.css",
+          "line": 1,
+          "column": 8560,
+          "excerpt": "…:pre-wrap;overflow-wrap:anywhere;font:12px/1.9 monospace;margin:0}.install-panel .small-note{color:#536462}.install-panel>label{display:block;font-size:12px;margin:25px 0 8px}.inst…"
+        },
+        {
+          "file": "styles.css",
+          "line": 1,
+          "column": 8601,
+          "excerpt": "…x/1.9 monospace;margin:0}.install-panel .small-note{color:#536462}.install-panel>label{display:block;font-size:12px;margin:25px 0 8px}.install-panel select{width:100%;padding:13px;…"
+        },
+        {
+          "file": "styles.css",
+          "line": 1,
+          "column": 8669,
+          "excerpt": "…nstall-panel>label{display:block;font-size:12px;margin:25px 0 8px}.install-panel select{width:100%;padding:13px;background:transparent;color:var(--ink);border:1px solid #698080;fon…"
+        },
+        {
+          "file": "styles.css",
+          "line": 1,
+          "column": 9002,
+          "excerpt": "…kground:none;border:0;padding:15px 0;color:#8a4b58;font-size:12px}.install-panel .quiet-link{display:inline-block;margin-top:20px}#copy-status{font-size:11px;display:block;margin-t…"
+        },
+        {
+          "file": "styles.css",
+          "line": 4,
+          "column": 1926,
+          "excerpt": "…}.bridge h2{font-size:36px;line-height:1.2}.install{display:block}.install-panel{padding-top:45px}.install-code{padding:19px}.install-code pre{font-size:11px}.site-footer{padding:4…"
+        }
+      ]
+    }
+  ],
+  "clusters": [
+    {
+      "id": "synthetic-saas-surface",
+      "severity": "high",
+      "description": "Gradient/glass/glow/full-radius styling appears together.",
+      "matched_signals": [
+        "gradient-declaration",
+        "backdrop-blur",
+        "extreme-radius"
+      ],
+      "minimum_distinct": 3
+    }
+  ],
+  "evidence": [
+    {
+      "signal_id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "file": "atlas.css",
+      "line": 2,
+      "column": 28,
+      "excerpt": ".skills-section{background:linear-gradient(180deg,#0c191f,#172b2e 55%,#0c191f);padding-left:4vw;padding-right:4vw}"
+    },
+    {
+      "signal_id": "backdrop-blur",
+      "category": "surface",
+      "severity": "medium",
+      "description": "Backdrop blur or glass treatment; verify contrast, performance, and purpose.",
+      "file": "atlas.css",
+      "line": 6,
+      "column": 292,
+      "excerpt": "…width:930px;margin:0 auto -30px;padding:8px 12px 8px 8px;border:1px solid #a8c1b34d;border-radius:50px;background:#102427f5;box-shadow:0 12px 35px #0005;backdrop-filter:blur(18px)}"
+    },
+    {
+      "signal_id": "extreme-radius",
+      "category": "component-anatomy",
+      "severity": "low",
+      "description": "Very large radius or full rounding; inspect for indiscriminate pills and soft cards.",
+      "file": "atlas.css",
+      "line": 6,
+      "column": 223,
+      "excerpt": "…width:930px;margin:0 auto -30px;padding:8px 12px 8px 8px;border:1px solid #a8c1b34d;border-radius:50px;background:#102427f5;box-shadow:0 12px 35px #0005;backdrop-filter:blur(18px)}"
+    },
+    {
+      "signal_id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "file": "atlas.css",
+      "line": 22,
+      "column": 83,
+      "excerpt": "…root .atlas-feature:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#10292c 25%,#10292c55),url('assets/coral-hero.png') 80% 55%/cover;opacity:.24;z-ind…"
+    },
+    {
+      "signal_id": "sparkle-decoration",
+      "category": "decoration",
+      "severity": "medium",
+      "description": "Sparkle/star decoration is a common generic AI-product motif.",
+      "file": "atlas.js",
+      "line": 24,
+      "column": 190,
+      "excerpt": "…ents</button><div class=\"atlas-clutter\" data-clutter><span>signal</span><span>badge</span><span>evidence</span><span>sparkle</span><span>action</span><span>duplicate</span></div>`,"
+    },
+    {
+      "signal_id": "infinite-animation",
+      "category": "motion",
+      "severity": "medium",
+      "description": "Infinite animation; verify that persistent movement communicates something useful.",
+      "file": "specimens.css",
+      "line": 1,
+      "column": 2412,
+      "excerpt": "…oke-width:2}.specimen-pulse{transform-box:fill-box;transform-origin:center;animation:specimen-breathe 2.5s ease-in-out infinite}.motion-ring{transform-box:fill-box;transform-origin…"
+    },
+    {
+      "signal_id": "infinite-animation",
+      "category": "motion",
+      "severity": "medium",
+      "description": "Infinite animation; verify that persistent movement communicates something useful.",
+      "file": "specimens.css",
+      "line": 1,
+      "column": 2525,
+      "excerpt": "…n-out infinite}.motion-ring{transform-box:fill-box;transform-origin:center;animation:specimen-rings 4s ease-in-out infinite}.motion-ring:nth-child(odd){animation-delay:-1.8s}.motio…"
+    },
+    {
+      "signal_id": "infinite-animation",
+      "category": "motion",
+      "severity": "medium",
+      "description": "Infinite animation; verify that persistent movement communicates something useful.",
+      "file": "specimens.css",
+      "line": 1,
+      "column": 2678,
+      "excerpt": "…nimation-delay:-1.8s}.motion-still{animation:none;opacity:.42}.wave-active{animation:specimen-wave 1s ease-in-out infinite alternate}@keyframes specimen-breathe{0%,100%{transform:s…"
+    },
+    {
+      "signal_id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "file": "styles.css",
+      "line": 1,
+      "column": 1887,
+      "excerpt": "…at}.hero:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#04141ee6 0%,#06171d9a 35%,#091b2020 69%),linear-gradient(0deg,var(--ink),transpare…"
+    },
+    {
+      "signal_id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "file": "styles.css",
+      "line": 1,
+      "column": 1951,
+      "excerpt": "…background:linear-gradient(90deg,#04141ee6 0%,#06171d9a 35%,#091b2020 69%),linear-gradient(0deg,var(--ink),transparent 26%)}.water-light{position:absolute;inset:0;z-index:-2;backgr…"
+    },
+    {
+      "signal_id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "file": "styles.css",
+      "line": 1,
+      "column": 2061,
+      "excerpt": "…nsparent 26%)}.water-light{position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 75% 0%,#81d8db25,transparent 58%);mix-blend-mode:screen;opacity:.65;animation:…"
+    },
+    {
+      "signal_id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "file": "styles.css",
+      "line": 1,
+      "column": 5258,
+      "excerpt": "…ion-heading>p{max-width:350px;font-size:15px;color:#b4c4c5}.lab{background:radial-gradient(ellipse at 60% 40%,#17353d,var(--ink) 65%);padding-bottom:70px}.reef-stage{height:660px;p…"
+    },
+    {
+      "signal_id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "file": "styles.css",
+      "line": 1,
+      "column": 5420,
+      "excerpt": "…age{height:660px;position:relative;border:1px solid var(--line);background:radial-gradient(ellipse at 60% 40%,#1c3540,#07151b 75%);overflow:hidden}.reef-stage canvas{width:100%;hei…"
+    },
+    {
+      "signal_id": "backdrop-blur",
+      "category": "surface",
+      "severity": "medium",
+      "description": "Backdrop blur or glass treatment; verify contrast, performance, and purpose.",
+      "file": "styles.css",
+      "line": 1,
+      "column": 6050,
+      "excerpt": "…ace-between;gap:20px;background:#07151bca;border-top:1px solid var(--line);backdrop-filter:blur(8px)}.stage-controls button{border:0;background:transparent;color:#b3c2c3;font-size:…"
+    },
+    {
+      "signal_id": "infinite-animation",
+      "category": "motion",
+      "severity": "medium",
+      "description": "Infinite animation; verify that persistent movement communicates something useful.",
+      "file": "styles.css",
+      "line": 1,
+      "column": 2156,
+      "excerpt": "…pse at 75% 0%,#81d8db25,transparent 58%);mix-blend-mode:screen;opacity:.65;animation:water 14s ease-in-out infinite alternate}.hero-content{padding:140px 6.5vw 130px;width:100%}.ey…"
+    },
+    {
+      "signal_id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "file": "styles.css",
+      "line": 4,
+      "column": 419,
+      "excerpt": "…f:start}.hero-world{background-position:66% center}.hero:before{background:linear-gradient(180deg,#04141ea0,#04141e30 75%,var(--ink)),linear-gradient(90deg,#04141ed9,#04141e22)}.he…"
+    },
+    {
+      "signal_id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "file": "styles.css",
+      "line": 4,
+      "column": 478,
+      "excerpt": "…fore{background:linear-gradient(180deg,#04141ea0,#04141e30 75%,var(--ink)),linear-gradient(90deg,#04141ed9,#04141e22)}.hero h1{font-size:clamp(59px,12.7vw,78px);letter-spacing:-.06…"
+    }
+  ],
+  "interpretation": "Review signals in context. Do not treat this report as an AI detector or automatic removal list."
+}

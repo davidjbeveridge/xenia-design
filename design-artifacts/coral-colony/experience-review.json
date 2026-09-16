@@ -1,0 +1,59 @@
+{
+  "status": "unresolved",
+  "composition_evidence": [
+    "review.md"
+  ],
+  "craft_evidence": [
+    "review.md"
+  ],
+  "baseline_archive": "/private/tmp/xenia-coral-archives/reef",
+  "candidate_archive": "/private/tmp/xenia-coral-archives/bloom",
+  "matching_context": false,
+  "protected_quality_regressions": [],
+  "protected_qualities": [
+    {
+      "name": "coral material presence",
+      "status": "preserved",
+      "evidence": [
+        "renders/variant-reef.png",
+        "renders/variant-bloom.png"
+      ]
+    },
+    {
+      "name": "readable emotional invitation",
+      "status": "preserved",
+      "evidence": [
+        "renders/final-hero-1440.png",
+        "renders/final-hero-390.png"
+      ]
+    },
+    {
+      "name": "user agency",
+      "status": "preserved",
+      "evidence": [
+        "functional.json"
+      ]
+    },
+    {
+      "name": "temporal and musical artistic quality",
+      "status": "unverified",
+      "evidence": [
+        "functional.json"
+      ]
+    }
+  ],
+  "rendered_evidence": [
+    "renders/variant-reef.png",
+    "renders/variant-bloom.png"
+  ],
+  "temporal_required": true,
+  "temporal_evidence": [
+    "playback/page@9c31b002e3ba198b99024cda2caa5fef.webm"
+  ],
+  "audio_required": true,
+  "listening_evidence": [],
+  "notes": [
+    "Archive comparison correctly flags mode-specific input_trace mismatch; no no-regression artistic claim inferred from tool success.",
+    "Playback captured, not treated as actual listening or complete temporal artistic review."
+  ]
+}

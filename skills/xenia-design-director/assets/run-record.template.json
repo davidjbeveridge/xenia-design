@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "task": {
+    "id": "",
+    "summary": "",
+    "scope": "greenfield"
+  },
+  "route": [],
+  "assumptions": [],
+  "artifacts": {},
+  "techniques": [
+    {"id": "external-entropy", "skill": "xenia-creative-seeds", "status": "pending", "rationale": "", "evidence": []},
+    {"id": "ambitious-directions", "skill": "xenia-direction-explorer", "status": "pending", "rationale": "", "evidence": []},
+    {"id": "ambition-amplification", "skill": "xenia-ambition-amplifier", "status": "pending", "rationale": "", "evidence": []},
+    {"id": "fresh-context-critic", "skill": "xenia-critic-loop", "status": "pending", "rationale": "", "evidence": []},
+    {"id": "image-enrichment", "skill": "xenia-image-enrichment", "status": "pending", "rationale": "", "evidence": []},
+    {"id": "motion-enrichment", "skill": "xenia-motion-enrichment", "status": "pending", "rationale": "", "evidence": []},
+    {"id": "subtraction", "skill": "xenia-subtraction", "status": "pending", "rationale": "", "evidence": []},
+    {"id": "ai-tell-removal", "skill": "xenia-ai-tell-audit", "status": "pending", "rationale": "", "evidence": []},
+    {"id": "copy-rewrite", "skill": "xenia-copy-polish", "status": "pending", "rationale": "", "evidence": []}
+  ],
+  "gate": {
+    "status": "pending",
+    "report": ""
+  }
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xenia Design Brief Forge"
+  short_description: "Turns direction and constraints into a validated visual design contract."
+  default_prompt: "Create and validate an executable visual-design brief from the available product facts and selected direction."
+policy:
+  allow_implicit_invocation: false

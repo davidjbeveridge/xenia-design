@@ -1,0 +1,44 @@
+{
+  "composition_score": {
+    "note": "Score means an authored sequence like a musical score, not a numeric grade. Duplicate acts as needed; include rest, explanation and decision.",
+    "time_authority": "",
+    "acts": [
+      {
+        "id": "",
+        "entry_trigger": "",
+        "audience_agency": "",
+        "attention_lead": "",
+        "supporting_layers": [],
+        "persists": [],
+        "changes": [],
+        "lead_follow_relationship": "",
+        "settled_or_holding_state": "",
+        "sound_cue_or_silence": "",
+        "pause_reverse_jump_overlap": "",
+        "interruption_and_resume": "",
+        "exit_or_direct_task_path": "",
+        "reduced_motion_muted_touch_adaptation": ""
+      }
+    ]
+  },
+  "experience_score": {
+    "attention": {"score": null, "evidence": ""},
+    "continuity": {"score": null, "evidence": ""},
+    "change": {"score": null, "evidence": ""},
+    "time_authority": {"score": null, "evidence": ""},
+    "rest": {"score": null, "evidence": ""},
+    "sound": {"score": null, "evidence": ""},
+    "interruption": {"score": null, "evidence": ""},
+    "adaptation": {"score": null, "evidence": ""}
+  },
+  "craft_plan": {
+    "source": "",
+    "role": "",
+    "material": "",
+    "light": "",
+    "framing": "",
+    "details": "",
+    "silent_functional_fallback": "",
+    "reduced_motion_and_touch": ""
+  }
+}

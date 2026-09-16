@@ -115,7 +115,7 @@ def run_syntax_checks(skill_dir: Path, findings: list[Finding]) -> None:
             findings.append(Finding("warning", str(path.relative_to(ROOT)), "script has a shebang but is not executable"))
 
 
-def validate_skill(name: str, primary: str, findings: list[Finding], skip_syntax: bool) -> None:
+def validate_skill(name: str, primary: str, findings: list[Finding], skip_syntax: bool, invocation: dict | None = None) -> None:
     skill_dir = SKILLS_ROOT / name
     rel = str(skill_dir.relative_to(ROOT))
     if not skill_dir.is_dir():
@@ -148,7 +148,7 @@ def validate_skill(name: str, primary: str, findings: list[Finding], skip_syntax
         findings.append(Finding("warning", rel, "agents/openai.yaml is missing"))
     else:
         openai_text = openai_path.read_text(encoding="utf-8")
-        expected = "true" if name == primary else "false"
+        expected = "true" if (invocation or {}).get(name, name == primary) else "false"
         match = re.search(r"allow_implicit_invocation:\s*(true|false)", openai_text, re.IGNORECASE)
         if not match:
             findings.append(Finding("error", str(openai_path.relative_to(ROOT)), "allow_implicit_invocation is missing"))
@@ -205,7 +205,7 @@ def main() -> int:
                     findings.append(Finding("error", "manifest.json", f"{owner} depends on itself"))
 
     for name in names:
-        validate_skill(name, primary, findings, args.skip_script_syntax)
+        validate_skill(name, primary, findings, args.skip_script_syntax, manifest.get("implicit_invocation", {}))
 
     # Root documentation links and installer syntax.
     for root_doc in (ROOT / "README.md", ROOT / "INSTALL.md", ROOT / "NOTICE.md"):

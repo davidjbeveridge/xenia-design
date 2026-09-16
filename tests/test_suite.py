@@ -31,7 +31,7 @@ def run(*args: str, input_text: str | None = None, check: bool = True) -> subpro
 
 
 class SeedTests(unittest.TestCase):
-    script = ROOT / "skills" / "creative-seeds" / "scripts" / "seedkit.py"
+    script = ROOT / "skills" / "xenia-creative-seeds" / "scripts" / "seedkit.py"
 
     def test_seedkit_is_reproducible(self) -> None:
         command = [PYTHON, self.script, "string", "--length", "48", "--seed", "stable-a", "--format", "json"]
@@ -48,8 +48,32 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(len(set(result["values"])), 50)
 
 
+class NamespaceMigrationTests(unittest.TestCase):
+    def test_xenia_manifest_has_alias_and_complete_dependency_closure(self) -> None:
+        manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(manifest["name"], "xenia-design")
+        self.assertEqual(manifest["version"], "3.0.0")
+        self.assertEqual(manifest["primary_skill"], "xenia")
+        self.assertIn("xenia", manifest["skills"])
+        self.assertTrue(manifest["implicit_invocation"]["xenia"])
+        self.assertEqual(manifest["dependencies"]["xenia"], ["xenia-design-director"])
+        closure = set()
+        pending = ["xenia"]
+        while pending:
+            name = pending.pop()
+            if name in closure:
+                continue
+            closure.add(name)
+            pending.extend(manifest["dependencies"].get(name, []))
+        self.assertEqual(closure, set(manifest["skills"]))
+
+    def test_xenia_alias_delegates_to_canonical_director(self) -> None:
+        alias = (ROOT / "skills" / "xenia" / "SKILL.md").read_text(encoding="utf-8")
+        self.assertIn("../xenia-design-director/SKILL.md", alias)
+
+
 class DirectionTests(unittest.TestCase):
-    script = ROOT / "skills" / "design-direction-explorer" / "scripts" / "direction_matrix.py"
+    script = ROOT / "skills" / "xenia-direction-explorer" / "scripts" / "direction_matrix.py"
 
     def test_direction_matrix_is_reproducible_and_unique(self) -> None:
         command = [PYTHON, self.script, "--count", "8", "--seed", "direction-a", "--format", "json"]
@@ -60,9 +84,26 @@ class DirectionTests(unittest.TestCase):
         self.assertEqual(len(signatures), len(set(signatures)))
 
 
+class AmbitionTests(unittest.TestCase):
+    script = ROOT / "skills" / "xenia-ambition-amplifier" / "scripts" / "entropy_packet.py"
+
+    def test_entropy_packet_replays_and_accepts_ambition_record(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            record = Path(temp) / "record.json"
+            packet = Path(temp) / "packet.json"
+            record.write_text(json.dumps({"brief": {
+                "ordinary_inputs": ["accordion", "weather vane", "bus transfer"],
+                "mechanism_relationship_inputs": ["reversal", "threshold", "accumulation"],
+            }}), encoding="utf-8")
+            packet.write_text(run(PYTHON, self.script, "create", "--input", record, "--seed", "ambition-a", "--count", "4").stdout, encoding="utf-8")
+            replay = json.loads(run(PYTHON, self.script, "replay", packet).stdout)
+            self.assertTrue(replay["matches"])
+            self.assertEqual(len(replay["sampled_inputs"]), 4)
+
+
 class BriefTests(unittest.TestCase):
-    script = ROOT / "skills" / "design-brief-forge" / "scripts" / "brief_tool.py"
-    template = ROOT / "skills" / "design-brief-forge" / "assets" / "design-brief.template.json"
+    script = ROOT / "skills" / "xenia-brief-forge" / "scripts" / "brief_tool.py"
+    template = ROOT / "skills" / "xenia-brief-forge" / "assets" / "design-brief.template.json"
 
     def valid_brief(self) -> dict:
         data = json.loads(self.template.read_text(encoding="utf-8"))
@@ -109,6 +150,16 @@ class BriefTests(unittest.TestCase):
             run(PYTHON, self.script, "render", brief, "--out", rendered)
             self.assertIn("# Design brief: Test surface", rendered.read_text(encoding="utf-8"))
 
+    def test_showcase_brief_requires_a_complete_signature_experience(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            data = self.valid_brief()
+            data["signature_experience"]["ambition_level"] = "showcase"
+            brief = Path(temp) / "brief.json"
+            brief.write_text(json.dumps(data), encoding="utf-8")
+            report = json.loads(run(PYTHON, self.script, "validate", brief, "--format", "json", check=False).stdout)
+            self.assertTrue(report["errors"])
+            self.assertIn("experience_promise is required for a showcase signature_experience", report["errors"])
+
     def test_empty_template_fails(self) -> None:
         result = run(PYTHON, self.script, "validate", self.template, "--format", "json", check=False)
         self.assertEqual(result.returncode, 1)
@@ -116,8 +167,8 @@ class BriefTests(unittest.TestCase):
 
 
 class AuditTests(unittest.TestCase):
-    ai_script = ROOT / "skills" / "ai-tell-audit" / "scripts" / "scan_source.py"
-    copy_script = ROOT / "skills" / "visual-copy-polish" / "scripts" / "lint_copy.py"
+    ai_script = ROOT / "skills" / "xenia-ai-tell-audit" / "scripts" / "scan_source.py"
+    copy_script = ROOT / "skills" / "xenia-copy-polish" / "scripts" / "lint_copy.py"
 
     def test_ai_tell_scanner_finds_cross_layer_cluster(self) -> None:
         with tempfile.TemporaryDirectory() as temp:
@@ -166,14 +217,14 @@ class AuditTests(unittest.TestCase):
 
 
 class RunbookTests(unittest.TestCase):
-    script = ROOT / "skills" / "visual-design-director" / "scripts" / "runbook.py"
+    script = ROOT / "skills" / "xenia-design-director" / "scripts" / "runbook.py"
 
     def test_runbook_initializes_all_techniques_and_requires_final_resolution(self) -> None:
         with tempfile.TemporaryDirectory() as temp:
             record = Path(temp) / "run.json"
             run(PYTHON, self.script, "init", "--scope", "greenfield", "--summary", "Design a dashboard", "--out", record)
             data = json.loads(record.read_text(encoding="utf-8"))
-            self.assertEqual(len(data["techniques"]), 8)
+            self.assertEqual(len(data["techniques"]), 9)
             pending = run(PYTHON, self.script, "validate", record, "--final", "--format", "json", check=False)
             self.assertEqual(pending.returncode, 1)
             self.assertGreater(len(json.loads(pending.stdout)["errors"]), 0)
@@ -186,7 +237,7 @@ class RunbookTests(unittest.TestCase):
 
 
 class CriticPacketTests(unittest.TestCase):
-    script = ROOT / "skills" / "visual-critic-loop" / "scripts" / "build_critic_packet.py"
+    script = ROOT / "skills" / "xenia-critic-loop" / "scripts" / "build_critic_packet.py"
 
     def test_packet_is_implementation_blind(self) -> None:
         with tempfile.TemporaryDirectory() as temp:
@@ -208,7 +259,7 @@ class CriticPacketTests(unittest.TestCase):
 
 
 class GateTests(unittest.TestCase):
-    script = ROOT / "skills" / "production-design-gate" / "scripts" / "gate_tool.py"
+    script = ROOT / "skills" / "xenia-production-gate" / "scripts" / "gate_tool.py"
 
     def write_inputs(self, directory: Path, failing: bool = False) -> dict[str, Path]:
         brief = directory / "brief.json"
@@ -282,23 +333,33 @@ class GateTests(unittest.TestCase):
             self.assertIn("web.horizontal-overflow", codes)
             self.assertIn("critic.severe-gap", codes)
 
+    def test_gate_requires_signature_proof_when_requested(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            directory = Path(temp)
+            inputs = self.write_inputs(directory)
+            json_out = directory / "gate.json"
+            result = run(*self.command(inputs, json_out), "--require-signature-proof", check=False)
+            self.assertEqual(result.returncode, 1)
+            report = json.loads(json_out.read_text(encoding="utf-8"))
+            self.assertIn("signature-proof.missing", {item["code"] for item in report["issues"]})
+
 
 class PackagingTests(unittest.TestCase):
     def test_suite_validator_passes(self) -> None:
         result = run(PYTHON, ROOT / "validate_suite.py", "--json")
         report = json.loads(result.stdout)
         self.assertTrue(report["valid"])
-        self.assertEqual(report["summary"]["skills"], 12)
+        self.assertEqual(report["summary"]["skills"], 19)
 
     def test_installer_expands_director_dependencies(self) -> None:
-        result = run(PYTHON, ROOT / "install.py", "--target", "codex-repo", "--repo", "/tmp/example-project", "--skills", "visual-design-director", "--dry-run")
-        self.assertIn("skills selected: 12", result.stdout)
-        self.assertIn("visual-design-director", result.stdout)
-        self.assertIn("creative-seeds", result.stdout)
+        result = run(PYTHON, ROOT / "install.py", "--target", "codex-repo", "--repo", "/tmp/example-project", "--skills", "xenia-design-director", "--dry-run")
+        self.assertIn("skills selected: 18", result.stdout)
+        self.assertIn("xenia-design-director", result.stdout)
+        self.assertIn("xenia-creative-seeds", result.stdout)
 
     @unittest.skipUnless(shutil.which("node"), "Node is unavailable")
     def test_browser_scripts_expose_help_without_playwright(self) -> None:
-        scripts = ROOT / "skills" / "web-visual-proof" / "scripts"
+        scripts = ROOT / "skills" / "xenia-web-proof" / "scripts"
         for name in ("capture.mjs", "inspect.mjs", "extract-copy.mjs"):
             with self.subTest(name=name):
                 result = run("node", scripts / name, "--help")

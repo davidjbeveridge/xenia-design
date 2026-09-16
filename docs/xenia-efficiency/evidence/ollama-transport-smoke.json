@@ -1,0 +1,18 @@
+{
+  "text": "{\"status\":\"ok\"}",
+  "packet_hash": "2aef3285a11fe95bff015d0b40acd73134347c80d5979cf827d6c51cda5cdba6",
+  "telemetry": {
+    "requested_model": "qwen2.5:3b",
+    "actual_model": "qwen2.5:3b",
+    "requested_effort": "low",
+    "actual_effort": null,
+    "input_tokens": 203,
+    "output_tokens": 6,
+    "total_tokens": 209,
+    "status": "known"
+  },
+  "completed": true,
+  "latency_ms": 20108,
+  "attempts": 1,
+  "check": true
+}

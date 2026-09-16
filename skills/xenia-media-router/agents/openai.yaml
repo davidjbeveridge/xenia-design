@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xenia Media Provider Router"
+  short_description: "Resolve image, video, and music provider preferences without vendor lock-in."
+  default_prompt: "Resolve the requested media provider, checking preference, availability, capability, and billing separately."
+policy:
+  allow_implicit_invocation: false

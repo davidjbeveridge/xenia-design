@@ -1,0 +1,46 @@
+{
+  "render_seed": 3847,
+  "source_seed": "5e8e9732c3149f1a1900fc3a0843e176",
+  "parameters": {
+    "mode": "reef",
+    "reducedMotion": true
+  },
+  "camera": {
+    "x": 0,
+    "y": 0,
+    "zoom": 1
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "time": 0,
+  "scroll": "living-lab start; 90px scroll margin",
+  "input_trace": [
+    "choose mode reef",
+    "pointer outside canvas"
+  ],
+  "interaction_state": "paused reduced motion; no saved frames; sound off",
+  "renderer": {
+    "name": "Chromium Canvas2D",
+    "version": "151.0.7922.34"
+  },
+  "protected_qualities": [
+    "coral material presence",
+    "readable emotional invitation",
+    "user agency",
+    "silent accessibility"
+  ],
+  "source": [
+    "site/index.html",
+    "site/styles.css",
+    "site/coral.js",
+    "site/script.js"
+  ],
+  "assets": [
+    "site/assets/coral-hero.png"
+  ],
+  "evidence": [
+    "design-artifacts/coral-colony/renders/variant-reef.png"
+  ]
+}

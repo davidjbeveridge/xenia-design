@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "session_key": "audit-20260912-01",
+  "summary": "Audited two longitudinal workflows and implemented a portable deterministic runtime with bounded model packets, six-medium adapters, campaign evidence gates, and session feedback. Engineering checks and local text experiments are recorded separately from the pending creative campaign and benchmark.",
+  "outcome": "Controller-owned mechanics now reduce the work delegated to a model. Creative quality, efficiency gains, and local parity remain unproven until the fixed evaluation and user reviews complete.",
+  "corrections": [
+    {
+      "category": "intent-and-representation",
+      "observation": "Users repeatedly had to request greater ambition, explain emotional outcomes, distinguish visual rendering techniques, and restore stronger prior variants.",
+      "improvement": "Compile scoped preferences, representation constraints, protected strengths, and success evidence into the next-stage packet. Prove the hardest moment before implementing the complete artifact.",
+      "evidence": "Local operation and correction ledgers for two workflows; raw content intentionally excluded."
+    },
+    {
+      "category": "deterministic-execution",
+      "observation": "Many shell reads, token adjustments, captures, fixture transforms, and gate compilations still required model orchestration.",
+      "improvement": "Build a resumable stage runner with hash-based invalidation, typed inputs, exact commands, and compact failure reports. Add direct parameter controls where user tuning is cheaper than repeated code edits.",
+      "evidence": "A complete runtime inventory assigned a replacement route to each recorded operation; classifications are heuristic, not guaranteed savings."
+    },
+    {
+      "category": "model-efficiency",
+      "observation": "Fresh worker delegation was already common. Large root context and repeated coordination remained the larger source of recorded input volume.",
+      "improvement": "Benchmark fixed-size stage packets, deterministic execution, and local-model routes independently. Compare quality, corrective turns, latency, and resource use rather than model labels alone.",
+      "evidence": "Unique response usage records plus a separately identified early-session cumulative fallback; cached input is included in input totals."
+    },
+    {
+      "category": "implementation-verification",
+      "observation": "During this audit, the initial feedback implementation passed a small test set but its completion summary overstated retry and locking behavior.",
+      "improvement": "Require behavioral acceptance for concurrent submission, exact deduplication, timeout reconciliation, and local receipt state; generate completion evidence from those checks.",
+      "evidence": "Root source inspection identified the mismatch, followed by expanded deterministic regression tests."
+    },
+    {
+      "category": "bounded-worker-acceptance",
+      "observation": "Several bounded implementations passed narrow tests while leaving malformed-input paths, unbound evidence, or mocked browser assertions. Two incomplete campaign repairs required Terra integration.",
+      "improvement": "Provide valid and independently failing acceptance fixtures in each worker packet; verify generated receipts, real files, and actual interactions before accepting completion prose.",
+      "evidence": "Runtime campaign, media generation, scene, and authoring regression checks; raw task history excluded."
+    },
+    {
+      "category": "local-content-only",
+      "observation": "A Qwen 3B content-only normalization succeeded in 2.614 seconds after earlier typed-artifact failures. One bounded 20B attempt returned invalid JSON.",
+      "improvement": "Have the controller own file paths, hashes and execution metadata; qualify each model on the specific bounded content contract and include failures. Do not assume a larger model is more reliable.",
+      "evidence": "Local experiment summaries preserve returned token counts, time limits and failed outputs; no creative-parity claim."
+    },
+    {
+      "category": "execution-diagnostics",
+      "observation": "Heredoc transport hangs were initially mistaken for library hangs. A later integration check also exposed a missing explicit package-root argument.",
+      "improvement": "Use saved scripts, retain process/output receipts, and run the same portable dependency configuration through the integration harness.",
+      "evidence": "Saved slide/document/media/browser smokes and engineering integration receipts."
+    }
+  ],
+  "operations": {
+    "audited_sessions": 71,
+    "model_tool_calls": 3315,
+    "completed_runtime_operations": 3981,
+    "inventory_note": "Tool calls and runtime operations overlap and must not be added."
+  },
+  "model_usage": {
+    "recorded_input_tokens": 397835807,
+    "cached_input_tokens": 384952832,
+    "recorded_output_tokens": 1650793,
+    "local_model_comparison": "Two content-only normalization probes: Qwen 3B passed, GPT-OSS 20B failed JSON. No creative comparison or reliable success-rate estimate.",
+    "cost_note": "Recorded token volume is not billed cost, unique text, or quota usage.",
+    "implementation_total_tokens": "Unavailable; the large aggregate token totals above describe the historical audit sample, not implementation cost."
+  },
+  "next_experiment": "Approve the quality anchors, freeze executable six-medium fixtures, and run the fixed baseline/new comparison with failures retained and blinded task-clustered quality review. Qualify local contracts independently; one text success is not parity."
+}

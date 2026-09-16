@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xenia Creative Seeds"
+  short_description: "Deterministic or genuinely random strings, words, pairings, and matrices."
+  default_prompt: "Generate external entropy with the bundled script. Do not simulate randomness in prose."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xenia Music Design Enrichment"
+  short_description: "Art-direct purposeful music, sound cues, stems, and listening verification."
+  default_prompt: "Create a cue brief and verification plan for purposeful sound; never autoplay audio."
+policy:
+  allow_implicit_invocation: false

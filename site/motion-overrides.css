@@ -1,0 +1,16 @@
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .hero-instrument { animation: none !important; opacity: 1 !important; transform: none !important; }
+  *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
+}
+
+.hero-instrument.motion-paused { animation-play-state: paused !important; }
+
+.hero-note { margin-top: 1.5rem; }
+.mode { opacity: .75; }
+.mode.active, .instrument-label span, .section-marker { color: #b92f1c; }
+.code-block button { color: #ff725d; }
+
+@media (max-width: 520px) {
+  .code-block { padding-top: 3.5rem; }
+}

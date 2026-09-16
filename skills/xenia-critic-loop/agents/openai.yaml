@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xenia Visual Critic Loop"
+  short_description: "Fresh-context screenshot critique with a bounded repair loop."
+  default_prompt: "Critique the supplied renders against the design brief in fresh context, return strict rubric JSON, and limit feedback to the highest-leverage visible gaps."
+policy:
+  allow_implicit_invocation: false

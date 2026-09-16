@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xenia Design Ambition Amplifier"
+  short_description: "Forge ambitious showcase design concepts"
+  default_prompt: "Use $xenia-ambition-amplifier to turn this brief into six ambitious, materially different showcase experiences with auditable lineage."
+policy:
+  allow_implicit_invocation: false

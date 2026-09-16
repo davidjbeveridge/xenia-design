@@ -1,6 +1,0 @@
-interface:
-  display_name: "AI Tell Audit"
-  short_description: "Finds generic machine-design patterns without treating them as automatic failures."
-  default_prompt: "Audit the rendered design and source for clustered AI-design tells, preserve intentional choices, and return evidence-backed keep/reduce/replace/remove decisions."
-policy:
-  allow_implicit_invocation: false

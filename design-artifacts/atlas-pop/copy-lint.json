@@ -1,0 +1,838 @@
+{
+  "schema_version": 1,
+  "kind": "visual-copy-lint",
+  "summary": {
+    "items": 119,
+    "findings": 8,
+    "duplicate_groups": 1,
+    "by_signal": {
+      "long-ui-string": 8
+    },
+    "by_severity": {
+      "low": 8
+    }
+  },
+  "items": [
+    {
+      "source": "site/README.md",
+      "locator": "line 1",
+      "text": "Xenia Design landing page",
+      "kind": "markdown"
+    },
+    {
+      "source": "site/README.md",
+      "locator": "line 3",
+      "text": "This is a dependency-free static page. Preview it from this directory with:",
+      "kind": "markdown"
+    },
+    {
+      "source": "site/README.md",
+      "locator": "line 9",
+      "text": "Then open the preview. This does not publish the site.",
+      "kind": "markdown"
+    },
+    {
+      "source": "site/README.md",
+      "locator": "line 11",
+      "text": "The coral edition combines original generated artwork, a seeded Canvas colony,",
+      "kind": "markdown"
+    },
+    {
+      "source": "site/README.md",
+      "locator": "line 12",
+      "text": "opt-in synthesized Web Audio, and detailed interactive examples for all 19 skills.",
+      "kind": "markdown"
+    },
+    {
+      "source": "site/README.md",
+      "locator": "line 13",
+      "text": "Examples are local illustrations, not live agent or paid-provider executions.",
+      "kind": "markdown"
+    },
+    {
+      "source": "site/README.md",
+      "locator": "line 15",
+      "text": "Run node coral.test.mjs, node sound.test.mjs, and node atlas.test.mjs",
+      "kind": "markdown"
+    },
+    {
+      "source": "site/README.md",
+      "locator": "line 16",
+      "text": "for dependency-free geometry, sound lifecycle, and skill-coverage checks.",
+      "kind": "markdown"
+    },
+    {
+      "source": "site/README.md",
+      "locator": "line 17",
+      "text": "With Playwright installed and the preview running, node browser.test.mjs checks",
+      "kind": "markdown"
+    },
+    {
+      "source": "site/README.md",
+      "locator": "line 18",
+      "text": "desktop/phone layouts, reduced motion, seed replay, saved frames, skill demos and sound controls.",
+      "kind": "markdown"
+    },
+    {
+      "source": "site/README.md",
+      "locator": "line 19",
+      "text": "An existing Playwright installation can be selected with XENIAPLAYWRIGHTMODULE;",
+      "kind": "markdown"
+    },
+    {
+      "source": "site/README.md",
+      "locator": "line 20",
+      "text": "override the preview URL with XENIAPREVIEWURL when needed.",
+      "kind": "markdown"
+    },
+    {
+      "source": "site/README.md",
+      "locator": "line 22",
+      "text": "Design rationale, asset provenance and verification evidence live in",
+      "kind": "markdown"
+    },
+    {
+      "source": "site/README.md",
+      "locator": "line 23",
+      "text": "../design-artifacts/coral-colony/. No remote fonts, trackers or media services",
+      "kind": "markdown"
+    },
+    {
+      "source": "site/README.md",
+      "locator": "line 24",
+      "text": "are contacted by the page. Saved frames remain in memory until reload; download",
+      "kind": "markdown"
+    },
+    {
+      "source": "site/README.md",
+      "locator": "line 25",
+      "text": "ones you want to keep. Sound starts only after an explicit action and stops when",
+      "kind": "markdown"
+    },
+    {
+      "source": "site/README.md",
+      "locator": "line 26",
+      "text": "the tab is hidden.",
+      "kind": "markdown"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 7:8 <title>",
+      "text": "Xenia — Make something that stays with people.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 13:35 <a>",
+      "text": "Skip to content",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 15:1 <a>[aria-label]",
+      "text": "Xenia home",
+      "kind": "attribute"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 15:337 <span>",
+      "text": "xenia",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 16:1 <nav>[aria-label]",
+      "text": "Main navigation",
+      "kind": "attribute"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 16:52 <a>",
+      "text": "The idea",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 16:86 <a>",
+      "text": "Living lab",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 16:118 <a>",
+      "text": "The skills",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 17:38 <a>",
+      "text": "Start creating",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 22:76 <p>",
+      "text": "A colony of creative possibilities",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 23:21 <h1>",
+      "text": "Make something",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 23:39 <h1>",
+      "text": "that",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 23:48 <em>",
+      "text": "stays",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 23:62 <h1>",
+      "text": "with people.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 24:22 <p>",
+      "text": "You can see it in your head.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 24:54 <p>",
+      "text": "Let's make everyone else feel it.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 25:70 <a>",
+      "text": "Enter the living lab",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 25:165 <a>",
+      "text": "Meet your creative colony ↗",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 26:27 <p>",
+      "text": "Creative direction for your AI agent.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 26:68 <p>",
+      "text": "Unusual ideas. Coherent worlds. Work that works.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 26:126 <span>",
+      "text": "01 — THE LIVING IDEA",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 29:20 <p>",
+      "text": "For the idea you haven't quite made yet",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 30:23 <h2>",
+      "text": "Not another version",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 30:46 <h2>",
+      "text": "of",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 30:53 <em>",
+      "text": "everything else.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 31:29 <p>",
+      "text": "You don't need more output. You need the moment when a half-formed thought becomes something you want to show someone.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 31:154 <p>",
+      "text": "Xenia helps your agent find a point of view, make it tangible, and keep what makes it special all the way to the finished work. A launch people remember. A product that feels like yours. A world worth getting lost in—with a way back.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 32:33 <span>",
+      "text": "For founders with something to say.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 32:81 <span>",
+      "text": "For designers chasing a feeling.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 32:126 <span>",
+      "text": "For makers who refuse the default.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 35:32 <img>[alt]",
+      "text": "Artist-generated close-up of feathery, pearl-pink Xenia-inspired coral crowns",
+      "kind": "attribute"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 35:176 <figcaption>",
+      "text": "XENIA / SOFT CORAL, STRONG IDEA",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 35:217 <span>",
+      "text": "An artistic interpretation, not a biological simulation.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 36:45 <p>",
+      "text": "Why Xenia?",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 36:80 <h2>",
+      "text": "Many parts.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 36:95 <h2>",
+      "text": "One",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 36:103 <em>",
+      "text": "living thing.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 37:23 <p>",
+      "text": "Xenia coral is made of small, soft polyps with eight feathery tentacles. They open and close in a remarkable pulsing movement.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 38:4 <p>",
+      "text": "That became our starting point: not a single magic prompt, but a colony of different capabilities. One explores. One shapes. One questions. Another gives the work motion, texture or sound.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 39:4 <p>",
+      "text": "Each has a role. Together, they help an idea become more than the sum of its parts.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 40:42 <span>",
+      "text": "01 / PULSE",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 40:62 <p>",
+      "text": "Give the work rhythm. Leave room to breathe.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 40:127 <span>",
+      "text": "02 / COLONY",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 40:148 <p>",
+      "text": "Bring different strengths into one direction.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 40:214 <span>",
+      "text": "03 / GROWTH",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 40:235 <p>",
+      "text": "Explore freely. Preserve what makes it yours.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 41:24 <p>",
+      "text": "Inspired by real coral.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 41:153 <a>",
+      "text": "Meet Xenia umbellata ↗",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 41:183 <p>",
+      "text": "The colony is our design metaphor—not a claim about how AI thinks.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 44:54 <p>",
+      "text": "02 — A little uncertainty. A new possibility.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 44:122 <h2>",
+      "text": "Don't just look.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 44:146 <em>",
+      "text": "Change the current.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 44:184 <p>",
+      "text": "Meet a colony that never has to be the same twice. Change its form, feel its rhythm, then keep the version that surprises you.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 45:25 <canvas>[aria-label]",
+      "text": "Interactive artistic colony of feathered coral polyps",
+      "kind": "attribute"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 45:175 <div>",
+      "text": "X / LIVING SYSTEM",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 45:218 <span>",
+      "text": "SEED 3847",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 45:267 <div>",
+      "text": "Move gently. The colony follows your current.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 46:29 <div>[aria-label]",
+      "text": "Colony composition",
+      "kind": "attribute"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 46:164 <button>",
+      "text": "Reef",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 46:248 <button>",
+      "text": "Specimen",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 46:333 <button>",
+      "text": "Bloom",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 46:415 <button>",
+      "text": "Pause motion",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 47:55 <label>",
+      "text": "A repeatable accident",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 47:110 <input>[aria-label]",
+      "text": "Colony seed",
+      "kind": "attribute"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 47:249 <button>",
+      "text": "Replay",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 47:335 <button>",
+      "text": "Surprise me",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 47:448 <button>",
+      "text": "Keep this version",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 47:596 <button>",
+      "text": "Sound off ◌",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 47:636 <label>",
+      "text": "Volume",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 48:72 <p>",
+      "text": "Real seeded generative art. Original synthesized sound, only when you turn it on. No provider calls.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 49:1 <div>[aria-label]",
+      "text": "Saved colony comparisons",
+      "kind": "attribute"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 50:23 <p>",
+      "text": "Keep up to two compositions in this page session to compare and restore. Seeds reproduce the structure; motion and pointer position can change the exact frame. Downloads preserve the captured frame.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 52:58 <p>",
+      "text": "The site is part of the story",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 52:95 <h2>",
+      "text": "A picture gives it texture.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 52:126 <h2>",
+      "text": "A gesture gives it life.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 52:158 <em>",
+      "text": "A clear idea holds it together.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 52:202 <p>",
+      "text": "This experience combines generated coral artwork, code-native animation, a responsive sound instrument and deliberate writing. That's the point: choose the medium that serves the idea—not the tool that happens to be open.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 53:143 <p>",
+      "text": "03 — Meet the colony",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 53:189 <h2>",
+      "text": "Find your next",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 53:211 <em>",
+      "text": "creative obsession.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 53:249 <p>",
+      "text": "Nineteen ways to get somewhere you haven’t been. Pick a skill. Change something. See what happens.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 56:109 <p>",
+      "text": "Your next idea doesn't have to stay an idea",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 56:179 <h2>",
+      "text": "Make the thing",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 56:197 <h2>",
+      "text": "you can't stop",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 56:219 <em>",
+      "text": "thinking about.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 56:268 <p>",
+      "text": "Bring your taste. Bring your unfinished thought.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 56:320 <p>",
+      "text": "Xenia gives your agent a richer way to work with both.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 57:47 <p>",
+      "text": "Get Xenia into your agent",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 57:142 <button>",
+      "text": "Copy commands",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 57:175 <code>",
+      "text": "git clone git@github.com:davidjbeveridge/xenia-design.git cd xenia-design python3 install.py --target codex-user",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 59:80 <p>",
+      "text": "Python 3. Repository access required while the project is private. No generation subscription is required to install the suite.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 60:29 <label>",
+      "text": "What are you itching to make?",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 60:117 <option>",
+      "text": "A launch people remember",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 60:174 <option>",
+      "text": "A product that feels like us",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 60:233 <option>",
+      "text": "A world no one has seen before",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 60:371 <button>",
+      "text": "Copy my starting prompt ↗",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 61:23 <p>",
+      "text": "Use the image, video and music tools you already have. Xenia checks capability and cost before generation; it never silently signs you up for something else.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 61:294 <a>",
+      "text": "Explore the repository ↗",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 63:64 <a>",
+      "text": "xenia",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 63:90 <p>",
+      "text": "Distinct voices. Shared direction.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 63:128 <p>",
+      "text": "Made by David Beveridge · MIT licensed.",
+      "kind": "text"
+    },
+    {
+      "source": "site/index.html",
+      "locator": "line 63:188 <a>",
+      "text": "A little more alive.",
+      "kind": "text"
+    }
+  ],
+  "findings": [
+    {
+      "id": "long-ui-string",
+      "severity": "low",
+      "description": "String exceeds the configured 120-character review threshold.",
+      "item_index": 43,
+      "character_count": 233,
+      "source": "site/index.html",
+      "locator": "line 31:154 <p>",
+      "text": "Xenia helps your agent find a point of view, make it tangible, and keep what makes it special all the way to the finished work. A launch people remember. A product that feels like yours. A world worth getting lost in—with a way back.",
+      "kind": "text"
+    },
+    {
+      "id": "long-ui-string",
+      "severity": "low",
+      "description": "String exceeds the configured 120-character review threshold.",
+      "item_index": 54,
+      "character_count": 126,
+      "source": "site/index.html",
+      "locator": "line 37:23 <p>",
+      "text": "Xenia coral is made of small, soft polyps with eight feathery tentacles. They open and close in a remarkable pulsing movement.",
+      "kind": "text"
+    },
+    {
+      "id": "long-ui-string",
+      "severity": "low",
+      "description": "String exceeds the configured 120-character review threshold.",
+      "item_index": 55,
+      "character_count": 188,
+      "source": "site/index.html",
+      "locator": "line 38:4 <p>",
+      "text": "That became our starting point: not a single magic prompt, but a colony of different capabilities. One explores. One shapes. One questions. Another gives the work motion, texture or sound.",
+      "kind": "text"
+    },
+    {
+      "id": "long-ui-string",
+      "severity": "low",
+      "description": "String exceeds the configured 120-character review threshold.",
+      "item_index": 69,
+      "character_count": 126,
+      "source": "site/index.html",
+      "locator": "line 44:184 <p>",
+      "text": "Meet a colony that never has to be the same twice. Change its form, feel its rhythm, then keep the version that surprises you.",
+      "kind": "text"
+    },
+    {
+      "id": "long-ui-string",
+      "severity": "low",
+      "description": "String exceeds the configured 120-character review threshold.",
+      "item_index": 88,
+      "character_count": 198,
+      "source": "site/index.html",
+      "locator": "line 50:23 <p>",
+      "text": "Keep up to two compositions in this page session to compare and restore. Seeds reproduce the structure; motion and pointer position can change the exact frame. Downloads preserve the captured frame.",
+      "kind": "text"
+    },
+    {
+      "id": "long-ui-string",
+      "severity": "low",
+      "description": "String exceeds the configured 120-character review threshold.",
+      "item_index": 93,
+      "character_count": 221,
+      "source": "site/index.html",
+      "locator": "line 52:202 <p>",
+      "text": "This experience combines generated coral artwork, code-native animation, a responsive sound instrument and deliberate writing. That's the point: choose the medium that serves the idea—not the tool that happens to be open.",
+      "kind": "text"
+    },
+    {
+      "id": "long-ui-string",
+      "severity": "low",
+      "description": "String exceeds the configured 120-character review threshold.",
+      "item_index": 107,
+      "character_count": 127,
+      "source": "site/index.html",
+      "locator": "line 59:80 <p>",
+      "text": "Python 3. Repository access required while the project is private. No generation subscription is required to install the suite.",
+      "kind": "text"
+    },
+    {
+      "id": "long-ui-string",
+      "severity": "low",
+      "description": "String exceeds the configured 120-character review threshold.",
+      "item_index": 113,
+      "character_count": 157,
+      "source": "site/index.html",
+      "locator": "line 61:23 <p>",
+      "text": "Use the image, video and music tools you already have. Xenia checks capability and cost before generation; it never silently signs you up for something else.",
+      "kind": "text"
+    }
+  ],
+  "duplicates": [
+    {
+      "text": "xenia",
+      "count": 2,
+      "locations": [
+        {
+          "source": "site/index.html",
+          "locator": "line 15:337 <span>"
+        },
+        {
+          "source": "site/index.html",
+          "locator": "line 63:64 <a>"
+        }
+      ]
+    }
+  ],
+  "interpretation": "Review signals only. Rewriting requires product facts and protected-copy constraints."
+}

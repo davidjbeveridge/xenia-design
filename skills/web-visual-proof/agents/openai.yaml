@@ -1,6 +1,0 @@
-interface:
-  display_name: "Web Visual Proof"
-  short_description: "Repeatable screenshots, runtime copy extraction, and DOM/style diagnostics."
-  default_prompt: "Capture deterministic evidence for the relevant web states and viewports, run runtime diagnostics, and return the manifest and material findings."
-policy:
-  allow_implicit_invocation: false

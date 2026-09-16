@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "status": "definition_only",
+  "campaign": "Field Notes",
+  "facts": {"synthetic": true, "claim": "This is a fictional demonstration, not customer evidence."},
+  "seeds": [173, 941, 2609],
+  "task_budget": {"max_active_seconds": 1200, "max_repair_cycles": 2},
+  "tasks": [
+    {"id": "web-showcase", "medium": "web", "objective": "Explain observations becoming a decision through a persistent-object interactive transformation", "smoke": true},
+    {"id": "web-extension", "medium": "web", "objective": "Add a comparison view preserving an existing fixture identity and keyboard navigation"},
+    {"id": "slides-narrative", "medium": "slides", "objective": "Create an editable six-slide argument with projection-scale diagram and comparison", "smoke": true},
+    {"id": "slides-revision", "medium": "slides", "objective": "Change the intended audience while preserving facts and master-layout grammar"},
+    {"id": "documents-brief", "medium": "documents", "objective": "Produce an editable one-page decision brief with clear evidence and recommendation", "smoke": true},
+    {"id": "documents-report", "medium": "documents", "objective": "Produce an editable four-page report with table, figure, caption, citations and clean page breaks"},
+    {"id": "images-family", "medium": "images", "objective": "Create a coherent physically believable image family with two intentional crops", "smoke": true},
+    {"id": "images-revision", "medium": "images", "objective": "Change lighting and material while preserving construction, focal identity and crop intent"},
+    {"id": "video-transform", "medium": "video", "objective": "Create a reproducible 10–15 second meaningful transformation with persistent correspondence", "smoke": true},
+    {"id": "video-revision", "medium": "video", "objective": "Revise pacing and captions without breaking continuity or final-state legibility"},
+    {"id": "audio-treatment", "medium": "audio", "objective": "Create a 15–30 second treatment with audible opening, development and resolution", "smoke": true},
+    {"id": "audio-revision", "medium": "audio", "objective": "Revise intensity and ending while preserving audible structure and clean output"}
+  ],
+  "routes": {
+    "baseline_frontier": {"tasks": "all", "seeds": "all", "max_runs": 36},
+    "new_terra_luna": {"tasks": "all", "seeds": "all", "max_runs": 36},
+    "new_frontier_ablation": {"tasks": "smoke", "seeds": [173], "max_runs": 6},
+    "local_hybrid": {"tasks": "all", "seeds": "all", "max_runs": 36},
+    "local_full": {"tasks": "all", "seeds": "all", "max_runs": 36, "requires": "separate text vision and audio qualification"}
+  },
+  "acceptance": {
+    "mechanical_model_roundtrip_reduction_min": 0.5,
+    "success_rate_drop_max": 0.05,
+    "preference_noninferiority_margin": 0.1,
+    "tie_credit": 0.5,
+    "uncertainty_unit": "task",
+    "hard_regressions_allowed": 0,
+    "user_blinded_pairs": 6,
+    "full_local_parity_blocks_release": false
+  },
+  "missing_before_runs": ["approved quality anchors", "frozen executable task fixtures", "qualified routes", "rendered and listening evidence adapters"]
+}

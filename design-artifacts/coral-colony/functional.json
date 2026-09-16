@@ -1,0 +1,29 @@
+{
+  "checks": [
+    {
+      "id": "suite",
+      "status": "pass",
+      "evidence": "69 unittest tests; 19 skill definitions valid"
+    },
+    {
+      "id": "browser",
+      "status": "pass",
+      "evidence": "site/browser.test.mjs: 1440/390/320, nineteen demos, saved structures, explicit audio"
+    },
+    {
+      "id": "audio-real-graph",
+      "status": "pass",
+      "evidence": "Chromium AudioContext running, measured RMS 0.0068887, closed on stop; not a listening verdict"
+    },
+    {
+      "id": "motion-preference-live",
+      "status": "pass",
+      "evidence": "Actual canvas pixel buffer unchanged during reduced motion and changed after live preference resume"
+    },
+    {
+      "id": "geometry",
+      "status": "pass",
+      "evidence": "site/coral.test.mjs includes seed0, deterministic replay,8arms and pairedpinnules"
+    }
+  ]
+}

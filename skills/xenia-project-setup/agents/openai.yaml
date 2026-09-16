@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xenia Design Project Setup"
+  short_description: "Bootstrap visual projects with explicit setup gates."
+  default_prompt: "Use $xenia-project-setup to inspect or bootstrap this visual design project without generating anything."
+policy:
+  allow_implicit_invocation: true

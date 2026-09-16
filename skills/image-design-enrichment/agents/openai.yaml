@@ -1,6 +1,0 @@
-interface:
-  display_name: "Image Design Enrichment"
-  short_description: "Purposeful generated or sourced imagery, specified and integrated correctly."
-  default_prompt: "Determine whether imagery adds specific value, then create and integrate only the assets that earn their place."
-policy:
-  allow_implicit_invocation: false

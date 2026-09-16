@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "experience_promise": "Move from seeing a living idea to shaping and preserving one",
+  "defining_moment": "Three modes, real random seed, two captured frames, structure restoration",
+  "evidence": [
+    "renders/variant-reef.png",
+    "renders/variant-bloom.png",
+    "site/browser.test.mjs"
+  ],
+  "temporal_evidence_required": true,
+  "temporal_evidence": "playback/page@9c31b002e3ba198b99024cda2caa5fef.webm"
+}

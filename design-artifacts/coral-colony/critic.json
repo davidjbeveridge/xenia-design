@@ -1,0 +1,162 @@
+{
+  "iteration": 1,
+  "overall_score": 8.3,
+  "summary": "A distinctive, editorially controlled coral world with unusually good copy and material presence, held below showcase level by an unproven defining interaction and an atlas that visibly breaks its mobile information architecture.",
+  "dimensions": [
+    {
+      "id": "product-fit-clarity",
+      "score": 8.8,
+      "evidence": [
+        "hero-1440, left: the invitation, explanation, and Living Lab CTA make the audience-facing promise immediate.",
+        "install-1440, right: the exact install command, copy affordance, and starter prompt make the next step tangible."
+      ]
+    },
+    {
+      "id": "concept-coherence",
+      "score": 9.0,
+      "evidence": [
+        "hero, brand, lab, atlas, and install: midnight water, warm paper, feathered forms, and the colony language sustain one clear system.",
+        "brand-1440, right: the explainer translates the coral metaphor into distinct capabilities without pretending to be biological fact."
+      ]
+    },
+    {
+      "id": "conceptual-ambition",
+      "score": 8.5,
+      "evidence": [
+        "hero-1440 and lab-first: a macro coral world leads into an authored generative colony rather than a generic SaaS feature grid.",
+        "The promised transformation from viewing to shaping is conceptually strong; functional seed/save/restore coverage was reported as passing, while its temporal expression remains uninspected."
+      ]
+    },
+    {
+      "id": "sensory-realization",
+      "score": 7.0,
+      "evidence": [
+        "hero-1440 and brand-1440: soft light, pearlescent coral, and dark-water depth create a convincing visual atmosphere.",
+        "Temporal pulse, pointer response, and synthesized tidal sound were not played or heard; their artistic quality is unverified from stills."
+      ]
+    },
+    {
+      "id": "composition-hierarchy",
+      "score": 8.3,
+      "evidence": [
+        "hero-1440: the headline, coral focal mass, and two CTAs form a confident first read.",
+        "lab-390: the large headline, explanatory copy, and dense colony all compete in the first viewport, leaving the interactive panel visually crowded."
+      ]
+    },
+    {
+      "id": "typography",
+      "score": 9.0,
+      "evidence": [
+        "hero-1440 and install-1440: the expressive serif/italic pairing has a deliberate voice while the supporting sans remains legible.",
+        "brand-390: the type scale and generous leading retain the editorial tone on a narrow viewport."
+      ]
+    },
+    {
+      "id": "color-material-imagery",
+      "score": 9.0,
+      "evidence": [
+        "hero-1440: the macro coral asset has focal scale, believable softness, depth, and a restrained apricot/lilac palette.",
+        "brand-1440: warm paper gives the material world a useful quiet counterpoint rather than repeating the hero treatment."
+      ]
+    },
+    {
+      "id": "specificity-differentiation",
+      "score": 8.5,
+      "evidence": [
+        "hero-1440 and lab-first: coral is both the visual identity and the proposed interaction material, which makes the metaphor earned.",
+        "atlas-1440: the nineteen-instrument framing is specific, though this single selected entry does not demonstrate the full claimed demo depth."
+      ]
+    },
+    {
+      "id": "restraint",
+      "score": 8.0,
+      "evidence": [
+        "brand and install: large open paper fields and fine rules create rest after the immersive opening.",
+        "lab-390: the generated lines become a busy texture before the controls or the current colony state can establish a clear focal read."
+      ]
+    },
+    {
+      "id": "interaction-motion",
+      "score": 6.7,
+      "evidence": [
+        "xenia-lab-final2: Reef, Specimen, Bloom, Replay, Surprise me, Keep this version, Reduced motion, Sound off, and volume controls are visibly present.",
+        "Functional checks were reported as passing for seed/save/restore and audio control, but no playback or listening evidence establishes motion continuity, pointer feel, or sonic quality."
+      ]
+    },
+    {
+      "id": "responsive-accessible",
+      "score": 6.5,
+      "evidence": [
+        "hero-390, brand-390, and install-390: primary copy and the install task reflow into a readable narrow hierarchy.",
+        "atlas-390: skill links visibly run off the right edge (for example, the truncated Ambition Amplifi... item), weakening touch discovery and responsive completeness.",
+        "Keyboard focus, skip link, contrast under interaction, 320px behavior, and reduced-motion behavior are not verifiable from supplied stills."
+      ]
+    },
+    {
+      "id": "craft-detail",
+      "score": 8.0,
+      "evidence": [
+        "hero-1440: image overlay, type, small labels, and rule work appear carefully aligned and controlled.",
+        "atlas-390: the clipping in the skill navigation is a visible finish defect in an otherwise exacting system."
+      ]
+    }
+  ],
+  "top_gaps": [
+    {
+      "severity": "high",
+      "location": "signature Living Lab across desktop and mobile",
+      "gap": "Passing functional checks establish seed/save/restore and audio controls, but the still-image packet cannot establish whether the visitor experiences a legible, satisfying causal transformation rather than a set of controls beside a generative picture. Motion, pointer response, and sound remain unplayed.",
+      "repair_intent": "Make the seeded change and saved/restored comparison visually legible in the encounter, then inspect matched playback and interaction evidence for the defining moment and opt-outs.",
+      "preserve": "Keep the sparse, luminous hand-drawn colony and its contrast with the photographic hero."
+    },
+    {
+      "severity": "high",
+      "location": "atlas-390, left skill navigation",
+      "gap": "Multi-column skill links visibly clip at the right edge, so the mobile atlas reads as a desktop navigation squeezed into a narrow viewport rather than a reliable nineteen-skill reference surface.",
+      "repair_intent": "Give every skill name a complete, easily selectable mobile presentation before the detail content begins, while retaining search and the dense desktop atlas.",
+      "preserve": "Keep the dark, editorial reference-library mood and category-based atlas structure."
+    },
+    {
+      "severity": "medium",
+      "location": "atlas evidence and Living Lab mobile first viewport",
+      "gap": "Only one atlas entry is visibly expanded and the mobile lab foreground is visually overfilled, so the supplied visual proof does not make the nineteen distinct demonstrations or the hands-on interaction equally legible across states.",
+      "repair_intent": "Make the demo-specific outcome for each skill visually discoverable and give the compact lab a calmer initial stage before the dense colony texture takes over.",
+      "preserve": "Keep the human, desire-led copy and the visual priority of the coral world."
+    }
+  ],
+  "preserve": [
+    "The macro coral hero: it is immersive without becoming a stock ocean backdrop.",
+    "The warm-paper explanatory and installation sections: they provide necessary rest and make the emotional promise credible.",
+    "The large expressive serif plus coral italic: it creates a memorable, human invitation rather than generic innovation language.",
+    "The visual distinction between photographic coral material and the Living Lab's authored line colony."
+  ],
+  "protected_qualities": [
+    {
+      "quality": "coral material presence",
+      "status": "preserved",
+      "evidence": "hero-1440 and brand-1440 make pearlescent soft coral the dominant, detailed material rather than decorative wallpaper."
+    },
+    {
+      "quality": "readable emotional invitation",
+      "status": "preserved",
+      "evidence": "hero-390 and install-390 retain clear, warm headline-and-support-copy hierarchy at narrow width."
+    },
+    {
+      "quality": "user agency",
+      "status": "preserved",
+      "evidence": "xenia-lab-final2 visibly includes replay, surprise, saved-version, and reduced-motion controls; passing functional checks were reported for seed/save/restore."
+    },
+    {
+      "quality": "silent accessibility",
+      "status": "preserved",
+      "evidence": "xenia-lab-final2 visibly presents Sound off and Reduced motion controls, and audio control checks were reported as passing; auditory aesthetic quality was not listened to."
+    }
+  ],
+  "reference_ranking": [],
+  "inspection_limits": [
+    "Passing browser checks were reported for 320px and 390px layouts, nineteen demo buttons, seed/save/restore, and audio control. Still images do not prove motion continuity, pointer feel, keyboard/focus quality, reduced-motion scene quality, or artistic audio quality.",
+    "No references were supplied, so no reference-calibrated ranking was performed.",
+    "Context isolation was unavailable; this review was performed from the brief and rendered image packet only, without implementation source."
+  ],
+  "confidence": 0.86
+}

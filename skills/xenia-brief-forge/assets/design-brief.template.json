@@ -1,0 +1,98 @@
+{
+  "version": "1.0",
+  "artifact": {
+    "name": "",
+    "surface": "",
+    "platform": "",
+    "scope": "",
+    "required_states": []
+  },
+  "product_truth": {
+    "audience": "",
+    "primary_job": "",
+    "required_content": [],
+    "fixed_strings": [],
+    "prohibited_inventions": [],
+    "functional_requirements": []
+  },
+  "creative_direction": {
+    "mode": "greenfield",
+    "core_idea": "",
+    "emotional_target": [],
+    "composition": "",
+    "geometry": "",
+    "material": "",
+    "typography": "",
+    "color_strategy": "",
+    "image_language": "",
+    "density": ""
+  },
+  "signature_moves": [],
+  "experience_composition": {
+    "identity_fidelity": "strict",
+    "experience_freedom": "constrained",
+    "medium": "",
+    "exposure_frequency": "",
+    "task_criticality": "",
+    "production_budget": "",
+    "score_path": "",
+    "craft_plan_path": "",
+    "selected_archive": "",
+    "protected_qualities": []
+  },
+  "signature_experience": {
+    "ambition_level": "standard",
+    "experience_promise": "",
+    "defining_moment": "",
+    "design_integration": "",
+    "must_survive_simplification": [],
+    "may_simplify": [],
+    "first_proof": "",
+    "temporal_evidence_required": false
+  },
+  "anti_patterns": [],
+  "existing_system": {
+    "token_sources": [],
+    "reusable_components": [],
+    "platform_conventions": [],
+    "allowed_deviations": []
+  },
+  "imagery": {
+    "roles": [],
+    "generation_allowed": false,
+    "prohibited_regions": [],
+    "asset_constraints": []
+  },
+  "motion": {
+    "roles": [],
+    "generated_video_allowed": false,
+    "reduced_motion": "",
+    "performance_constraints": []
+  },
+  "copy": {
+    "voice": [],
+    "avoid": [],
+    "character_constraints": [],
+    "legal_or_exact_copy": []
+  },
+  "responsive_and_accessibility": {
+    "content_priority": [],
+    "viewports": [],
+    "keyboard_and_focus": [],
+    "contrast_and_text": [],
+    "touch_and_pointer": []
+  },
+  "implementation": {
+    "repository_constraints": [],
+    "technology": [],
+    "performance": [],
+    "out_of_scope": []
+  },
+  "acceptance": {
+    "rendered_states": [],
+    "core_workflow": [],
+    "critic_threshold": 9.0,
+    "deterministic_checks": [],
+    "build_and_test_commands": []
+  }
+}

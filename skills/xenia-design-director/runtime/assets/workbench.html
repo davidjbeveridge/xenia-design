@@ -1,0 +1,48 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xenia preference workbench</title>
+<style>body{font:15px system-ui;margin:2rem auto;padding:0 1rem;max-width:58rem;box-sizing:border-box}fieldset{margin:1rem 0;padding:1rem}label{display:block;margin:.5rem 0}input,select,textarea{font:inherit;padding:.35rem;max-width:100%;box-sizing:border-box}button{margin:.25rem;padding:.45rem .7rem}#preview{padding:1.5rem;border:1px solid #999;min-height:10rem}#warning{color:#a20}@media(max-width:420px){body{margin:.5rem auto;padding:0 .5rem}fieldset{padding:.6rem}#preview{padding:1rem}}
+</style>
+<h1>Preference workbench</h1>
+<p>Local JSON editor. Files stay on this device; no network or hosted service is used.</p>
+<input id="file" type="file" accept="application/json">
+<button id="export">Export JSON</button><button id="undo">Undo</button><button id="reset">Reset</button>
+<fieldset><legend>Semantic preference</legend>
+<label>Scope <select id="scope"><option>project</option><option>theme</option><option>topology</option></select></label>
+<label>Token <select id="token"><option>color</option><option>type</option><option>spacing</option><option>density</option><option>anchors</option><option>scroll</option><option>motion</option></select></label>
+<label>Value <textarea id="value" rows="3" placeholder='"#111827" or {"primary":"#111827"}'></textarea></label>
+<div id="semantic">
+<label>Foreground <input id="foreground" type="color" value="#111111"></label>
+<label>Background <input id="background" type="color" value="#ffffff"></label>
+<label>Type family <input id="typefamily" value="system-ui"></label>
+<label>Type size <input id="typesize" type="number" min="12" max="36" step="1" value="16"></label>
+<label>Spacing <input id="spacing" type="range" min="8" max="80" step="1" value="24"></label>
+<label>Density <select id="density"><option>comfortable</option><option>compact</option></select></label>
+<label>Anchors <input id="anchors" placeholder="hero, decision, evidence"></label>
+<label>Scroll mode <select id="scrollmode"><option>natural</option><option>sections</option><option>scrub</option></select></label>
+<label>Motion duration <input id="motionduration" type="number" min="0" max="2000" step="50" value="300"></label>
+<label><input id="reduced" type="checkbox"> Reduced motion preference</label>
+</div>
+<label>Advanced canonical JSON <textarea id="advanced" rows="5" spellcheck="false"></textarea></label>
+<button id="apply">Apply</button><output id="warning"></output></fieldset>
+<h2>Preview</h2><div id="preview"><h3 id="anchor-preview">A shared decision</h3><p id="scroll-preview">Keep the supporting evidence close to the decision.</p><div id="motion-preview" aria-label="motion preview">Motion sample</div><a href="#preview">Review the evidence</a></div>
+<details><summary>Canonical preferences</summary><pre id="canonical" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre></details>
+<script>
+"use strict";
+const scopes=["project","theme","topology"], tokens=["color","type","spacing","density","anchors","scroll","motion"];
+let doc={schema_version:1,scopes:Object.fromEntries(scopes.map(s=>[s,{tokens:{}}])),history:[]};
+const $=id=>document.getElementById(id);
+function valid(d){if(!d||d.schema_version!==1||!d.scopes||!Array.isArray(d.history))throw Error("schema_version 1, scopes and history are required");for(const s of scopes){if(!d.scopes[s]||typeof d.scopes[s].tokens!=="object"||!d.scopes[s].tokens||Array.isArray(d.scopes[s].tokens))throw Error("invalid scope "+s);for(const t of Object.keys(d.scopes[s].tokens))if(!tokens.includes(t))throw Error("unsupported token "+t)}return d}
+function lum(h){if(!/^#[0-9a-f]{6}$/i.test(h))return null;const a=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4);return .2126*a[0]+.7152*a[1]+.0722*a[2]}
+function draw(){const t=doc.scopes[$("scope").value].tokens[$("token").value];$("value").value=t===undefined?"":JSON.stringify(t,null,2);$("canonical").textContent=JSON.stringify(doc,null,2);$("advanced").value=JSON.stringify(doc,null,2);const merged=Object.assign({},...scopes.map(s=>doc.scopes[s].tokens)),p=$("preview"),c=merged.color||{};p.removeAttribute("style");for(const [key,prop]of [["background","backgroundColor"],["foreground","color"]])if(/^#[0-9a-f]{6}$/i.test(c[key]||""))p.style[prop]=c[key];if(typeof merged.type?.family==="string")p.style.fontFamily=merged.type.family;if(Number.isFinite(merged.type?.size)&&merged.type.size>=12&&merged.type.size<=36)p.style.fontSize=merged.type.size+"px";if(Number.isFinite(merged.spacing)&&merged.spacing>=8&&merged.spacing<=80)p.style.padding=merged.spacing+"px";p.style.lineHeight=merged.density==="compact"?"1.25":"1.6";p.dataset.anchor=merged.anchors?.[0]||"default";p.dataset.scroll=merged.scroll||"natural";$("anchor-preview").textContent=(merged.anchors?.length?"Anchor: "+merged.anchors.join(" → "):"Anchor: default");$("scroll-preview").textContent="Scroll mode: "+(merged.scroll||"natural")+". The preview remains local.";const duration=Number.isFinite(merged.motion?.duration)?merged.motion.duration:300;$("motion-preview").style.transition="transform "+duration+"ms ease";$("motion-preview").style.transform=merged.motion?.reduced===true?"none":"translateX(12px)";p.style.transitionDuration=duration+"ms";if(merged.motion?.reduced===true||window.matchMedia?.('(prefers-reduced-motion: reduce)').matches)p.style.transition="none";$("foreground").value=c.foreground||"#111111";$("background").value=c.background||"#ffffff";$("typefamily").value=merged.type?.family||"system-ui";$("typesize").value=merged.type?.size||16;$("spacing").value=merged.spacing||24;$("density").value=merged.density||"comfortable";$("anchors").value=(merged.anchors||[]).join(", ");$("scrollmode").value=merged.scroll||"natural";$("motionduration").value=merged.motion?.duration??300;$("reduced").checked=merged.motion?.reduced===true;const a=lum(c.background||"#ffffff"),b=lum(c.foreground||"#000000");$("warning").textContent=a!==null&&b!==null&&(Math.max(a,b)+.05)/(Math.min(a,b)+.05)<4.5?"Contrast is below 4.5:1.":""}
+$("file").onchange=async e=>{try{doc=valid(JSON.parse(await e.target.files[0].text()));draw()}catch(x){alert(x.message)}};
+$("apply").onclick=()=>{try{const value=JSON.parse($("value").value);const s=$("scope").value,t=$("token").value;const before_present=Object.hasOwn(doc.scopes[s].tokens,t),before=before_present?doc.scopes[s].tokens[t]:null;doc.scopes[s].tokens[t]=value;doc.history.push({scope:s,token:t,before,before_present,after:value,reason:"workbench"});draw()}catch(x){alert("JSON value required: "+x.message)}};
+function edit(scope,token,value){const before_present=Object.hasOwn(doc.scopes[scope].tokens,token),before=before_present?structuredClone(doc.scopes[scope].tokens[token]):null;doc.scopes[scope].tokens[token]=value;doc.history.push({scope,token,before,before_present,after:structuredClone(value),reason:"semantic-control"});draw()}
+function semanticEdit(token,value){edit($("scope").value,token,value)}
+$("foreground").oninput=e=>semanticEdit("color",{...doc.scopes[$("scope").value].tokens.color||{},foreground:e.target.value});$("background").oninput=e=>semanticEdit("color",{...doc.scopes[$("scope").value].tokens.color||{},background:e.target.value});$("typefamily").onchange=e=>semanticEdit("type",{...doc.scopes[$("scope").value].tokens.type||{},family:e.target.value});$("typesize").onchange=e=>semanticEdit("type",{...doc.scopes[$("scope").value].tokens.type||{},size:Number(e.target.value)});$("spacing").oninput=e=>semanticEdit("spacing",Number(e.target.value));$("density").onchange=e=>semanticEdit("density",e.target.value);$("anchors").onchange=e=>semanticEdit("anchors",e.target.value.split(",").map(x=>x.trim()).filter(Boolean));$("scrollmode").onchange=e=>semanticEdit("scroll",e.target.value);$("motionduration").onchange=e=>semanticEdit("motion",{...doc.scopes[$("scope").value].tokens.motion||{},duration:Number(e.target.value)});$("reduced").onchange=e=>semanticEdit("motion",{...doc.scopes[$("scope").value].tokens.motion||{},reduced:e.target.checked});$("advanced").onchange=e=>{try{doc=valid(JSON.parse(e.target.value));draw()}catch(x){alert("Canonical JSON rejected: "+x.message)}};
+$("undo").onclick=()=>{try{const h=doc.history.at(-1);if(h){if(h.reset){if(!h.before_scopes)throw Error("Legacy reset has no recoverable snapshot");for(const [s,v]of Object.entries(h.before_scopes)){if(!scopes.includes(s))throw Error("Invalid history scope");doc.scopes[s].tokens=v}}else{if(!scopes.includes(h.scope)||!tokens.includes(h.token))throw Error("Invalid history");if(h.before_present??h.before!==null)doc.scopes[h.scope].tokens[h.token]=h.before;else delete doc.scopes[h.scope].tokens[h.token]}doc.history.pop()}draw()}catch(x){alert(x.message)}};
+$("reset").onclick=()=>{const s=$("scope").value;doc.history.push({reset:[s],before_scopes:{[s]:structuredClone(doc.scopes[s].tokens)}});doc.scopes[s].tokens={};draw()};
+$("export").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(doc,null,2)],{type:"application/json"}));a.download="xenia-preferences.json";a.click();URL.revokeObjectURL(a.href)};
+$("scope").onchange=draw;$("token").onchange=draw;draw();
+</script>

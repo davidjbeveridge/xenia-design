@@ -1,0 +1,44 @@
+{
+  "record_version": "1.0",
+  "brief": {
+    "artifact_identity": "",
+    "truthful_facts": [],
+    "constraints": [],
+    "audience": "",
+    "ordinary_inputs": [],
+    "mechanism_relationship_inputs": [],
+    "direction_candidates": []
+  },
+  "entropy": {
+    "seed": "",
+    "packet_id": "",
+    "sampled_inputs": [],
+    "replay_digest": ""
+  },
+  "experiences": [
+    {
+      "id": "experience-01",
+      "title": "",
+      "treatment": "",
+      "defining_moment": "",
+      "content_preservation": "",
+      "risk": "",
+      "lineage": []
+    }
+  ],
+  "selection": {
+    "selected_id": "",
+    "why": "",
+    "challenged_safe_assumptions": [
+      {"assumption": "", "decision": "kept|reinterpreted|rejected", "consequence": ""},
+      {"assumption": "", "decision": "kept|reinterpreted|rejected", "consequence": ""}
+    ]
+  },
+  "prototype": {
+    "defining_moment": "",
+    "smallest_faithful_proof": "",
+    "checks": []
+  },
+  "mutations": [],
+  "lineage": []
+}

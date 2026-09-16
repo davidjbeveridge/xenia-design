@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Install the Visual Design Skills suite into Codex or Claude Code skill paths."""
+"""Install the Xenia Design suite into Codex or Claude Code skill paths."""
 from __future__ import annotations
 
 import argparse
@@ -75,9 +75,9 @@ def destinations(target: str, repo: Path | None) -> list[Path]:
     home = Path.home()
     project = (repo or Path.cwd()).resolve()
     mapping = {
-        "codex-user": [home / ".agents" / "skills"],
+        "codex-user": [home / ".codex" / "skills"],
         "claude-user": [home / ".claude" / "skills"],
-        "both-user": [home / ".agents" / "skills", home / ".claude" / "skills"],
+        "both-user": [home / ".codex" / "skills", home / ".claude" / "skills"],
         "codex-repo": [project / ".agents" / "skills"],
         "claude-repo": [project / ".claude" / "skills"],
         "both-repo": [project / ".agents" / "skills", project / ".claude" / "skills"],
@@ -105,7 +105,7 @@ def install_one(source: Path, destination: Path, *, link: bool, force: bool, dry
         if link:
             destination.symlink_to(source, target_is_directory=True)
         else:
-            shutil.copytree(source, destination)
+            shutil.copytree(source, destination, ignore=shutil.ignore_patterns('__pycache__', '*.pyc'))
     return f"{action}  {source.name} -> {destination}"
 
 

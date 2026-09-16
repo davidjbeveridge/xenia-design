@@ -1,0 +1,1 @@
+{"width":200,"height":100,"states":[{"id":"before","objects":[{"id":"focus","anchor":"recovery","x":20,"y":30,"scale":1,"opacity":0.7}]},{"id":"after","objects":[{"id":"focus","anchor":"recovery","x":160,"y":30,"scale":1.1,"opacity":1}]}],"transitions":[{"from":"before","to":"after"}]}

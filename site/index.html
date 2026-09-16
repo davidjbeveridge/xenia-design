@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b191e">
+<meta name="description" content="Your ideas deserve to feel alive. Meet Xenia: a colony of creative skills for your AI agent. Explore the living lab, discover every skill, and make something people remember.">
+<title>Xenia — Make something that stays with people.</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/coral-hero.png">
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="specimens.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<a href="#top" class="wordmark" aria-label="Xenia home"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M20 20Q10 8 20 2Q30 8 20 20Q32 10 38 20Q32 30 20 20Q30 32 20 38Q10 32 20 20Q8 30 2 20Q8 10 20 20"/><path d="M20 20L7 7M20 20L33 7M20 20L33 33M20 20L7 33"/></g></svg><span>xenia</span></a>
+<nav aria-label="Main navigation"><a href="#brand">The idea</a><a href="#living-lab">Living lab</a><a href="#skills">The skills</a></nav>
+<a class="nav-start" href="#install">Start creating <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+<section class="hero" id="top" aria-labelledby="hero-title">
+<div class="hero-world" aria-hidden="true"></div><div class="water-light" aria-hidden="true"></div>
+<div class="hero-content"><p class="eyebrow"><span class="live-dot"></span> A colony of creative possibilities</p>
+<h1 id="hero-title">Make something<br>that <em>stays</em><br>with people.</h1>
+<p class="hero-deck">You can see it in your head.<br>Let's make everyone else feel it.</p>
+<div class="hero-actions"><a class="button coral" href="#living-lab">Enter the living lab <span aria-hidden="true">↓</span></a><a class="quiet-link" href="#skills">Meet your creative colony ↗</a></div></div>
+<div class="hero-foot"><p>Creative direction for your AI agent.<br>Unusual ideas. Coherent worlds. Work that works.</p><span>01 — THE LIVING IDEA</span></div>
+</section>
+<section class="desire section-shell" aria-labelledby="desire-title">
+<p class="eyebrow">For the idea you haven't quite made yet</p>
+<h2 id="desire-title">Not another version<br>of <em>everything else.</em></h2>
+<div class="desire-body"><p>You don't need more output. You need the moment when a half-formed thought becomes something you want to show someone.</p><p>Xenia helps your agent find a point of view, make it tangible, and keep what makes it special all the way to the finished work. A launch people remember. A product that feels like yours. A world worth getting lost in—with a way back.</p></div>
+<div class="desire-notes"><span>For founders with something to say.</span><span>For designers chasing a feeling.</span><span>For makers who refuse the default.</span></div>
+</section>
+<section class="brand section-shell" id="brand" aria-labelledby="brand-title">
+<figure class="brand-specimen"><img src="assets/coral-hero.png" alt="Artist-generated close-up of feathery, pearl-pink Xenia-inspired coral crowns" loading="lazy"><figcaption>XENIA / SOFT CORAL, STRONG IDEA<br><span>An artistic interpretation, not a biological simulation.</span></figcaption></figure>
+<div class="brand-story"><p class="eyebrow">Why Xenia?</p><h2 id="brand-title">Many parts.<br>One <em>living thing.</em></h2>
+<p class="large-copy">Xenia coral is made of small, soft polyps with eight feathery tentacles. They open and close in a remarkable pulsing movement.</p>
+<p>That became our starting point: not a single magic prompt, but a colony of different capabilities. One explores. One shapes. One questions. Another gives the work motion, texture or sound.</p>
+<p>Each has a role. Together, they help an idea become more than the sum of its parts.</p>
+<div class="brand-principles"><div><span>01 / PULSE</span><p>Give the work rhythm. Leave room to breathe.</p></div><div><span>02 / COLONY</span><p>Bring different strengths into one direction.</p></div><div><span>03 / GROWTH</span><p>Explore freely. Preserve what makes it yours.</p></div></div>
+<p class="source-note">Inspired by real coral. <a href="https://nas.er.usgs.gov/queries/FactSheet.aspx?SpeciesID=3923" target="_blank" rel="noreferrer">Meet Xenia umbellata ↗</a><br>The colony is our design metaphor—not a claim about how AI thinks.</p></div>
+</section>
+<section class="lab section-shell" id="living-lab" aria-labelledby="lab-title">
+<div class="section-heading"><div><p class="eyebrow">02 — A little uncertainty. A new possibility.</p><h2 id="lab-title">Don't just look.<br><em>Change the current.</em></h2></div><p>Meet a colony that never has to be the same twice. Change its form, feel its rhythm, then keep the version that surprises you.</p></div>
+<div class="reef-stage"><canvas id="reef-canvas" aria-label="Interactive artistic colony of feathered coral polyps"></canvas><div class="stage-coordinate" aria-hidden="true">X / LIVING SYSTEM<br><span id="stage-seed">SEED 3847</span></div><div class="stage-caption">Move gently. The colony follows your current.</div>
+<div class="stage-controls"><div class="mode-group" role="group" aria-label="Colony composition"><button type="button" data-colony-mode="reef" aria-pressed="true">Reef</button><button type="button" data-colony-mode="specimen" aria-pressed="false">Specimen</button><button type="button" data-colony-mode="bloom" aria-pressed="false">Bloom</button></div><button type="button" id="motion-toggle" aria-pressed="false">Pause motion</button></div></div>
+<div class="lab-console"><div><label for="seed-input">A repeatable accident</label><div class="input-action"><input id="seed-input" type="number" min="0" max="4294967295" value="3847" aria-label="Colony seed"><button id="replay-seed" type="button">Replay</button></div></div><button id="new-colony" class="button coral" type="button">Surprise me <span aria-hidden="true">↗</span></button><button id="save-colony" class="button line" type="button">Keep this version <span aria-hidden="true">+</span></button><div class="sound-control"><button id="sound-toggle" type="button" aria-pressed="false">Sound off ◌</button><label for="volume">Volume <input id="volume" type="range" min="0" max="100" value="35"></label></div></div>
+<p class="lab-status" id="lab-status" role="status" aria-live="polite">Real seeded generative art. Original synthesized sound, only when you turn it on. No provider calls.</p>
+<div id="saved-colonies" class="saved-colonies" aria-label="Saved colony comparisons"></div>
+<p class="small-note">Keep up to two compositions in this page session to compare and restore. Seeds reproduce the structure; motion and pointer position can change the exact frame. Downloads preserve the captured frame.</p>
+</section>
+<section class="bridge section-shell"><p class="eyebrow">The site is part of the story</p><h2>A picture gives it texture.<br>A gesture gives it life.<br><em>A clear idea holds it together.</em></h2><p>This experience combines generated coral artwork, code-native animation, a responsive sound instrument and deliberate writing. That's the point: choose the medium that serves the idea—not the tool that happens to be open.</p></section>
+<section class="skills-section section-shell" id="skills" aria-labelledby="skills-title"><div class="section-heading"><div><p class="eyebrow">03 — Meet the colony</p><h2 id="skills-title">Find your next<br><em>creative obsession.</em></h2></div><p>Nineteen ways to get somewhere you haven’t been. Pick a skill. Change something. See what happens.</p></div>
+<div id="skill-atlas"></div><noscript><p>The interactive atlas needs JavaScript. <a href="https://github.com/davidjbeveridge/xenia-design">Read the complete skill suite in the repository.</a></p></noscript>
+</section>
+<section class="install section-shell" id="install" aria-labelledby="install-title"><div><p class="eyebrow">Your next idea doesn't have to stay an idea</p><h2 id="install-title">Make the thing<br>you can't stop<br><em>thinking about.</em></h2><p class="install-deck">Bring your taste. Bring your unfinished thought.<br>Xenia gives your agent a richer way to work with both.</p></div>
+<div class="install-panel"><p class="eyebrow">Get Xenia into your agent</p><div class="install-code"><button id="copy-install" type="button">Copy commands</button><pre><code>git clone git@github.com:davidjbeveridge/xenia-design.git
+cd xenia-design
+python3 install.py --target codex-user</code></pre></div><p class="small-note">Python 3. Repository access required while the project is private. No generation subscription is required to install the suite.</p>
+<label for="starting-point">What are you itching to make?</label><select id="starting-point"><option value="launch">A launch people remember</option><option value="product">A product that feels like us</option><option value="world">A world no one has seen before</option></select><div class="prompt-box"><p id="starter-prompt"></p><button id="copy-prompt" type="button">Copy my starting prompt ↗</button></div>
+<p class="small-note">Use the image, video and music tools you already have. Xenia checks capability and cost before generation; it never silently signs you up for something else.</p><a class="quiet-link" href="https://github.com/davidjbeveridge/xenia-design" target="_blank" rel="noreferrer">Explore the repository ↗</a><span id="copy-status" role="status" aria-live="polite"></span></div></section>
+</main>
+<footer class="site-footer"><a class="footer-logo" href="#top">xenia<span>↗</span></a><p>Distinct voices. Shared direction.<br>Made by David Beveridge · MIT licensed.</p><a href="#brand">A little more alive.</a></footer>
+<script type="module" src="script.js"></script>
+</body></html>

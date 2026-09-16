@@ -1,0 +1,7 @@
+interface:
+  display_name: "Xenia Multimodal Visual Design System"
+  short_description: "Build a cross-medium collateral system"
+  default_prompt: "Use $xenia-multimodal-system to create a project-local visual system and collateral harness from the supplied brand preferences."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xenia Design Subtraction"
+  short_description: "Removes clutter, redundant containers, effects, copy, and motion."
+  default_prompt: "Inventory the surface, remove or merge everything that does not earn its attention cost, then rebalance and verify the result."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,1086 @@
+{
+  "schema_version": 1,
+  "kind": "web-runtime-copy-inventory",
+  "generated_at": "2026-09-11T04:12:32.539Z",
+  "viewport": {
+    "name": "desktop",
+    "width": 1440,
+    "height": 1000
+  },
+  "url": "http://127.0.0.1:8766/",
+  "title": "Xenia — Make something that stays with people.",
+  "lang": "en",
+  "items": [
+    {
+      "id": "copy-0001",
+      "selector": "html > body > a",
+      "tag": "a",
+      "role": null,
+      "kind": "text",
+      "text": "Skip to content",
+      "character_count": 15
+    },
+    {
+      "id": "copy-0002",
+      "selector": "html > body > header > a:nth-of-type(1)",
+      "tag": "a",
+      "role": null,
+      "kind": "text",
+      "text": "xenia",
+      "character_count": 5
+    },
+    {
+      "id": "copy-0003",
+      "selector": "html > body > header > a:nth-of-type(1)",
+      "tag": "a",
+      "role": null,
+      "kind": "aria-label",
+      "text": "Xenia home",
+      "character_count": 10
+    },
+    {
+      "id": "copy-0004",
+      "selector": "html > body > header > nav",
+      "tag": "nav",
+      "role": null,
+      "kind": "text",
+      "text": "The idea Living lab The skills",
+      "character_count": 30
+    },
+    {
+      "id": "copy-0005",
+      "selector": "html > body > header > nav",
+      "tag": "nav",
+      "role": null,
+      "kind": "aria-label",
+      "text": "Main navigation",
+      "character_count": 15
+    },
+    {
+      "id": "copy-0006",
+      "selector": "html > body > header > nav > a:nth-of-type(1)",
+      "tag": "a",
+      "role": null,
+      "kind": "text",
+      "text": "The idea",
+      "character_count": 8
+    },
+    {
+      "id": "copy-0007",
+      "selector": "html > body > header > nav > a:nth-of-type(2)",
+      "tag": "a",
+      "role": null,
+      "kind": "text",
+      "text": "Living lab",
+      "character_count": 10
+    },
+    {
+      "id": "copy-0008",
+      "selector": "html > body > header > nav > a:nth-of-type(3)",
+      "tag": "a",
+      "role": null,
+      "kind": "text",
+      "text": "The skills",
+      "character_count": 10
+    },
+    {
+      "id": "copy-0009",
+      "selector": "html > body > header > a:nth-of-type(2)",
+      "tag": "a",
+      "role": null,
+      "kind": "text",
+      "text": "Start creating ↗",
+      "character_count": 16
+    },
+    {
+      "id": "copy-0010",
+      "selector": "body > main > section:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "A COLONY OF CREATIVE POSSIBILITIES",
+      "character_count": 34
+    },
+    {
+      "id": "copy-0011",
+      "selector": "#hero-title",
+      "tag": "h1",
+      "role": null,
+      "kind": "text",
+      "text": "Make something that stays with people.",
+      "character_count": 38
+    },
+    {
+      "id": "copy-0012",
+      "selector": "body > main > section:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(2)",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "You can see it in your head. Let's make everyone else feel it.",
+      "character_count": 62
+    },
+    {
+      "id": "copy-0013",
+      "selector": "main > section:nth-of-type(1) > div:nth-of-type(3) > div > a:nth-of-type(1)",
+      "tag": "a",
+      "role": null,
+      "kind": "text",
+      "text": "Enter the living lab ↓",
+      "character_count": 22
+    },
+    {
+      "id": "copy-0014",
+      "selector": "main > section:nth-of-type(1) > div:nth-of-type(3) > div > a:nth-of-type(2)",
+      "tag": "a",
+      "role": null,
+      "kind": "text",
+      "text": "Meet your creative colony ↗",
+      "character_count": 27
+    },
+    {
+      "id": "copy-0015",
+      "selector": "body > main > section:nth-of-type(1) > div:nth-of-type(4) > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Creative direction for your AI agent. Unusual ideas. Coherent worlds. Work that works.",
+      "character_count": 86
+    },
+    {
+      "id": "copy-0016",
+      "selector": "html > body > main > section:nth-of-type(2) > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "FOR THE IDEA YOU HAVEN'T QUITE MADE YET",
+      "character_count": 39
+    },
+    {
+      "id": "copy-0017",
+      "selector": "#desire-title",
+      "tag": "h2",
+      "role": null,
+      "kind": "text",
+      "text": "Not another version of everything else.",
+      "character_count": 39
+    },
+    {
+      "id": "copy-0018",
+      "selector": "body > main > section:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "You don't need more output. You need the moment when a half-formed thought becomes something you want to show someone.",
+      "character_count": 118
+    },
+    {
+      "id": "copy-0019",
+      "selector": "body > main > section:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(2)",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Xenia helps your agent find a point of view, make it tangible, and keep what makes it special all the way to the finished work. A launch people remember. A product that feels like yours. A world worth getting lost in—with a way back.",
+      "character_count": 233
+    },
+    {
+      "id": "copy-0020",
+      "selector": "body > main > section:nth-of-type(3) > figure > img",
+      "tag": "img",
+      "role": null,
+      "kind": "alt",
+      "text": "Artist-generated close-up of feathery, pearl-pink Xenia-inspired coral crowns",
+      "character_count": 77
+    },
+    {
+      "id": "copy-0021",
+      "selector": "body > main > section:nth-of-type(3) > div > p:nth-of-type(1)",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "WHY XENIA?",
+      "character_count": 10
+    },
+    {
+      "id": "copy-0022",
+      "selector": "#brand-title",
+      "tag": "h2",
+      "role": null,
+      "kind": "text",
+      "text": "Many parts. One living thing.",
+      "character_count": 29
+    },
+    {
+      "id": "copy-0023",
+      "selector": "body > main > section:nth-of-type(3) > div > p:nth-of-type(2)",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Xenia coral is made of small, soft polyps with eight feathery tentacles. They open and close in a remarkable pulsing movement.",
+      "character_count": 126
+    },
+    {
+      "id": "copy-0024",
+      "selector": "body > main > section:nth-of-type(3) > div > p:nth-of-type(3)",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "That became our starting point: not a single magic prompt, but a colony of different capabilities. One explores. One shapes. One questions. Another gives the work motion, texture or sound.",
+      "character_count": 188
+    },
+    {
+      "id": "copy-0025",
+      "selector": "body > main > section:nth-of-type(3) > div > p:nth-of-type(4)",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Each has a role. Together, they help an idea become more than the sum of its parts.",
+      "character_count": 83
+    },
+    {
+      "id": "copy-0026",
+      "selector": "section:nth-of-type(3) > div > div > div:nth-of-type(1) > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Give the work rhythm. Leave room to breathe.",
+      "character_count": 44
+    },
+    {
+      "id": "copy-0027",
+      "selector": "section:nth-of-type(3) > div > div > div:nth-of-type(2) > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Bring different strengths into one direction.",
+      "character_count": 45
+    },
+    {
+      "id": "copy-0028",
+      "selector": "section:nth-of-type(3) > div > div > div:nth-of-type(3) > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Explore freely. Preserve what makes it yours.",
+      "character_count": 45
+    },
+    {
+      "id": "copy-0029",
+      "selector": "body > main > section:nth-of-type(3) > div > p:nth-of-type(5)",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Inspired by real coral. Meet Xenia umbellata ↗ The colony is our design metaphor—not a claim about how AI thinks.",
+      "character_count": 113
+    },
+    {
+      "id": "copy-0030",
+      "selector": "main > section:nth-of-type(3) > div > p:nth-of-type(5) > a",
+      "tag": "a",
+      "role": null,
+      "kind": "text",
+      "text": "Meet Xenia umbellata ↗",
+      "character_count": 22
+    },
+    {
+      "id": "copy-0031",
+      "selector": "main > section:nth-of-type(4) > div:nth-of-type(1) > div > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "02 — A LITTLE UNCERTAINTY. A NEW POSSIBILITY.",
+      "character_count": 45
+    },
+    {
+      "id": "copy-0032",
+      "selector": "#lab-title",
+      "tag": "h2",
+      "role": null,
+      "kind": "text",
+      "text": "Don't just look. Change the current.",
+      "character_count": 36
+    },
+    {
+      "id": "copy-0033",
+      "selector": "body > main > section:nth-of-type(4) > div:nth-of-type(1) > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Meet a colony that never has to be the same twice. Change its form, feel its rhythm, then keep the version that surprises you.",
+      "character_count": 126
+    },
+    {
+      "id": "copy-0034",
+      "selector": "#reef-canvas",
+      "tag": "canvas",
+      "role": null,
+      "kind": "aria-label",
+      "text": "Interactive artistic colony of feathered coral polyps",
+      "character_count": 53
+    },
+    {
+      "id": "copy-0035",
+      "selector": "main > section:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(3) > div",
+      "tag": "div",
+      "role": "group",
+      "kind": "text",
+      "text": "Reef Specimen Bloom",
+      "character_count": 19
+    },
+    {
+      "id": "copy-0036",
+      "selector": "main > section:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(3) > div",
+      "tag": "div",
+      "role": "group",
+      "kind": "aria-label",
+      "text": "Colony composition",
+      "character_count": 18
+    },
+    {
+      "id": "copy-0037",
+      "selector": "section:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(3) > div > button:nth-of-type(1)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Reef",
+      "character_count": 4
+    },
+    {
+      "id": "copy-0038",
+      "selector": "section:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(3) > div > button:nth-of-type(2)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Specimen",
+      "character_count": 8
+    },
+    {
+      "id": "copy-0039",
+      "selector": "section:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(3) > div > button:nth-of-type(3)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Bloom",
+      "character_count": 5
+    },
+    {
+      "id": "copy-0040",
+      "selector": "#motion-toggle",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Reduced motion",
+      "character_count": 14
+    },
+    {
+      "id": "copy-0041",
+      "selector": "main > section:nth-of-type(4) > div:nth-of-type(3) > div:nth-of-type(1) > label",
+      "tag": "label",
+      "role": null,
+      "kind": "text",
+      "text": "A repeatable accident",
+      "character_count": 21
+    },
+    {
+      "id": "copy-0042",
+      "selector": "#seed-input",
+      "tag": "input",
+      "role": null,
+      "kind": "aria-label",
+      "text": "Colony seed",
+      "character_count": 11
+    },
+    {
+      "id": "copy-0043",
+      "selector": "#replay-seed",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Replay",
+      "character_count": 6
+    },
+    {
+      "id": "copy-0044",
+      "selector": "#new-colony",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Surprise me ↗",
+      "character_count": 13
+    },
+    {
+      "id": "copy-0045",
+      "selector": "#save-colony",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Keep this version +",
+      "character_count": 19
+    },
+    {
+      "id": "copy-0046",
+      "selector": "#sound-toggle",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Sound off ◌",
+      "character_count": 11
+    },
+    {
+      "id": "copy-0047",
+      "selector": "main > section:nth-of-type(4) > div:nth-of-type(3) > div:nth-of-type(2) > label",
+      "tag": "label",
+      "role": null,
+      "kind": "text",
+      "text": "Volume",
+      "character_count": 6
+    },
+    {
+      "id": "copy-0048",
+      "selector": "#lab-status",
+      "tag": "p",
+      "role": "status",
+      "kind": "text",
+      "text": "Real seeded generative art. Original synthesized sound, only when you turn it on. No provider calls.",
+      "character_count": 100
+    },
+    {
+      "id": "copy-0049",
+      "selector": "html > body > main > section:nth-of-type(4) > p:nth-of-type(2)",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Keep up to two compositions in this page session to compare and restore. Seeds reproduce the structure; motion and pointer position can change the exact frame. Downloads preserve the captured frame.",
+      "character_count": 198
+    },
+    {
+      "id": "copy-0050",
+      "selector": "html > body > main > section:nth-of-type(5) > p:nth-of-type(1)",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "THE SITE IS PART OF THE STORY",
+      "character_count": 29
+    },
+    {
+      "id": "copy-0051",
+      "selector": "html > body > main > section:nth-of-type(5) > h2",
+      "tag": "h2",
+      "role": null,
+      "kind": "text",
+      "text": "A picture gives it texture. A gesture gives it life. A clear idea holds it together.",
+      "character_count": 84
+    },
+    {
+      "id": "copy-0052",
+      "selector": "html > body > main > section:nth-of-type(5) > p:nth-of-type(2)",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "This experience combines generated coral artwork, code-native animation, a responsive sound instrument and deliberate writing. That's the point: choose the medium that serves the idea—not the tool that happens to be open.",
+      "character_count": 221
+    },
+    {
+      "id": "copy-0053",
+      "selector": "main > section:nth-of-type(6) > div:nth-of-type(1) > div > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "03 — MEET THE COLONY",
+      "character_count": 20
+    },
+    {
+      "id": "copy-0054",
+      "selector": "#skills-title",
+      "tag": "h2",
+      "role": null,
+      "kind": "text",
+      "text": "A whole studio. One place to begin.",
+      "character_count": 35
+    },
+    {
+      "id": "copy-0055",
+      "selector": "body > main > section:nth-of-type(6) > div:nth-of-type(1) > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Start with $xenia. Or get to know the individual skills: what each does, when it helps, and what you can make with it.",
+      "character_count": 118
+    },
+    {
+      "id": "copy-0056",
+      "selector": "main > section:nth-of-type(6) > div:nth-of-type(2) > div > aside",
+      "tag": "aside",
+      "role": null,
+      "kind": "text",
+      "text": "XENIA / SKILL ATLAS A visual practice, in nineteen instruments. ORIENT Find the question worth making visible. Xenia Project Setup Brief Forge Design Director INVENT Open the field, then choose a direction. Direction Explorer Ambition Amplifier Creative Seeds SHAPE Turn intent into material, voice, and behavior. Media Router Music Enrichment Multimodal System Image Enrichment Motion Enrichment Copy Polish PROVE Test the experience and make the handoff honest. Experience Lab Subtraction AI Tell Audit Web Proof Critic Loop Production Gate",
+      "character_count": 542
+    },
+    {
+      "id": "copy-0057",
+      "selector": "main > section:nth-of-type(6) > div:nth-of-type(2) > div > aside",
+      "tag": "aside",
+      "role": null,
+      "kind": "aria-label",
+      "text": "Xenia skill index",
+      "character_count": 17
+    },
+    {
+      "id": "copy-0058",
+      "selector": "section:nth-of-type(6) > div:nth-of-type(2) > div > aside > h2",
+      "tag": "h2",
+      "role": null,
+      "kind": "text",
+      "text": "A visual practice, in nineteen instruments.",
+      "character_count": 43
+    },
+    {
+      "id": "copy-0059",
+      "selector": "section:nth-of-type(6) > div:nth-of-type(2) > div > aside > input",
+      "tag": "input",
+      "role": null,
+      "kind": "aria-label",
+      "text": "Search skills",
+      "character_count": 13
+    },
+    {
+      "id": "copy-0060",
+      "selector": "section:nth-of-type(6) > div:nth-of-type(2) > div > aside > input",
+      "tag": "input",
+      "role": null,
+      "kind": "placeholder",
+      "text": "Search the atlas",
+      "character_count": 16
+    },
+    {
+      "id": "copy-0061",
+      "selector": "section:nth-of-type(6) > div:nth-of-type(2) > div > aside > nav",
+      "tag": "nav",
+      "role": null,
+      "kind": "text",
+      "text": "ORIENT Find the question worth making visible. Xenia Project Setup Brief Forge Design Director INVENT Open the field, then choose a direction. Direction Explorer Ambition Amplifier Creative Seeds SHAPE Turn intent into material, voice, and behavior. Media Router Music Enrichment Multimodal System Image Enrichment Motion Enrichment Copy Polish PROVE Test the experience and make the handoff honest. Experience Lab Subtraction AI Tell Audit Web Proof Critic Loop Production Gate",
+      "character_count": 478
+    },
+    {
+      "id": "copy-0062",
+      "selector": "section:nth-of-type(6) > div:nth-of-type(2) > div > aside > nav",
+      "tag": "nav",
+      "role": null,
+      "kind": "aria-label",
+      "text": "Skills by stage",
+      "character_count": 15
+    },
+    {
+      "id": "copy-0063",
+      "selector": "div > aside > nav > section:nth-of-type(1) > h3",
+      "tag": "h3",
+      "role": null,
+      "kind": "text",
+      "text": "ORIENT",
+      "character_count": 6
+    },
+    {
+      "id": "copy-0064",
+      "selector": "div > aside > nav > section:nth-of-type(1) > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Find the question worth making visible.",
+      "character_count": 39
+    },
+    {
+      "id": "copy-0065",
+      "selector": "aside > nav > section:nth-of-type(1) > div > button:nth-of-type(1)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Xenia",
+      "character_count": 5
+    },
+    {
+      "id": "copy-0066",
+      "selector": "aside > nav > section:nth-of-type(1) > div > button:nth-of-type(2)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Project Setup",
+      "character_count": 13
+    },
+    {
+      "id": "copy-0067",
+      "selector": "aside > nav > section:nth-of-type(1) > div > button:nth-of-type(3)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Brief Forge",
+      "character_count": 11
+    },
+    {
+      "id": "copy-0068",
+      "selector": "aside > nav > section:nth-of-type(1) > div > button:nth-of-type(4)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Design Director",
+      "character_count": 15
+    },
+    {
+      "id": "copy-0069",
+      "selector": "div > aside > nav > section:nth-of-type(2) > h3",
+      "tag": "h3",
+      "role": null,
+      "kind": "text",
+      "text": "INVENT",
+      "character_count": 6
+    },
+    {
+      "id": "copy-0070",
+      "selector": "div > aside > nav > section:nth-of-type(2) > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Open the field, then choose a direction.",
+      "character_count": 40
+    },
+    {
+      "id": "copy-0071",
+      "selector": "aside > nav > section:nth-of-type(2) > div > button:nth-of-type(1)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Direction Explorer",
+      "character_count": 18
+    },
+    {
+      "id": "copy-0072",
+      "selector": "aside > nav > section:nth-of-type(2) > div > button:nth-of-type(2)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Ambition Amplifier",
+      "character_count": 18
+    },
+    {
+      "id": "copy-0073",
+      "selector": "aside > nav > section:nth-of-type(2) > div > button:nth-of-type(3)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Creative Seeds",
+      "character_count": 14
+    },
+    {
+      "id": "copy-0074",
+      "selector": "div > aside > nav > section:nth-of-type(3) > h3",
+      "tag": "h3",
+      "role": null,
+      "kind": "text",
+      "text": "SHAPE",
+      "character_count": 5
+    },
+    {
+      "id": "copy-0075",
+      "selector": "div > aside > nav > section:nth-of-type(3) > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Turn intent into material, voice, and behavior.",
+      "character_count": 47
+    },
+    {
+      "id": "copy-0076",
+      "selector": "aside > nav > section:nth-of-type(3) > div > button:nth-of-type(1)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Media Router",
+      "character_count": 12
+    },
+    {
+      "id": "copy-0077",
+      "selector": "aside > nav > section:nth-of-type(3) > div > button:nth-of-type(2)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Music Enrichment",
+      "character_count": 16
+    },
+    {
+      "id": "copy-0078",
+      "selector": "aside > nav > section:nth-of-type(3) > div > button:nth-of-type(3)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Multimodal System",
+      "character_count": 17
+    },
+    {
+      "id": "copy-0079",
+      "selector": "aside > nav > section:nth-of-type(3) > div > button:nth-of-type(4)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Image Enrichment",
+      "character_count": 16
+    },
+    {
+      "id": "copy-0080",
+      "selector": "aside > nav > section:nth-of-type(3) > div > button:nth-of-type(5)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Motion Enrichment",
+      "character_count": 17
+    },
+    {
+      "id": "copy-0081",
+      "selector": "aside > nav > section:nth-of-type(3) > div > button:nth-of-type(6)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Copy Polish",
+      "character_count": 11
+    },
+    {
+      "id": "copy-0082",
+      "selector": "div > aside > nav > section:nth-of-type(4) > h3",
+      "tag": "h3",
+      "role": null,
+      "kind": "text",
+      "text": "PROVE",
+      "character_count": 5
+    },
+    {
+      "id": "copy-0083",
+      "selector": "div > aside > nav > section:nth-of-type(4) > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Test the experience and make the handoff honest.",
+      "character_count": 48
+    },
+    {
+      "id": "copy-0084",
+      "selector": "aside > nav > section:nth-of-type(4) > div > button:nth-of-type(1)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Experience Lab",
+      "character_count": 14
+    },
+    {
+      "id": "copy-0085",
+      "selector": "aside > nav > section:nth-of-type(4) > div > button:nth-of-type(2)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Subtraction",
+      "character_count": 11
+    },
+    {
+      "id": "copy-0086",
+      "selector": "aside > nav > section:nth-of-type(4) > div > button:nth-of-type(3)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "AI Tell Audit",
+      "character_count": 13
+    },
+    {
+      "id": "copy-0087",
+      "selector": "aside > nav > section:nth-of-type(4) > div > button:nth-of-type(4)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Web Proof",
+      "character_count": 9
+    },
+    {
+      "id": "copy-0088",
+      "selector": "aside > nav > section:nth-of-type(4) > div > button:nth-of-type(5)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Critic Loop",
+      "character_count": 11
+    },
+    {
+      "id": "copy-0089",
+      "selector": "aside > nav > section:nth-of-type(4) > div > button:nth-of-type(6)",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Production Gate",
+      "character_count": 15
+    },
+    {
+      "id": "copy-0090",
+      "selector": "section:nth-of-type(6) > div:nth-of-type(2) > div > div > h3",
+      "tag": "h3",
+      "role": null,
+      "kind": "text",
+      "text": "Xenia in practice.",
+      "character_count": 18
+    },
+    {
+      "id": "copy-0091",
+      "selector": "section:nth-of-type(6) > div:nth-of-type(2) > div > div > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Invoke the complete visual-design practice through one memorable doorway.",
+      "character_count": 73
+    },
+    {
+      "id": "copy-0092",
+      "selector": "div:nth-of-type(2) > div > div > article > section",
+      "tag": "section",
+      "role": null,
+      "kind": "text",
+      "text": "INTERACTIVE ILLUSTRATION · LOCAL ONLY Not agent execution or generation Ask Xenia to reshape this page find a stronger direction prove this release Assemble route",
+      "character_count": 162
+    },
+    {
+      "id": "copy-0093",
+      "selector": "div:nth-of-type(2) > div > div > article > section",
+      "tag": "section",
+      "role": null,
+      "kind": "aria-label",
+      "text": "Xenia interactive illustration",
+      "character_count": 30
+    },
+    {
+      "id": "copy-0094",
+      "selector": "div > div > article > section > label",
+      "tag": "label",
+      "role": null,
+      "kind": "text",
+      "text": "Ask Xenia to reshape this page find a stronger direction prove this release",
+      "character_count": 75
+    },
+    {
+      "id": "copy-0095",
+      "selector": "div > div > article > section > button",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Assemble route",
+      "character_count": 14
+    },
+    {
+      "id": "copy-0096",
+      "selector": "div > article > div:nth-of-type(2) > section:nth-of-type(1) > h3",
+      "tag": "h3",
+      "role": null,
+      "kind": "text",
+      "text": "THE USER PAIN",
+      "character_count": 13
+    },
+    {
+      "id": "copy-0097",
+      "selector": "div > article > div:nth-of-type(2) > section:nth-of-type(1) > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "A suite with nineteen instruments can become a menu someone has to memorize. That friction is especially costly when the real request is simply to make an artifact more considered.",
+      "character_count": 180
+    },
+    {
+      "id": "copy-0098",
+      "selector": "div > article > div:nth-of-type(2) > section:nth-of-type(2) > h3",
+      "tag": "h3",
+      "role": null,
+      "kind": "text",
+      "text": "THE PURPOSE",
+      "character_count": 11
+    },
+    {
+      "id": "copy-0099",
+      "selector": "div > article > div:nth-of-type(2) > section:nth-of-type(2) > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Xenia is the one friendly front door to the whole design practice. You ask for an outcome in plain language, while the right specialists quietly bring their judgment to the work.",
+      "character_count": 178
+    },
+    {
+      "id": "copy-0100",
+      "selector": "div > article > div:nth-of-type(2) > section:nth-of-type(3) > h3",
+      "tag": "h3",
+      "role": null,
+      "kind": "text",
+      "text": "HOW IT WORKS",
+      "character_count": 12
+    },
+    {
+      "id": "copy-0101",
+      "selector": "div > article > div:nth-of-type(2) > section:nth-of-type(3) > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "It routes a request through setup, divergence, ambition, material choices, critique, subtraction, copy, proof, and production according to the artifact. The alias does not turn every tiny CSS edit into ceremony.",
+      "character_count": 211
+    },
+    {
+      "id": "copy-0102",
+      "selector": "div > article > div:nth-of-type(2) > section:nth-of-type(4) > h3",
+      "tag": "h3",
+      "role": null,
+      "kind": "text",
+      "text": "WHAT IT LEAVES BEHIND",
+      "character_count": 21
+    },
+    {
+      "id": "copy-0103",
+      "selector": "div > article > div:nth-of-type(2) > section:nth-of-type(4) > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "The output is an end-to-end visual-design result with the relevant evidence and honest boundaries around provider setup, media generation, and release proof. It is an entrypoint, not a separate competing workflow.",
+      "character_count": 213
+    },
+    {
+      "id": "copy-0104",
+      "selector": "div > article > div:nth-of-type(2) > section:nth-of-type(5) > h3",
+      "tag": "h3",
+      "role": null,
+      "kind": "text",
+      "text": "WHEN TO REACH FOR IT",
+      "character_count": 20
+    },
+    {
+      "id": "copy-0105",
+      "selector": "div > article > div:nth-of-type(2) > section:nth-of-type(5) > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Use it when you want the whole practice engaged: design, redesign, restyle, modernize, polish, or substantially improve a visual artifact.",
+      "character_count": 138
+    },
+    {
+      "id": "copy-0106",
+      "selector": "body > main > section:nth-of-type(7) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "YOUR NEXT IDEA DOESN'T HAVE TO STAY AN IDEA",
+      "character_count": 43
+    },
+    {
+      "id": "copy-0107",
+      "selector": "#install-title",
+      "tag": "h2",
+      "role": null,
+      "kind": "text",
+      "text": "Make the thing you can't stop thinking about.",
+      "character_count": 45
+    },
+    {
+      "id": "copy-0108",
+      "selector": "body > main > section:nth-of-type(7) > div:nth-of-type(1) > p:nth-of-type(2)",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Bring your taste. Bring your unfinished thought. Xenia gives your agent a richer way to work with both.",
+      "character_count": 103
+    },
+    {
+      "id": "copy-0109",
+      "selector": "body > main > section:nth-of-type(7) > div:nth-of-type(2) > p:nth-of-type(1)",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "GET XENIA INTO YOUR AGENT",
+      "character_count": 25
+    },
+    {
+      "id": "copy-0110",
+      "selector": "#copy-install",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Copy commands",
+      "character_count": 13
+    },
+    {
+      "id": "copy-0111",
+      "selector": "body > main > section:nth-of-type(7) > div:nth-of-type(2) > p:nth-of-type(2)",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Python 3. Repository access required while the project is private. No generation subscription is required to install the suite.",
+      "character_count": 127
+    },
+    {
+      "id": "copy-0112",
+      "selector": "body > main > section:nth-of-type(7) > div:nth-of-type(2) > label",
+      "tag": "label",
+      "role": null,
+      "kind": "text",
+      "text": "What are you itching to make?",
+      "character_count": 29
+    },
+    {
+      "id": "copy-0113",
+      "selector": "#starter-prompt",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "$xenia Help me make a launch people remember. Find the human desire behind the offer, explore genuinely different directions, and prototype the defining moment before building the whole site.",
+      "character_count": 191
+    },
+    {
+      "id": "copy-0114",
+      "selector": "#copy-prompt",
+      "tag": "button",
+      "role": null,
+      "kind": "text",
+      "text": "Copy my starting prompt ↗",
+      "character_count": 25
+    },
+    {
+      "id": "copy-0115",
+      "selector": "body > main > section:nth-of-type(7) > div:nth-of-type(2) > p:nth-of-type(3)",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Use the image, video and music tools you already have. Xenia checks capability and cost before generation; it never silently signs you up for something else.",
+      "character_count": 157
+    },
+    {
+      "id": "copy-0116",
+      "selector": "body > main > section:nth-of-type(7) > div:nth-of-type(2) > a",
+      "tag": "a",
+      "role": null,
+      "kind": "text",
+      "text": "Explore the repository ↗",
+      "character_count": 24
+    },
+    {
+      "id": "copy-0117",
+      "selector": "html > body > footer > a:nth-of-type(1)",
+      "tag": "a",
+      "role": null,
+      "kind": "text",
+      "text": "xenia↗",
+      "character_count": 6
+    },
+    {
+      "id": "copy-0118",
+      "selector": "html > body > footer > p",
+      "tag": "p",
+      "role": null,
+      "kind": "text",
+      "text": "Distinct voices. Shared direction. Made by David Beveridge · MIT licensed.",
+      "character_count": 74
+    },
+    {
+      "id": "copy-0119",
+      "selector": "html > body > footer > a:nth-of-type(2)",
+      "tag": "a",
+      "role": null,
+      "kind": "text",
+      "text": "A little more alive.",
+      "character_count": 20
+    }
+  ]
+}

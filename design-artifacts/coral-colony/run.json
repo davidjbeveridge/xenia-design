@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "task": {
+    "id": "coral-colony",
+    "summary": "Immersive Xenia coral colony website and full suite demonstrations",
+    "scope": "broad-redesign",
+    "ambition": "frontier",
+    "experience_freedom": "broad",
+    "identity_fidelity": "evolve"
+  },
+  "route": [
+    "xenia-creative-seeds",
+    "xenia-direction-explorer",
+    "xenia-ambition-amplifier",
+    "xenia-media-router",
+    "xenia-experience-lab",
+    "experience-composition",
+    "xenia-brief-forge",
+    "signature-prototype",
+    "implementation",
+    "rendered-proof",
+    "xenia-critic-loop",
+    "xenia-image-enrichment",
+    "xenia-motion-enrichment",
+    "xenia-subtraction",
+    "xenia-ai-tell-audit",
+    "xenia-copy-polish",
+    "xenia-production-gate"
+  ],
+  "assumptions": [],
+  "artifacts": {
+    "brief": "brief.json",
+    "functional": "functional.json",
+    "inspect": "inspect.json",
+    "critic": "final-critic.json",
+    "renders": "renders",
+    "playback": "playback",
+    "experience_review": "experience-review.json"
+  },
+  "techniques": [
+    {
+      "id": "external-entropy",
+      "skill": "xenia-creative-seeds",
+      "status": "applied",
+      "rationale": "Real seedkit draw informed treatments; browser uses crypto entropy and deterministic colony seed.",
+      "evidence": [
+        "review.md"
+      ]
+    },
+    {
+      "id": "ambitious-directions",
+      "skill": "xenia-direction-explorer",
+      "status": "applied",
+      "rationale": "Four distinct treatments developed and selected in review.md.",
+      "evidence": [
+        "review.md"
+      ]
+    },
+    {
+      "id": "ambition-amplification",
+      "skill": "xenia-ambition-amplifier",
+      "status": "applied",
+      "rationale": "Changed decorative scenery into user-controlled preserved comparisons.",
+      "evidence": [
+        "review.md"
+      ]
+    },
+    {
+      "id": "fresh-context-critic",
+      "skill": "xenia-critic-loop",
+      "status": "applied",
+      "rationale": "Independent review plus bounded repair and fresh final review.",
+      "evidence": [
+        "review.md"
+      ]
+    },
+    {
+      "id": "image-enrichment",
+      "skill": "xenia-image-enrichment",
+      "status": "applied",
+      "rationale": "Original built-in imagegen coral artwork integrated.",
+      "evidence": [
+        "review.md"
+      ]
+    },
+    {
+      "id": "motion-enrichment",
+      "skill": "xenia-motion-enrichment",
+      "status": "applied",
+      "rationale": "Live seeded colony, dynamic reduced-motion support, pause controls.",
+      "evidence": [
+        "review.md"
+      ]
+    },
+    {
+      "id": "subtraction",
+      "skill": "xenia-subtraction",
+      "status": "applied",
+      "rationale": "Removed old visual identity and duplicated atlas heading, restrained peripheral effects.",
+      "evidence": [
+        "review.md"
+      ]
+    },
+    {
+      "id": "ai-tell-removal",
+      "skill": "xenia-ai-tell-audit",
+      "status": "applied",
+      "rationale": "Source scan and contextual review preserved intentional coral material, avoided fabricatedproof.",
+      "evidence": [
+        "review.md"
+      ]
+    },
+    {
+      "id": "copy-rewrite",
+      "skill": "xenia-copy-polish",
+      "status": "applied",
+      "rationale": "Desire-led hero and invitation;19 extensive skill explanations and honest local-demo labels.",
+      "evidence": [
+        "review.md"
+      ]
+    }
+  ],
+  "gate": {
+    "status": "fail",
+    "report": "design-gate.md",
+    "reason": "Local functional preview verified; complete temporal/listening artistic acceptance remains unresolved."
+  }
+}

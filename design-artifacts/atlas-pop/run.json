@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "task": {
+    "id": "atlas-pop",
+    "summary": "Replace sidebar with floating exhibition navigator and visual-first demos",
+    "scope": "polish",
+    "ambition": "standard",
+    "experience_freedom": "constrained",
+    "identity_fidelity": "strict"
+  },
+  "route": [
+    "rendered-proof",
+    "xenia-critic-loop",
+    "xenia-subtraction",
+    "xenia-ai-tell-audit",
+    "xenia-copy-polish",
+    "xenia-production-gate"
+  ],
+  "assumptions": [],
+  "artifacts": {
+    "brief": "brief.json",
+    "renders": "renders",
+    "functional": "../../site/atlas-pop.test.mjs",
+    "critic": "critic.json",
+    "inspect": "inspect.json"
+  },
+  "techniques": [
+    {
+      "id": "external-entropy",
+      "skill": "xenia-creative-seeds",
+      "status": "skipped",
+      "rationale": "Polish route preserves current identity and working entropy demo.",
+      "evidence": [
+        "handoff.md"
+      ]
+    },
+    {
+      "id": "ambitious-directions",
+      "skill": "xenia-direction-explorer",
+      "status": "applied",
+      "rationale": "See scoped technique ledger and final renders in handoff.md.",
+      "evidence": [
+        "handoff.md"
+      ]
+    },
+    {
+      "id": "ambition-amplification",
+      "skill": "xenia-ambition-amplifier",
+      "status": "applied",
+      "rationale": "See scoped technique ledger and final renders in handoff.md.",
+      "evidence": [
+        "handoff.md"
+      ]
+    },
+    {
+      "id": "fresh-context-critic",
+      "skill": "xenia-critic-loop",
+      "status": "applied",
+      "rationale": "See scoped technique ledger and final renders in handoff.md.",
+      "evidence": [
+        "handoff.md"
+      ]
+    },
+    {
+      "id": "image-enrichment",
+      "skill": "xenia-image-enrichment",
+      "status": "applied",
+      "rationale": "See scoped technique ledger and final renders in handoff.md.",
+      "evidence": [
+        "handoff.md"
+      ]
+    },
+    {
+      "id": "motion-enrichment",
+      "skill": "xenia-motion-enrichment",
+      "status": "applied",
+      "rationale": "See scoped technique ledger and final renders in handoff.md.",
+      "evidence": [
+        "handoff.md"
+      ]
+    },
+    {
+      "id": "subtraction",
+      "skill": "xenia-subtraction",
+      "status": "applied",
+      "rationale": "See scoped technique ledger and final renders in handoff.md.",
+      "evidence": [
+        "handoff.md"
+      ]
+    },
+    {
+      "id": "ai-tell-removal",
+      "skill": "xenia-ai-tell-audit",
+      "status": "applied",
+      "rationale": "See scoped technique ledger and final renders in handoff.md.",
+      "evidence": [
+        "handoff.md"
+      ]
+    },
+    {
+      "id": "copy-rewrite",
+      "skill": "xenia-copy-polish",
+      "status": "applied",
+      "rationale": "See scoped technique ledger and final renders in handoff.md.",
+      "evidence": [
+        "handoff.md"
+      ]
+    }
+  ],
+  "gate": {
+    "status": "FAIL",
+    "report": "handoff.md"
+  }
+}

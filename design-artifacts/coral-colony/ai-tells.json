@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "kind": "ai-tell-review-signals",
+  "authorship_inference": "not-performed",
+  "root": "/Users/davidjbeveridge/src/visual-design-skills/site",
+  "summary": {
+    "files_scanned": 15,
+    "bytes_scanned": 104911,
+    "distinct_signals": 4,
+    "total_signal_matches": 11,
+    "aggregate_findings": 0,
+    "clusters": 0,
+    "category_matches": {
+      "decoration": 1,
+      "motion": 2,
+      "surface": 8
+    }
+  },
+  "signals": [
+    {
+      "id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "count": 7
+    },
+    {
+      "id": "infinite-animation",
+      "category": "motion",
+      "severity": "medium",
+      "description": "Infinite animation; verify that persistent movement communicates something useful.",
+      "count": 2
+    },
+    {
+      "id": "backdrop-blur",
+      "category": "surface",
+      "severity": "medium",
+      "description": "Backdrop blur or glass treatment; verify contrast, performance, and purpose.",
+      "count": 1
+    },
+    {
+      "id": "sparkle-decoration",
+      "category": "decoration",
+      "severity": "medium",
+      "description": "Sparkle/star decoration is a common generic AI-product motif.",
+      "count": 1
+    }
+  ],
+  "aggregate_findings": [],
+  "clusters": [],
+  "evidence": [
+    {
+      "signal_id": "infinite-animation",
+      "category": "motion",
+      "severity": "medium",
+      "description": "Infinite animation; verify that persistent movement communicates something useful.",
+      "file": "atlas.css",
+      "line": 1,
+      "column": 5199,
+      "excerpt": "…lse{width:74px;height:74px;border-radius:50%;background:var(--atlas-coral);animation:atlas-breathe 2.4s ease-in-out infinite}.atlas-pulse.atlas-still{animation:none;opacity:.7}.atl…"
+    },
+    {
+      "signal_id": "sparkle-decoration",
+      "category": "decoration",
+      "severity": "medium",
+      "description": "Sparkle/star decoration is a common generic AI-product motif.",
+      "file": "atlas.js",
+      "line": 23,
+      "column": 190,
+      "excerpt": "…ents</button><div class=\"atlas-clutter\" data-clutter><span>signal</span><span>badge</span><span>evidence</span><span>sparkle</span><span>action</span><span>duplicate</span></div>`,"
+    },
+    {
+      "signal_id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "file": "styles.css",
+      "line": 1,
+      "column": 1887,
+      "excerpt": "…at}.hero:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#04141ee6 0%,#06171d9a 35%,#091b2020 69%),linear-gradient(0deg,var(--ink),transpare…"
+    },
+    {
+      "signal_id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "file": "styles.css",
+      "line": 1,
+      "column": 1951,
+      "excerpt": "…background:linear-gradient(90deg,#04141ee6 0%,#06171d9a 35%,#091b2020 69%),linear-gradient(0deg,var(--ink),transparent 26%)}.water-light{position:absolute;inset:0;z-index:-2;backgr…"
+    },
+    {
+      "signal_id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "file": "styles.css",
+      "line": 1,
+      "column": 2061,
+      "excerpt": "…nsparent 26%)}.water-light{position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 75% 0%,#81d8db25,transparent 58%);mix-blend-mode:screen;opacity:.65;animation:…"
+    },
+    {
+      "signal_id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "file": "styles.css",
+      "line": 1,
+      "column": 5258,
+      "excerpt": "…ion-heading>p{max-width:350px;font-size:15px;color:#b4c4c5}.lab{background:radial-gradient(ellipse at 60% 40%,#17353d,var(--ink) 65%);padding-bottom:70px}.reef-stage{height:660px;p…"
+    },
+    {
+      "signal_id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "file": "styles.css",
+      "line": 1,
+      "column": 5420,
+      "excerpt": "…age{height:660px;position:relative;border:1px solid var(--line);background:radial-gradient(ellipse at 60% 40%,#1c3540,#07151b 75%);overflow:hidden}.reef-stage canvas{width:100%;hei…"
+    },
+    {
+      "signal_id": "backdrop-blur",
+      "category": "surface",
+      "severity": "medium",
+      "description": "Backdrop blur or glass treatment; verify contrast, performance, and purpose.",
+      "file": "styles.css",
+      "line": 1,
+      "column": 6050,
+      "excerpt": "…ace-between;gap:20px;background:#07151bca;border-top:1px solid var(--line);backdrop-filter:blur(8px)}.stage-controls button{border:0;background:transparent;color:#b3c2c3;font-size:…"
+    },
+    {
+      "signal_id": "infinite-animation",
+      "category": "motion",
+      "severity": "medium",
+      "description": "Infinite animation; verify that persistent movement communicates something useful.",
+      "file": "styles.css",
+      "line": 1,
+      "column": 2156,
+      "excerpt": "…pse at 75% 0%,#81d8db25,transparent 58%);mix-blend-mode:screen;opacity:.65;animation:water 14s ease-in-out infinite alternate}.hero-content{padding:140px 6.5vw 130px;width:100%}.ey…"
+    },
+    {
+      "signal_id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "file": "styles.css",
+      "line": 4,
+      "column": 419,
+      "excerpt": "…f:start}.hero-world{background-position:66% center}.hero:before{background:linear-gradient(180deg,#04141ea0,#04141e30 75%,var(--ink)),linear-gradient(90deg,#04141ed9,#04141e22)}.he…"
+    },
+    {
+      "signal_id": "gradient-declaration",
+      "category": "surface",
+      "severity": "low",
+      "description": "Gradient declaration; review whether it carries the art direction or merely adds polish.",
+      "file": "styles.css",
+      "line": 4,
+      "column": 478,
+      "excerpt": "…fore{background:linear-gradient(180deg,#04141ea0,#04141e30 75%,var(--ink)),linear-gradient(90deg,#04141ed9,#04141e22)}.hero h1{font-size:clamp(59px,12.7vw,78px);letter-spacing:-.06…"
+    }
+  ],
+  "interpretation": "Review signals in context. Do not treat this report as an AI detector or automatic removal list."
+}

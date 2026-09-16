@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xenia Visual Copy Polish"
+  short_description: "Rewrites visible copy from product facts after the layout is stable."
+  default_prompt: "Inventory and protect factual copy, lint the visible strings, then selectively rewrite vague or weak language and verify it in the rendered layout."
+policy:
+  allow_implicit_invocation: false

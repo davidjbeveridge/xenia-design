@@ -1,62 +1,109 @@
 {
-  "name": "visual-design-skills",
-  "version": "1.0.0",
+  "name": "xenia-design",
+  "version": "3.0.0",
   "description": "A modular deterministic-first visual design workflow with one automatic director and independently callable techniques.",
-  "primary_skill": "visual-design-director",
+  "primary_skill": "xenia",
   "agent_skills_standard": true,
   "generic_utilities": [
-    "creative-seeds",
-    "web-visual-proof"
+    "xenia-creative-seeds",
+    "xenia-web-proof"
   ],
   "skills": [
-    "visual-design-director",
-    "creative-seeds",
-    "design-direction-explorer",
-    "design-brief-forge",
-    "visual-critic-loop",
-    "image-design-enrichment",
-    "motion-design-enrichment",
-    "design-subtraction",
-    "ai-tell-audit",
-    "visual-copy-polish",
-    "web-visual-proof",
-    "production-design-gate"
+    "xenia",
+    "xenia-design-director",
+    "xenia-project-setup",
+    "xenia-multimodal-system",
+    "xenia-creative-seeds",
+    "xenia-direction-explorer",
+    "xenia-ambition-amplifier",
+    "xenia-experience-lab",
+    "xenia-media-router",
+    "xenia-music-enrichment",
+    "xenia-brief-forge",
+    "xenia-critic-loop",
+    "xenia-image-enrichment",
+    "xenia-motion-enrichment",
+    "xenia-subtraction",
+    "xenia-ai-tell-audit",
+    "xenia-copy-polish",
+    "xenia-web-proof",
+    "xenia-production-gate"
   ],
   "dependencies": {
-    "visual-design-director": [
-      "creative-seeds",
-      "design-direction-explorer",
-      "design-brief-forge",
-      "visual-critic-loop",
-      "image-design-enrichment",
-      "motion-design-enrichment",
-      "design-subtraction",
-      "ai-tell-audit",
-      "visual-copy-polish",
-      "web-visual-proof",
-      "production-design-gate"
+    "xenia": [
+      "xenia-design-director"
     ],
-    "design-direction-explorer": [
-      "creative-seeds"
+    "xenia-design-director": [
+      "xenia-project-setup",
+      "xenia-multimodal-system",
+      "xenia-creative-seeds",
+      "xenia-direction-explorer",
+      "xenia-ambition-amplifier",
+      "xenia-experience-lab",
+      "xenia-media-router",
+      "xenia-music-enrichment",
+      "xenia-brief-forge",
+      "xenia-critic-loop",
+      "xenia-image-enrichment",
+      "xenia-motion-enrichment",
+      "xenia-subtraction",
+      "xenia-ai-tell-audit",
+      "xenia-copy-polish",
+      "xenia-web-proof",
+      "xenia-production-gate"
     ],
-    "visual-critic-loop": [
-      "web-visual-proof"
+    "xenia-project-setup": [
+      "xenia-media-router",
+      "xenia-multimodal-system"
     ],
-    "design-subtraction": [
-      "web-visual-proof"
+    "xenia-multimodal-system": [
+      "xenia-direction-explorer",
+      "xenia-ambition-amplifier",
+      "xenia-brief-forge",
+      "xenia-critic-loop",
+      "xenia-media-router",
+      "xenia-image-enrichment",
+      "xenia-motion-enrichment",
+      "xenia-music-enrichment",
+      "xenia-production-gate"
     ],
-    "ai-tell-audit": [
-      "web-visual-proof"
+    "xenia-direction-explorer": [
+      "xenia-creative-seeds"
     ],
-    "visual-copy-polish": [
-      "web-visual-proof"
+    "xenia-ambition-amplifier": [
+      "xenia-experience-lab",
+      "xenia-media-router"
     ],
-    "production-design-gate": [
-      "web-visual-proof"
+    "xenia-image-enrichment": [
+      "xenia-media-router"
+    ],
+    "xenia-motion-enrichment": [
+      "xenia-media-router"
+    ],
+    "xenia-music-enrichment": [
+      "xenia-media-router"
+    ],
+    "xenia-critic-loop": [
+      "xenia-web-proof"
+    ],
+    "xenia-subtraction": [
+      "xenia-web-proof"
+    ],
+    "xenia-ai-tell-audit": [
+      "xenia-web-proof"
+    ],
+    "xenia-copy-polish": [
+      "xenia-web-proof"
+    ],
+    "xenia-production-gate": [
+      "xenia-web-proof"
     ]
   },
   "implicit_invocation": {
-    "visual-design-director": true,
+    "xenia": true,
+    "xenia-design-director": true,
+    "xenia-project-setup": true,
+    "xenia-multimodal-system": true,
     "leaf_skills": false
   }
 }

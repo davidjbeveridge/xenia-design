@@ -1,0 +1,661 @@
+{
+  "schema_version": "1.0",
+  "provenance": {
+    "imported_from": "supplied ChatGPT design discussion",
+    "independently_verified": false,
+    "audio_auditioned": false,
+    "note": "Exact title/source index and documented mechanism notes supplied by the user. Notes are not independently verified in this run."
+  },
+  "cards": [
+    {
+      "id": "R01",
+      "title": "Get the Glass",
+      "source": "https://www.behance.net/gallery/28944785/Get-the-Glass",
+      "mechanisms": [
+        "environment-art/play"
+      ],
+      "transfer_principle": "whole authored artifact, not backdrop",
+      "caution": "historical Flash runtime uncertain",
+      "era": "2007",
+      "category": "environment-art/play",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R02",
+      "title": "The Wilderness Downtown",
+      "source": "https://maps.googleblog.com/2010/08/street-view-and-wilderness-downtown.html",
+      "mechanisms": [
+        "personalization/cinematic-timing"
+      ],
+      "transfer_principle": "recognition beats render complexity",
+      "caution": "privacy/location costs",
+      "era": "2010",
+      "category": "personalization/cinematic-timing",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R03",
+      "title": "ROME: Three Dreams of Black",
+      "source": "https://googleblog.blogspot.com/2011/05/3d-dreams-in-modern-browser.html",
+      "mechanisms": [
+        "music/world-transition"
+      ],
+      "transfer_principle": "music scenes and agency one performance",
+      "caution": "historical deployment",
+      "era": "2011",
+      "category": "music/world-transition",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R04",
+      "title": "Ellie Goulding: Lights",
+      "source": "https://experiments.withgoogle.com/ellie-gouldings-lights",
+      "mechanisms": [
+        "music/procedural-world"
+      ],
+      "transfer_principle": "coherent generated language makes song explorable",
+      "caution": "old runtime",
+      "era": "2011",
+      "category": "music/procedural-world",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R05",
+      "title": "Bear 71",
+      "source": "https://collection.nfb.ca/interactive/bear_71/",
+      "mechanisms": [
+        "documentary/spatial-information"
+      ],
+      "transfer_principle": "point of view unifies narrative data imagery",
+      "caution": "ethics and evidence",
+      "era": "2012",
+      "category": "documentary/spatial-information",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R06",
+      "title": "Just a Reflektor",
+      "source": "https://blog.google/products-and-platforms/products/chrome/just-reflektor-virtual-projection-with/",
+      "mechanisms": [
+        "embodied-control/music"
+      ],
+      "transfer_principle": "viewer becomes performer via clear control",
+      "caution": "pairing/permissions costs",
+      "era": "2013",
+      "category": "embodied-control/music",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R07",
+      "title": "Patatap",
+      "source": "https://www.lullatone.com/news/patatap/",
+      "mechanisms": [
+        "instrument/synchronized-feedback"
+      ],
+      "transfer_principle": "immediate expressive response is enough",
+      "caution": "flashing and repetition",
+      "era": "2014",
+      "category": "instrument/synchronized-feedback",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R08",
+      "title": "Because Recollection",
+      "source": "https://www.experiments.withgoogle.com/because-recollection",
+      "mechanisms": [
+        "music-archive/play"
+      ],
+      "transfer_principle": "archive as acts audience performs",
+      "caution": "licensing artwork",
+      "era": "2016",
+      "category": "music-archive/play",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R09",
+      "title": "The Boat",
+      "source": "https://www.sbs.com.au/whats-on/article/the-sound-and-vision-of-the-boat/67xsuhjh5",
+      "mechanisms": [
+        "scroll-narrative/holding-states"
+      ],
+      "transfer_principle": "design pauses and reversal with adaptive sound",
+      "caution": "comprehension without intense motion",
+      "era": "2015",
+      "category": "scroll-narrative/holding-states",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R10",
+      "title": "Way to Go",
+      "source": "https://www.canada.ca/en/news/archive/2015/02/vincent-morisset-latest-online-immersive-experience-way-go-launches-february-5-way-go-can.html",
+      "mechanisms": [
+        "mixed-media/exploration"
+      ],
+      "transfer_principle": "walking, pausing, exploring can be expressive",
+      "caution": "no mandatory world navigation",
+      "era": "2015",
+      "category": "mixed-media/exploration",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R11",
+      "title": "Nomadic Tribe",
+      "source": "https://ssr.makemepulse-website-front.makemepulse.dev/case-study/nomadic-tribe",
+      "mechanisms": [
+        "painterly-world/journey"
+      ],
+      "transfer_principle": "scene progression shares one art direction",
+      "caution": "do not universalize artist style",
+      "era": "2019",
+      "category": "painterly-world/journey",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R12",
+      "title": "Prometheus Fuels",
+      "source": "https://www.rafaeldante.com/project/prometheus",
+      "mechanisms": [
+        "cinematic-sequence/scale"
+      ],
+      "transfer_principle": "storyboard scale changes carry product story",
+      "caution": "product claims unverified",
+      "era": "unknown",
+      "category": "cinematic-sequence/scale",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R13",
+      "title": "Pioneer: Corn Revolution",
+      "source": "https://www.commarts.com/project/32502/pioneer-corn-revolution",
+      "mechanisms": [
+        "organic-detail/scale"
+      ],
+      "transfer_principle": "art-direct an ordinary subject into spectacle",
+      "caution": "needs assets, not just a shader",
+      "era": "2019-2020",
+      "category": "organic-detail/scale",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R14",
+      "title": "Igloo Inc",
+      "source": "https://www.awwwards.com/igloo-inc-case-study.html",
+      "mechanisms": [
+        "material-behavior/continuity"
+      ],
+      "transfer_principle": "shared material vocabulary across the encounter",
+      "caution": "do not infer accessibility from beauty",
+      "era": "2024",
+      "category": "material-behavior/continuity",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R15",
+      "title": "Messenger",
+      "source": "https://www.awwwards.com/messenger.html",
+      "mechanisms": [
+        "inhabited-world/spatial-sound"
+      ],
+      "transfer_principle": "simple activity can have rich sensory production",
+      "caution": "do not force tasks through game navigation",
+      "era": "2025",
+      "category": "inhabited-world/spatial-sound",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R16",
+      "title": "Summer Afternoon",
+      "source": "https://okaydev.co/u/vlucendo/portfolio/summer-afternoon",
+      "mechanisms": [
+        "atmosphere/rest"
+      ],
+      "transfer_principle": "quiet environmental art is valid",
+      "caution": "avoid expensive idle wallpaper",
+      "era": "2023",
+      "category": "atmosphere/rest",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R17",
+      "title": "Bruno Simon Portfolio",
+      "source": "https://bruno-simon.com/",
+      "mechanisms": [
+        "spatial-portfolio/direct-manipulation"
+      ],
+      "transfer_principle": "control model demonstrates ability",
+      "caution": "provide a direct non-play path",
+      "era": "2026",
+      "category": "spatial-portfolio/direct-manipulation",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R18",
+      "title": "David Whyte Experience",
+      "source": "https://immersive-g.com/projects/david-whyte-experience",
+      "mechanisms": [
+        "watercolor/emotional-pacing"
+      ],
+      "transfer_principle": "painterly intimate rendering",
+      "caution": "preserve reading",
+      "era": "unknown",
+      "category": "watercolor/emotional-pacing",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R19",
+      "title": "Orano",
+      "source": "https://immersive-g.com/projects/orano",
+      "mechanisms": [
+        "technical-abstraction/explanation"
+      ],
+      "transfer_principle": "coherent abstraction beats photorealism",
+      "caution": "no inferred operational accuracy",
+      "era": "unknown",
+      "category": "technical-abstraction/explanation",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R20",
+      "title": "Lando Norris",
+      "source": "https://www.itsoffbrand.com/our-work/lando-norris",
+      "mechanisms": [
+        "kinetic-identity/scroll-choreography"
+      ],
+      "transfer_principle": "personality through movement, scale, and pace",
+      "caution": "separate motion intensity from branding repetition",
+      "era": "unknown",
+      "category": "kinetic-identity/scroll-choreography",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R21",
+      "title": "Oryzo AI",
+      "source": "https://lusion.co/projects/oryzo_ai/",
+      "mechanisms": [
+        "material-craft/product-theater"
+      ],
+      "transfer_principle": "ordinary cork object gets exceptional execution",
+      "caution": "satire is not product fact",
+      "era": "unknown",
+      "category": "material-craft/product-theater",
+      "studio_group": "Lusion"
+    },
+    {
+      "id": "R22",
+      "title": "Choo Choo World",
+      "source": "https://lusion.co/projects/choo_choo_world/",
+      "mechanisms": [
+        "play/participation"
+      ],
+      "transfer_principle": "personal moments in an authored world",
+      "caution": "no invented gameplay",
+      "era": "unknown",
+      "category": "play/participation",
+      "studio_group": "Lusion"
+    },
+    {
+      "id": "R23",
+      "title": "UNESCO Virtual Museum of Stolen Cultural Objects",
+      "source": "https://tympanus.net/codrops/2026/07/13/where-stories-become-interactive-worlds-how-makemepulse-brings-ideas-to-life-across-web-xr-and-beyond/",
+      "mechanisms": [
+        "museum/spatial-narrative"
+      ],
+      "transfer_principle": "curatorial architecture",
+      "caution": "reconstruction uncertainty",
+      "era": "2025-2026",
+      "category": "museum/spatial-narrative",
+      "studio_group": "makemepulse"
+    },
+    {
+      "id": "R24",
+      "title": "Audemars Piguet: House of Wonders / 150 Years",
+      "source": "https://tympanus.net/codrops/2026/07/13/where-stories-become-interactive-worlds-how-makemepulse-brings-ideas-to-life-across-web-xr-and-beyond/",
+      "mechanisms": [
+        "discovery/product-theater"
+      ],
+      "transfer_principle": "discovery campaign rhythm",
+      "caution": "do not copy luxury conventions",
+      "era": "2025-2026",
+      "category": "discovery/product-theater",
+      "studio_group": "makemepulse"
+    },
+    {
+      "id": "R25",
+      "title": "For Honor: Scars",
+      "source": "https://tympanus.net/codrops/2026/07/13/where-stories-become-interactive-worlds-how-makemepulse-brings-ideas-to-life-across-web-xr-and-beyond/",
+      "mechanisms": [
+        "character-detail/inspection"
+      ],
+      "transfer_principle": "subject rewards close inspection",
+      "caution": "no mandatory spectacle",
+      "era": "unknown",
+      "category": "character-detail/inspection",
+      "studio_group": "makemepulse"
+    },
+    {
+      "id": "R26",
+      "title": "SBTRKT: Look Away",
+      "source": "https://m.scoop.co.nz/stories/CU1409/S00352/resn-and-sbtrkt-release-interactive-artwork.htm",
+      "mechanisms": [
+        "reactive-artwork/audience-presence"
+      ],
+      "transfer_principle": "presence as input",
+      "caution": "camera permission and unsettling effects need care",
+      "era": "2014",
+      "category": "reactive-artwork/audience-presence",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R27",
+      "title": "Spotify: Listening Together",
+      "source": "https://maikool.com/project/spotify-listening-together",
+      "mechanisms": [
+        "data-relationships/global-scale"
+      ],
+      "transfer_principle": "real relationships can make meaningful connections",
+      "caution": "do not fake live or personal data",
+      "era": "2020",
+      "category": "data-relationships/global-scale",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R28",
+      "title": "Sounds of the Forest",
+      "source": "https://sounds.sempervirens.org/",
+      "mechanisms": [
+        "environmental-sound/listening"
+      ],
+      "transfer_principle": "sound is primary material; visual restraint",
+      "caution": "silent usable interface",
+      "era": "unknown",
+      "category": "environmental-sound/listening",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R29",
+      "title": "Penderecki’s Garden",
+      "source": "https://culture.pl/en/article/pendereckis-garden-a-digital-project-celebrating-the-life-legacy-of-krzysztof-penderecki-opens-a-year-after-his-death",
+      "mechanisms": [
+        "musical-archive/discovery"
+      ],
+      "transfer_principle": "organizing a garden unites archive and atmosphere",
+      "caution": "no compulsory wandering",
+      "era": "2021",
+      "category": "musical-archive/discovery",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R30",
+      "title": "100,000 Stars",
+      "source": "https://experiments.withgoogle.com/100000-stars",
+      "mechanisms": [
+        "scale/scientific-visualization"
+      ],
+      "transfer_principle": "reference points make scale legible",
+      "caution": "separate measured from artistic data",
+      "era": "2012",
+      "category": "scale/scientific-visualization",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R31",
+      "title": "Fantasynth",
+      "source": "https://helloenjoy.com/",
+      "mechanisms": [
+        "instrument/music"
+      ],
+      "transfer_principle": "responsive instrument, not wallpaper",
+      "caution": "browser 2026, not earlier VR",
+      "era": "2026",
+      "category": "instrument/music",
+      "studio_group": "HelloEnjoy"
+    },
+    {
+      "id": "R32",
+      "title": "HelloRun",
+      "source": "https://helloenjoy.com/",
+      "mechanisms": [
+        "rhythm/play"
+      ],
+      "transfer_principle": "input loop establishes rhythm",
+      "caution": "no forced game",
+      "era": "2013",
+      "category": "rhythm/play",
+      "studio_group": "HelloEnjoy"
+    },
+    {
+      "id": "R33",
+      "title": "HelloFlower",
+      "source": "https://helloenjoy.com/home",
+      "mechanisms": [
+        "procedural-creation/participation"
+      ],
+      "transfer_principle": "constrained variation creates a personal result",
+      "caution": "browser edition distinct from earlier platforms",
+      "era": "2026",
+      "category": "procedural-creation/participation",
+      "studio_group": "HelloEnjoy"
+    },
+    {
+      "id": "R34",
+      "title": "Tomasz Szmajda / iTom Portfolio",
+      "source": "https://tympanus.net/codrops/2026/06/11/sketching-the-impossible-a-3d-portfolio-built-without-a-single-3d-model/",
+      "mechanisms": [
+        "drawn-space/material-transition"
+      ],
+      "transfer_principle": "illustrated spatial hybrid beats generic realism",
+      "caution": "no 3D models does not mean no geometry",
+      "era": "2026",
+      "category": "drawn-space/material-transition",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R35",
+      "title": "Of the Oak",
+      "source": "https://lusion.co/projects/of_the_oak/",
+      "mechanisms": [
+        "organic-structure/procedural-assets"
+      ],
+      "transfer_principle": "subject-specific asset pipeline",
+      "caution": "asset size is not total page weight",
+      "era": "unknown",
+      "category": "organic-structure/procedural-assets",
+      "studio_group": "Lusion"
+    },
+    {
+      "id": "R36",
+      "title": "Atlas Motion",
+      "source": "https://lusion.co/projects/atlas_motion/",
+      "mechanisms": [
+        "industrial-material/controlled-motion"
+      ],
+      "transfer_principle": "specificity and disciplined pacing",
+      "caution": "not every engineering site needs to be cinematic",
+      "era": "unknown",
+      "category": "industrial-material/controlled-motion",
+      "studio_group": "Lusion"
+    },
+    {
+      "id": "R37",
+      "title": "Everswap",
+      "source": "https://lusion.co/projects/everswap/",
+      "mechanisms": [
+        "landscape-metaphor/flow"
+      ],
+      "transfer_principle": "environmental rule joins abstract content",
+      "caution": "no implied financial outcomes",
+      "era": "unknown",
+      "category": "landscape-metaphor/flow",
+      "studio_group": "Lusion"
+    },
+    {
+      "id": "R38",
+      "title": "Devin AI",
+      "source": "https://lusion.co/projects/devin_ai/",
+      "mechanisms": [
+        "software-explanation/controlled-motion"
+      ],
+      "transfer_principle": "restrained counter-reference to maximal worlds",
+      "caution": "not an equal spectacle claim",
+      "era": "unknown",
+      "category": "software-explanation/controlled-motion",
+      "studio_group": "Lusion"
+    },
+    {
+      "id": "R39",
+      "title": "Louis Vuitton VIA",
+      "source": "https://immersive-g.com/projects/louis-vuitton-1",
+      "mechanisms": [
+        "product-world/transformation"
+      ],
+      "transfer_principle": "extend product associations, not logo repetition",
+      "caution": "commercial mechanics are not required",
+      "era": "unknown",
+      "category": "product-world/transformation",
+      "studio_group": "Immersive Garden"
+    },
+    {
+      "id": "R40",
+      "title": "Dioriviera",
+      "source": "https://immersive-g.com/projects/dioriviera-1",
+      "mechanisms": [
+        "environmental-identity/journey"
+      ],
+      "transfer_principle": "setting can be crafted as product",
+      "caution": "avoid generic luxury scenery",
+      "era": "unknown",
+      "category": "environmental-identity/journey",
+      "studio_group": "Immersive Garden"
+    },
+    {
+      "id": "R41",
+      "title": "Longines Spirit Zulu Time",
+      "source": "https://immersive-g.com/projects/longines-zulu-time",
+      "mechanisms": [
+        "editorial-history/product-detail"
+      ],
+      "transfer_principle": "history shapes camera, material, and type",
+      "caution": "distinguish history from reconstruction",
+      "era": "unknown",
+      "category": "editorial-history/product-detail",
+      "studio_group": "Immersive Garden"
+    },
+    {
+      "id": "R42",
+      "title": "Cartier Watches and Wonders",
+      "source": "https://immersive-g.com/projects/cartier-watches-and-wonders-24",
+      "mechanisms": [
+        "product-collection/inspection"
+      ],
+      "transfer_principle": "journey plus optional depth",
+      "caution": "offer varied effort paths",
+      "era": "2024",
+      "category": "product-collection/inspection",
+      "studio_group": "Immersive Garden"
+    },
+    {
+      "id": "R43",
+      "title": "Following Wildfire",
+      "source": "https://tympanus.net/codrops/2025/05/23/developer-spotlight-rogier-de-boeve/",
+      "mechanisms": [
+        "particles/data-narrative"
+      ],
+      "transfer_principle": "successive states can be successive ideas",
+      "caution": "no validated detection accuracy",
+      "era": "unknown",
+      "category": "particles/data-narrative",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R44",
+      "title": "Forged.build",
+      "source": "https://tympanus.net/codrops/2025/10/20/from-garage-to-browser-forged-build-and-the-webgpu-revolution/",
+      "mechanisms": [
+        "workshop/material-light"
+      ],
+      "transfer_principle": "perceptual continuity matters more than maximal simulation",
+      "caution": "efficiency claims unverified",
+      "era": "2025",
+      "category": "workshop/material-light",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R45",
+      "title": "Sprite × Marvel: Hall of Zero Limits",
+      "source": "https://tympanus.net/codrops/2025/05/23/developer-spotlight-rogier-de-boeve/",
+      "mechanisms": [
+        "virtual-exhibition/spatial-narrative"
+      ],
+      "transfer_principle": "architecture organizes stories",
+      "caution": "retain direct content access",
+      "era": "unknown",
+      "category": "virtual-exhibition/spatial-narrative",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R46",
+      "title": "On Running: The Roger",
+      "source": "https://tympanus.net/codrops/2025/05/23/developer-spotlight-rogier-de-boeve/",
+      "mechanisms": [
+        "virtual-showroom/product-inspection"
+      ],
+      "transfer_principle": "inspection can be storytelling",
+      "caution": "preserve specifications",
+      "era": "unknown",
+      "category": "virtual-showroom/product-inspection",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R47",
+      "title": "NASA Eyes on the Solar System",
+      "source": "https://science.nasa.gov/eyes/",
+      "mechanisms": [
+        "domain-native-space/time-control"
+      ],
+      "transfer_principle": "a powerful domain workspace is immersion",
+      "caution": "preserve data provenance, time, and controls",
+      "era": "unknown",
+      "category": "domain-native-space/time-control",
+      "studio_group": "NASA"
+    },
+    {
+      "id": "R48",
+      "title": "Ocean of Books",
+      "source": "https://experiments.withgoogle.com/ocean-of-books",
+      "mechanisms": [
+        "semantic-geography/spatial-archive"
+      ],
+      "transfer_principle": "spatial placement reflects relationships",
+      "caution": "search must preserve orientation",
+      "era": "2020",
+      "category": "semantic-geography/spatial-archive",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R49",
+      "title": "The Fallen of World War II",
+      "source": "https://www.neilfilms.com/ww2/",
+      "mechanisms": [
+        "comparative-scale/documentary"
+      ],
+      "transfer_principle": "pacing can move without 3D",
+      "caution": "protect dignity and numerical accuracy",
+      "era": "2015",
+      "category": "comparative-scale/documentary",
+      "studio_group": "unknown"
+    },
+    {
+      "id": "R50",
+      "title": "In Pieces: 30 Species, 30 Pieces",
+      "source": "https://www.smashingmagazine.com/2015/06/the-making-of-in-pieces/",
+      "mechanisms": [
+        "persistent-elements/transformation"
+      ],
+      "transfer_principle": "30 triangles connect subject, transformation, and identity",
+      "caution": "do not transfer dated support/performance claims",
+      "era": "2015",
+      "category": "persistent-elements/transformation",
+      "studio_group": "unknown"
+    }
+  ]
+}

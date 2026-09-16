@@ -1,0 +1,19 @@
+{
+  "intent": {
+    "schema_version": 1,
+    "audience": "designers",
+    "outcome": "a validated local artifact",
+    "ambition": "standard",
+    "identity_fidelity": "strict",
+    "experience_freedom": "constrained",
+    "media": ["web"],
+    "constraints": ["preserve canonical facts"],
+    "claims": [], "preferences": {}, "protected_strengths": [], "representation_constraints": {}
+  },
+  "stages": [{
+    "schema_version": 1, "id": "normalize", "deps": [], "inputs": [],
+    "execution_class": "deterministic",
+    "budget": {"max_active_seconds": 30, "max_attempts": 2},
+    "outputs": ["normalized.json"], "checks": ["json-valid"], "status": "ready"
+  }]
+}

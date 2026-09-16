@@ -1,0 +1,16 @@
+{
+  "render_seed": 0,
+  "source_seed": 0,
+  "parameters": {},
+  "camera": {},
+  "viewport": {"width": 1440, "height": 900, "device_scale_factor": 1},
+  "time": 0,
+  "scroll": 0,
+  "input_trace": [],
+  "interaction_state": "idle",
+  "renderer": {"name": "browser-or-renderer", "version": "capture-version"},
+  "protected_qualities": ["attention continuity", "material legibility"],
+  "source": ["src/entry.html"],
+  "assets": ["assets/material.png"],
+  "evidence": ["evidence/render.png"]
+}

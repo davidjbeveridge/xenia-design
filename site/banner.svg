@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 650" role="img" aria-labelledby="title desc">
+  <title id="title">Xenia Design — Make the unexpected. Make it work.</title>
+  <desc id="desc">A warm paper landscape with a large Xenia typographic mark and black and vermilion contour ribbons.</desc>
+  <rect width="1600" height="650" fill="#eee9df"/>
+  <rect x="22" y="22" width="1556" height="606" fill="none" stroke="#161616" stroke-opacity=".28"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M850 740C930 480 1010 430 1045-70" stroke="#161616" stroke-width="3" opacity=".9"/>
+    <path d="M900 710C1005 505 1050 330 1120-70" stroke="#161616" stroke-width="2" opacity=".7"/>
+    <path d="M960 710C1080 530 1110 310 1195-60" stroke="#161616" stroke-width="2" opacity=".55"/>
+    <path d="M1020 710C1170 520 1190 290 1280-60" stroke="#161616" stroke-width="2" opacity=".42"/>
+    <path d="M780 710C865 450 900 370 975-70" stroke="#e43d23" stroke-width="7" opacity=".9"/>
+    <path d="M740 710C825 455 850 345 900-60" stroke="#e43d23" stroke-width="2" opacity=".48"/>
+    <path d="M1090 710C1230 500 1300 305 1390-60" stroke="#e43d23" stroke-width="2" opacity=".5"/>
+  </g>
+  <circle cx="1300" cy="105" r="10" fill="#e43d23"/>
+  <g fill="#161616">
+    <text x="90" y="113" font-family="Trebuchet MS,Arial,sans-serif" font-size="18" letter-spacing="4">XENIA / VISUAL DESIGN SKILLS</text>
+    <text x="82" y="300" font-family="Georgia,Times New Roman,serif" font-size="142" letter-spacing="-8">Make the</text>
+    <text x="82" y="438" font-family="Georgia,Times New Roman,serif" font-size="142" font-style="italic" letter-spacing="-8" fill="#e43d23">unexpected.</text>
+    <text x="88" y="520" font-family="Trebuchet MS,Arial,sans-serif" font-size="18" letter-spacing="3">MAKE IT WORK.</text>
+  </g>
+  <text x="1450" y="575" text-anchor="end" fill="#161616" font-family="Trebuchet MS,Arial,sans-serif" font-size="15" letter-spacing="2">01—03 / AN INSTRUMENT FOR AMBITIOUS INTERFACES</text>
+</svg>

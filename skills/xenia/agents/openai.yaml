@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xenia"
+  short_description: "Orchestrate distinctive visual design end to end."
+  default_prompt: "Use $xenia to design or improve this visual surface end to end with the full Xenia technique ledger."
+policy:
+  allow_implicit_invocation: true

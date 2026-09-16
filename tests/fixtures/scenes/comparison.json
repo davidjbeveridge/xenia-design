@@ -1,0 +1,1 @@
+{"width":120,"height":60,"states":[{"id":"left","objects":[{"id":"item","anchor":"comparison","x":10,"y":20,"scale":1,"opacity":1}]},{"id":"right","objects":[{"id":"item","anchor":"comparison","x":100,"y":20,"scale":1,"opacity":1}]}],"transitions":[{"from":"left","to":"right"}]}

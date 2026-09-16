@@ -1,0 +1,244 @@
+{
+  "version": "1.0",
+  "artifact": {
+    "name": "Xenia living exhibition atlas",
+    "surface": "marketing website and interactive skill atlas",
+    "platform": "web",
+    "scope": "polish",
+    "required_states": [
+      "default specimen",
+      "all-skills menu",
+      "all19 skill specimens",
+      "changed controls",
+      "expanded explanation",
+      "mobile"
+    ]
+  },
+  "product_truth": {
+    "audience": "Founders, designers and makers with an ambitious unfinished idea",
+    "primary_job": "Feel the creative possibility, understand the suite, and start with $xenia",
+    "required_content": [
+      "Brand explainer",
+      "All 19 skills with demonstrations",
+      "Honest provider boundaries",
+      "Installation"
+    ],
+    "fixed_strings": [
+      "$xenia",
+      "xenia-design"
+    ],
+    "prohibited_inventions": [
+      "Testimonials",
+      "Usage metrics",
+      "Claims that illustrative demos call agents or providers"
+    ],
+    "functional_requirements": [
+      "Seed replay",
+      "Two local saved frames",
+      "Optional sound",
+      "Searchable skill atlas",
+      "Copy installation and prompts"
+    ]
+  },
+  "creative_direction": {
+    "mode": "polish",
+    "core_idea": "Living exhibition: a floating top navigator over visual transformations, not a sidebar of documentation",
+    "emotional_target": [
+      "wonder",
+      "ownership",
+      "creative courage"
+    ],
+    "composition": "Immersive macro opening, quiet paper explanation, hands-on colony, deep atlas, personal invitation",
+    "geometry": "Eight-fold feathered crowns, editorial open fields",
+    "material": "Pearlescent soft coral, dark water, warm paper",
+    "typography": "Large expressive serif with clear human sans",
+    "color_strategy": "Midnight teal, pearl, apricot coral, restrained mint",
+    "image_language": "Bespoke generated macro coral; live artistic colony, not biological simulation",
+    "density": "Generous opening; denser reference atlas"
+  },
+  "signature_moves": [
+    "Macro coral fills the world behind editorial type",
+    "Seeded responsive colony with saved comparisons",
+    "Optional synthesized tidal instrument"
+  ],
+  "experience_composition": {
+    "identity_fidelity": "evolve",
+    "experience_freedom": "broad",
+    "medium": "interactive web, generated image, code motion, synthesized sound",
+    "exposure_frequency": "occasional",
+    "task_criticality": "low",
+    "production_budget": "local tools and subscribed image generation; no paid API calls",
+    "score_path": "plan.md",
+    "craft_plan_path": "plan.md",
+    "selected_archive": "baseline-site.tgz",
+    "protected_qualities": [
+      "coral material presence",
+      "readable emotional invitation",
+      "user agency",
+      "silent accessibility"
+    ]
+  },
+  "signature_experience": {
+    "ambition_level": "standard",
+    "experience_promise": "Choose a skill and see a visual consequence",
+    "defining_moment": "Change the colony, draw a real random seed, preserve a frame and restore its structure",
+    "design_integration": "Coral provides both brand metaphor and interactive material",
+    "must_survive_simplification": [
+      "large coral imagery",
+      "real seed controls",
+      "19 skill explanations",
+      "motion and sound opt-out"
+    ],
+    "may_simplify": [
+      "decorative labels",
+      "repeated headings"
+    ],
+    "first_proof": "renders/lab-first.png",
+    "temporal_evidence_required": false
+  },
+  "anti_patterns": [
+    "fake agent demonstrations",
+    "unrelated bento grids",
+    "autoplay sound",
+    "scroll hijacking",
+    "biological accuracy claims"
+  ],
+  "existing_system": {
+    "token_sources": [
+      "site/styles.css"
+    ],
+    "reusable_components": [
+      "installation commands"
+    ],
+    "platform_conventions": [
+      "native forms",
+      "links",
+      "buttons"
+    ],
+    "allowed_deviations": [
+      "User requested full coral brand evolution"
+    ]
+  },
+  "imagery": {
+    "roles": [
+      "world-building",
+      "brand material"
+    ],
+    "generation_allowed": true,
+    "prohibited_regions": [
+      "critical controls"
+    ],
+    "asset_constraints": [
+      "reuse original coral artwork",
+      "authored local SVG specimens",
+      "no provider calls"
+    ]
+  },
+  "motion": {
+    "roles": [
+      "explicit specimen response"
+    ],
+    "generated_video_allowed": false,
+    "reduced_motion": "Static complete scene; preference changes applied live",
+    "performance_constraints": [
+      "DPR capped at 2",
+      "pause in hidden tab",
+      "bounded geometry"
+    ]
+  },
+  "copy": {
+    "voice": [
+      "warm",
+      "direct",
+      "desire-led"
+    ],
+    "avoid": [
+      "generic innovation claims",
+      "fake guarantees"
+    ],
+    "character_constraints": [
+      "Readable narrow layout"
+    ],
+    "legal_or_exact_copy": [
+      "MIT licensed",
+      "repository access required while private"
+    ]
+  },
+  "responsive_and_accessibility": {
+    "content_priority": [
+      "idea",
+      "brand",
+      "interaction",
+      "skills",
+      "start"
+    ],
+    "viewports": [
+      "1440x1000",
+      "390x844",
+      "320x900"
+    ],
+    "keyboard_and_focus": [
+      "native buttons",
+      "visible focus",
+      "skip link"
+    ],
+    "contrast_and_text": [
+      "readable over image overlays"
+    ],
+    "touch_and_pointer": [
+      "no required hover",
+      "touch scrolling retained"
+    ]
+  },
+  "implementation": {
+    "repository_constraints": [
+      "preserve prior uncommitted work",
+      "no deployment"
+    ],
+    "technology": [
+      "static HTML",
+      "CSS",
+      "ES modules",
+      "Canvas2D",
+      "WebAudio"
+    ],
+    "performance": [
+      "single 2.4MB hero",
+      "no external libraries or fonts"
+    ],
+    "out_of_scope": [
+      "new generation",
+      "publication",
+      "whole-site soundtrack certification",
+      "skill suite changes"
+    ]
+  },
+  "acceptance": {
+    "rendered_states": [
+      "default specimen",
+      "all-skills menu",
+      "all19 skill specimens",
+      "changed controls",
+      "expanded explanation",
+      "mobile"
+    ],
+    "core_workflow": [
+      "Seed replay",
+      "Two local saved frames",
+      "Optional sound",
+      "Searchable skill atlas",
+      "Copy installation and prompts"
+    ],
+    "critic_threshold": 9,
+    "deterministic_checks": [
+      "browser smoke and responsive tests",
+      "suite tests",
+      "skill coverage"
+    ],
+    "build_and_test_commands": [
+      "node site/atlas-pop.test.mjs",
+      "node site/browser.test.mjs",
+      "node site/atlas.test.mjs"
+    ]
+  }
+}

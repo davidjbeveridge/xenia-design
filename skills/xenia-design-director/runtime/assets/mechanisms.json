@@ -1,0 +1,384 @@
+{
+  "schema_version": 1,
+  "kind": "authored-mechanism-corpus",
+  "entries": [
+    {
+      "id": "authored-web-1",
+      "kind": "authored-mechanism",
+      "medium": "web",
+      "mechanism": "reveal-layers",
+      "source": "runtime/assets/mechanisms.json",
+      "rights": "owned",
+      "axes": {
+        "topology": "linear",
+        "temporal_structure": "staged",
+        "focal_hierarchy": "single",
+        "interaction": "hover",
+        "representation": "literal"
+      },
+      "recipe": {
+        "operation": "reorder-sequence",
+        "params": {
+          "strength": 1
+        }
+      }
+    },
+    {
+      "id": "authored-web-2",
+      "kind": "authored-mechanism",
+      "medium": "web",
+      "mechanism": "braid-paths",
+      "source": "runtime/assets/mechanisms.json",
+      "rights": "owned",
+      "axes": {
+        "topology": "radial",
+        "temporal_structure": "continuous",
+        "focal_hierarchy": "distributed",
+        "interaction": "scroll",
+        "representation": "abstract"
+      },
+      "recipe": {
+        "operation": "group-to-network",
+        "params": {
+          "strength": 2
+        }
+      }
+    },
+    {
+      "id": "authored-web-3",
+      "kind": "authored-mechanism",
+      "medium": "web",
+      "mechanism": "anchor-shift",
+      "source": "runtime/assets/mechanisms.json",
+      "rights": "owned",
+      "axes": {
+        "topology": "linear",
+        "temporal_structure": "staged",
+        "focal_hierarchy": "single",
+        "interaction": "hover",
+        "representation": "literal"
+      },
+      "recipe": {
+        "operation": "persistent-object",
+        "params": {
+          "strength": 3
+        }
+      }
+    },
+    {
+      "id": "authored-slides-1",
+      "kind": "authored-mechanism",
+      "medium": "slides",
+      "mechanism": "reveal-layers",
+      "source": "runtime/assets/mechanisms.json",
+      "rights": "owned",
+      "axes": {
+        "topology": "linear",
+        "temporal_structure": "staged",
+        "focal_hierarchy": "single",
+        "interaction": "hover",
+        "representation": "literal"
+      },
+      "recipe": {
+        "operation": "reorder-sequence",
+        "params": {
+          "strength": 1
+        }
+      }
+    },
+    {
+      "id": "authored-slides-2",
+      "kind": "authored-mechanism",
+      "medium": "slides",
+      "mechanism": "braid-paths",
+      "source": "runtime/assets/mechanisms.json",
+      "rights": "owned",
+      "axes": {
+        "topology": "radial",
+        "temporal_structure": "continuous",
+        "focal_hierarchy": "distributed",
+        "interaction": "scroll",
+        "representation": "abstract"
+      },
+      "recipe": {
+        "operation": "group-to-network",
+        "params": {
+          "strength": 2
+        }
+      }
+    },
+    {
+      "id": "authored-slides-3",
+      "kind": "authored-mechanism",
+      "medium": "slides",
+      "mechanism": "anchor-shift",
+      "source": "runtime/assets/mechanisms.json",
+      "rights": "owned",
+      "axes": {
+        "topology": "linear",
+        "temporal_structure": "staged",
+        "focal_hierarchy": "single",
+        "interaction": "hover",
+        "representation": "literal"
+      },
+      "recipe": {
+        "operation": "persistent-object",
+        "params": {
+          "strength": 3
+        }
+      }
+    },
+    {
+      "id": "authored-documents-1",
+      "kind": "authored-mechanism",
+      "medium": "documents",
+      "mechanism": "reveal-layers",
+      "source": "runtime/assets/mechanisms.json",
+      "rights": "owned",
+      "axes": {
+        "topology": "linear",
+        "temporal_structure": "staged",
+        "focal_hierarchy": "single",
+        "interaction": "hover",
+        "representation": "literal"
+      },
+      "recipe": {
+        "operation": "reorder-sequence",
+        "params": {
+          "strength": 1
+        }
+      }
+    },
+    {
+      "id": "authored-documents-2",
+      "kind": "authored-mechanism",
+      "medium": "documents",
+      "mechanism": "braid-paths",
+      "source": "runtime/assets/mechanisms.json",
+      "rights": "owned",
+      "axes": {
+        "topology": "radial",
+        "temporal_structure": "continuous",
+        "focal_hierarchy": "distributed",
+        "interaction": "scroll",
+        "representation": "abstract"
+      },
+      "recipe": {
+        "operation": "group-to-network",
+        "params": {
+          "strength": 2
+        }
+      }
+    },
+    {
+      "id": "authored-documents-3",
+      "kind": "authored-mechanism",
+      "medium": "documents",
+      "mechanism": "anchor-shift",
+      "source": "runtime/assets/mechanisms.json",
+      "rights": "owned",
+      "axes": {
+        "topology": "linear",
+        "temporal_structure": "staged",
+        "focal_hierarchy": "single",
+        "interaction": "hover",
+        "representation": "literal"
+      },
+      "recipe": {
+        "operation": "persistent-object",
+        "params": {
+          "strength": 3
+        }
+      }
+    },
+    {
+      "id": "authored-images-1",
+      "kind": "authored-mechanism",
+      "medium": "images",
+      "mechanism": "reveal-layers",
+      "source": "runtime/assets/mechanisms.json",
+      "rights": "owned",
+      "axes": {
+        "topology": "linear",
+        "temporal_structure": "staged",
+        "focal_hierarchy": "single",
+        "interaction": "hover",
+        "representation": "literal"
+      },
+      "recipe": {
+        "operation": "reorder-sequence",
+        "params": {
+          "strength": 1
+        }
+      }
+    },
+    {
+      "id": "authored-images-2",
+      "kind": "authored-mechanism",
+      "medium": "images",
+      "mechanism": "braid-paths",
+      "source": "runtime/assets/mechanisms.json",
+      "rights": "owned",
+      "axes": {
+        "topology": "radial",
+        "temporal_structure": "continuous",
+        "focal_hierarchy": "distributed",
+        "interaction": "scroll",
+        "representation": "abstract"
+      },
+      "recipe": {
+        "operation": "group-to-network",
+        "params": {
+          "strength": 2
+        }
+      }
+    },
+    {
+      "id": "authored-images-3",
+      "kind": "authored-mechanism",
+      "medium": "images",
+      "mechanism": "anchor-shift",
+      "source": "runtime/assets/mechanisms.json",
+      "rights": "owned",
+      "axes": {
+        "topology": "linear",
+        "temporal_structure": "staged",
+        "focal_hierarchy": "single",
+        "interaction": "hover",
+        "representation": "literal"
+      },
+      "recipe": {
+        "operation": "persistent-object",
+        "params": {
+          "strength": 3
+        }
+      }
+    },
+    {
+      "id": "authored-video-1",
+      "kind": "authored-mechanism",
+      "medium": "video",
+      "mechanism": "reveal-layers",
+      "source": "runtime/assets/mechanisms.json",
+      "rights": "owned",
+      "axes": {
+        "topology": "linear",
+        "temporal_structure": "staged",
+        "focal_hierarchy": "single",
+        "interaction": "hover",
+        "representation": "literal"
+      },
+      "recipe": {
+        "operation": "reorder-sequence",
+        "params": {
+          "strength": 1
+        }
+      }
+    },
+    {
+      "id": "authored-video-2",
+      "kind": "authored-mechanism",
+      "medium": "video",
+      "mechanism": "braid-paths",
+      "source": "runtime/assets/mechanisms.json",
+      "rights": "owned",
+      "axes": {
+        "topology": "radial",
+        "temporal_structure": "continuous",
+        "focal_hierarchy": "distributed",
+        "interaction": "scroll",
+        "representation": "abstract"
+      },
+      "recipe": {
+        "operation": "group-to-network",
+        "params": {
+          "strength": 2
+        }
+      }
+    },
+    {
+      "id": "authored-video-3",
+      "kind": "authored-mechanism",
+      "medium": "video",
+      "mechanism": "anchor-shift",
+      "source": "runtime/assets/mechanisms.json",
+      "rights": "owned",
+      "axes": {
+        "topology": "linear",
+        "temporal_structure": "staged",
+        "focal_hierarchy": "single",
+        "interaction": "hover",
+        "representation": "literal"
+      },
+      "recipe": {
+        "operation": "persistent-object",
+        "params": {
+          "strength": 3
+        }
+      }
+    },
+    {
+      "id": "authored-audio-1",
+      "kind": "authored-mechanism",
+      "medium": "audio",
+      "mechanism": "reveal-layers",
+      "source": "runtime/assets/mechanisms.json",
+      "rights": "owned",
+      "axes": {
+        "topology": "linear",
+        "temporal_structure": "staged",
+        "focal_hierarchy": "single",
+        "interaction": "hover",
+        "representation": "literal"
+      },
+      "recipe": {
+        "operation": "reorder-sequence",
+        "params": {
+          "strength": 1
+        }
+      }
+    },
+    {
+      "id": "authored-audio-2",
+      "kind": "authored-mechanism",
+      "medium": "audio",
+      "mechanism": "braid-paths",
+      "source": "runtime/assets/mechanisms.json",
+      "rights": "owned",
+      "axes": {
+        "topology": "radial",
+        "temporal_structure": "continuous",
+        "focal_hierarchy": "distributed",
+        "interaction": "scroll",
+        "representation": "abstract"
+      },
+      "recipe": {
+        "operation": "group-to-network",
+        "params": {
+          "strength": 2
+        }
+      }
+    },
+    {
+      "id": "authored-audio-3",
+      "kind": "authored-mechanism",
+      "medium": "audio",
+      "mechanism": "anchor-shift",
+      "source": "runtime/assets/mechanisms.json",
+      "rights": "owned",
+      "axes": {
+        "topology": "linear",
+        "temporal_structure": "staged",
+        "focal_hierarchy": "single",
+        "interaction": "hover",
+        "representation": "literal"
+      },
+      "recipe": {
+        "operation": "persistent-object",
+        "params": {
+          "strength": 3
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "dimensions": [
+    {"id": "product-fit-clarity", "label": "Product fit and clarity", "weight": 12},
+    {"id": "concept-coherence", "label": "Concept coherence", "weight": 10},
+    {"id": "conceptual-ambition", "label": "Conceptual ambition", "weight": 12},
+    {"id": "sensory-realization", "label": "Sensory realization", "weight": 8},
+    {"id": "composition-hierarchy", "label": "Composition and hierarchy", "weight": 12},
+    {"id": "typography", "label": "Typography", "weight": 8},
+    {"id": "color-material-imagery", "label": "Color, material, and imagery", "weight": 10},
+    {"id": "specificity-differentiation", "label": "Specificity and differentiation", "weight": 10},
+    {"id": "restraint", "label": "Restraint and visual economy", "weight": 4},
+    {"id": "interaction-motion", "label": "Interaction and motion", "weight": 5},
+    {"id": "responsive-accessible", "label": "Responsive and accessible behavior", "weight": 5},
+    {"id": "craft-detail", "label": "Craft and detail", "weight": 4}
+  ],
+  "severity": ["critical", "high", "medium", "low"],
+  "max_top_gaps": 3
+}
