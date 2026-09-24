@@ -24,7 +24,7 @@ def put(path, text):
 # Make its optional prerequisites explicit; never bypass production capability checks.
 patch('tests/test_runtime_adapter_registry.py',
       '    @unittest.skipUnless(NODE.is_file(), "Node unavailable")\n    def test_slides_export_is_hash_bound_native_and_reusable(self):',
-      '    @unittest.skipUnless(NODE.is_file() and importlib.util.find_spec("PIL") and (NODE_MODULES / "@oai" / "artifact-tool").is_dir(), "Node/Pillow/@oai/artifact-tool unavailable: native slide integration not exercised")\n    def test_slides_export_is_hash_bound_native_and_reusable(self):')
+      '    @unittest.skipUnless(NODE.is_file() and importlib.util.find_spec("PIL") and (NODE_MODULES / "@oai" / "artifact-tool" / "package.json").is_file(), "Node/Pillow/@oai/artifact-tool unavailable: native slide integration not exercised")\n    def test_slides_export_is_hash_bound_native_and_reusable(self):')
 
 # Do not discover an imported TestCase a second time.
 patch('tests/test_workflow_boundaries.py',
@@ -58,9 +58,12 @@ patch(r, '    if scope not in SCOPES:', '    if not isinstance(scope, str) or sc
 put('tests/test_release_boundaries.py', '''
 from pathlib import Path
 import json
+import shutil
+import sys
 import tempfile
 import unittest
 import test_design_workflow as fixtures
+sys.path.insert(0, str(fixtures.ROOT / 'skills/xenia-design-director'))
 from runtime.adapter_registry import register_adapter_actions
 from runtime.engine import Runtime
 
@@ -87,20 +90,21 @@ class ReleaseBoundaryTests(unittest.TestCase):
             self.assertIn('**Delivery stage:** ' + stage, text)
             self.assertIn('not production readiness', text)
 
+    @unittest.skipUnless(shutil.which('node'), 'Node unavailable')
     def test_missing_native_slide_package_blocks_without_writing(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp); (root / 'node_modules').mkdir()
-            (root / 'deck.json').write_text(json.dumps({'identity': {'font': 'Arial'}, 'slides': [{'layout': 'title', 'title': 'Example'}]}))
+            (root / 'deck.json').write_text(json.dumps({'identity': {'font': 'Arial'}, 'slides': [{'layout': 'title', 'title': 'Example'} for _ in range(6)]}))
             intent = {'schema_version': 1, 'audience': 'users', 'outcome': 'artifact', 'ambition': 'standard',
                       'identity_fidelity': 'strict', 'experience_freedom': 'constrained', 'media': ['slides'],
                       'constraints': ['bounded'], 'claims': [], 'preferences': {}, 'protected_strengths': [],
                       'representation_constraints': {}}
             stage = {'schema_version': 1, 'id': 'slides-export', 'deps': [], 'inputs': ['deck.json'],
                      'execution_class': 'deterministic', 'budget': {'max_active_seconds': 60, 'max_attempts': 1},
-                     'outputs': ['slides/deck.pptx', 'slides/deck.pptx.inspect.ndjson', 'slides/receipt.json', 'slides/slide-1.png'],
+                     'outputs': ['slides/deck.pptx', 'slides/deck.pptx.inspect.ndjson', 'slides/receipt.json', *[f'slides/slide-{i}.png' for i in range(1, 7)]],
                      'checks': ['slides-ooxml', 'slides-receipt'], 'status': 'ready'}
             run = Runtime(root, 'missing-package')
-            register_adapter_actions(run, {'node_modules_root': str(root / 'node_modules')})
+            register_adapter_actions(run, {'node_path': shutil.which('node'), 'node_modules_root': str(root / 'node_modules')})
             run.init(intent, [stage])
             with self.assertRaisesRegex(ValueError, 'artifact-tool'):
                 run.execute('slides-export', 'slides-export', {'spec': 'deck.json'})
