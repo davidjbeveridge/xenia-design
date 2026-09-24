@@ -1,0 +1,59 @@
+name: Validate Xenia
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: xenia-validation-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Check out the proposed code without persistent credentials
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Install Python and media test dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/xenia-venv"
+          "$RUNNER_TEMP/xenia-venv/bin/python" -m pip install 'Pillow==11.3.0' 'python-docx==1.2.0'
+          echo "$RUNNER_TEMP/xenia-venv/bin" >> "$GITHUB_PATH"
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+      - name: Install pinned browser test tools outside the source tree
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm install --prefix "$RUNNER_TEMP/xenia-node" --no-save --package-lock=false playwright@1.63.0
+          "$RUNNER_TEMP/xenia-node/node_modules/.bin/playwright" install --with-deps chromium
+          ln -s "$RUNNER_TEMP/xenia-node/node_modules" node_modules
+          echo "XENIA_NODE=$(command -v node)" >> "$GITHUB_ENV"
+          echo "XENIA_NODE_MODULES_ROOT=$RUNNER_TEMP/xenia-node/node_modules" >> "$GITHUB_ENV"
+      - name: Validate suite structure and release checksums
+        shell: bash
+        run: |
+          set -euo pipefail
+          git diff --check
+          python validate_suite.py --json
+          sha256sum --check SHA256SUMS
+      - name: Run complete regression suite
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m unittest discover -s tests -p 'test_*.py' -v 2>&1 | tee "$RUNNER_TEMP/xenia-tests.log"
+          {
+            echo '## Xenia validation'
+            echo ''
+            grep -E '^Ran |^OK|skipped ' "$RUNNER_TEMP/xenia-tests.log" || true
+            echo ''
+            echo 'Native slide integration requires separately configured @oai/artifact-tool. Explicit skips are not native-rendering proof.'
+          } >> "$GITHUB_STEP_SUMMARY"
+          git diff --exit-code
+          sha256sum --check SHA256SUMS > "$RUNNER_TEMP/xenia-checksums-final.txt"
