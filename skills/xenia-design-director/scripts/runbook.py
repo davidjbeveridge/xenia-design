@@ -143,12 +143,21 @@ def initialize(
         prefix = ["xenia-discovery"]
         creative = scope in {"greenfield", "broad-redesign"} or broad_experience
         if creative:
-            prefix += ["xenia-design-research", "xenia-visual-metaphor", "naming-if-needed"]
+            prefix += ["xenia-design-research", "naming-if-needed"]
         offset = 1 if record["route"][0] == "existing-system-extraction" else 0
         record["route"][offset:offset] = prefix
         if creative:
+            meaning_index = record["route"].index("xenia-ambition-amplifier") + 1
+            record["route"].insert(meaning_index, "xenia-visual-metaphor")
             index = record["route"].index("xenia-brief-forge")
             record["route"][index:index] = ["concept-visualization", "studio-review-or-delegated-selection"]
+            # Media is concept-bearing before a full build, not only a late embellishment.
+            for name in ("xenia-image-enrichment", "xenia-motion-enrichment"):
+                if name in record["route"]:
+                    record["route"].remove(name)
+            index = record["route"].index("concept-visualization")
+            media_steps = [name for name in ("xenia-media-router", "xenia-image-enrichment", "xenia-iconography", "xenia-motion-enrichment") if name not in record["route"]]
+            record["route"][index:index] = media_steps
         record["route"].append("user-feedback-and-iteration")
     return record
 

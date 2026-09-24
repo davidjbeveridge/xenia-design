@@ -32,7 +32,7 @@ class WorkflowTests(unittest.TestCase):
         w['stage'] = 'deliver'
         w['selection'] = {'id': 'selected', 'status': 'delegated', 'source': 'explicit user delegation', 'protected': []}
         w['artifact_sources'] = [ref('source.txt')]
-        w['evidence'] = [dict(id='proof', inspection='inspected', kind='render', **ref('proof.txt'))]
+        w['evidence'] = [dict(id='proof', inspection='inspected', kind='render', source_hashes={'source.txt': ref('source.txt')['sha256']}, **ref('proof.txt'))]
         w['checks'] = {name: {'status': 'passed', 'evidence': ['proof']} for name in W.BASE_CHECKS | {'functional', 'performance'}}
         w['quality'].update(score=9.2, dimensions={'craft': 9.2, 'clarity': 9.1}, isolation='independent')
         return w
@@ -63,14 +63,14 @@ class WorkflowTests(unittest.TestCase):
     def test_concept_placeholder_is_honest_not_production_ready(self):
         with tempfile.TemporaryDirectory() as temp:
             w = self.complete(temp, 'concept')
-            w['assets'] = [{'id': 'demo', 'status': 'placeholder', 'required': True, 'purpose': 'demonstration', 'meaning': 'workflow example', 'rights': 'unknown', 'label': 'Footage to be supplied', 'replacement_brief': '20-second product demonstration, captioned, 16:9', 'evidence': ['proof']}]
+            w['assets'] = [{'id': 'demo', 'medium': 'video', 'status': 'placeholder', 'required': True, 'purpose': 'demonstration', 'meaning': 'workflow example', 'rights': 'unknown', 'label': 'Footage to be supplied', 'replacement_brief': '20-second product demonstration, captioned, 16:9', 'evidence': ['proof']}]
             self.assertEqual(W.validate_workflow(w, True, temp)['errors'], [])
             w['delivery_stage'] = 'production'
             self.assertTrue(any('unfinished' in e for e in W.validate_workflow(w, True, temp)['errors']))
 
     def test_placeholder_without_label_is_rejected(self):
         w = W.initial(delivery_stage='concept')
-        w['assets'] = [{'id': 'demo', 'status': 'placeholder', 'required': True, 'purpose': 'example', 'meaning': 'process', 'rights': 'unknown'}]
+        w['assets'] = [{'id': 'demo', 'medium': 'video', 'status': 'placeholder', 'required': True, 'purpose': 'example', 'meaning': 'process', 'rights': 'unknown'}]
         self.assertTrue(any('label' in e for e in W.validate_workflow(w)['errors']))
 
     def test_stale_source_is_rejected(self):

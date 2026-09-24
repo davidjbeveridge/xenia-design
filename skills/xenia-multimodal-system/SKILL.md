@@ -36,7 +36,7 @@ Do not invent a logo, founder portrait, claims, licenses, or a visual direction 
 
 ## Establish or confirm a direction
 
-When a durable visual system is requested but no direction is selected, develop a set of materially distinct, high-fidelity directions before systemizing it. Six to nine is a useful range unless the user specifies another count. Each direction must be shown in at least two relevant collateral contexts; palette swatches and mood words alone are not directions.
+When a durable visual system is requested but no direction is selected, develop a set of materially distinct, high-fidelity directions before systemizing it. Honor the requested count; otherwise show a manageable, materially different visual shortlist sized to the decision. Each direction must be shown in at least two relevant collateral contexts; palette swatches and mood words alone are not directions.
 
 Capture selection in the decision record. Preserve the selected traits, explicit exclusions, and the reason for the choice. Do not average several directions into a safe, generic blend. If the user already selected or explicitly supplied a direction, document that decision and proceed.
 

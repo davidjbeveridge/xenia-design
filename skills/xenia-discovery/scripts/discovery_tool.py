@@ -17,7 +17,7 @@ BASE_CHECKS = {'brief', 'rendered', 'visual', 'copy', 'subtraction', 'ai-tells',
 RETURN_STAGE = {'brief': 'discover', 'brand': 'discover', 'direction': 'discover', 'asset': 'design', 'implementation': 'design', 'copy': 'deliver', 'polish': 'deliver'}
 
 def initial(mode='autopilot', media=None, delivery_stage='production', scope='greenfield'):
-    media = list(media or ['web'])
+    media = list(['web'] if media is None else media)
     if mode not in ('studio', 'autopilot') or delivery_stage not in ('concept', 'prototype', 'production'):
         raise ValueError('invalid mode or delivery stage')
     if not media or any(not isinstance(m, str) or m not in MEDIA for m in media) or len(set(media)) != len(media):
@@ -57,7 +57,7 @@ def verify_file(root, item):
 
 def validate_workflow(w, final=False, root=None):
     errors, warnings = [], []
-    if not isinstance(w, dict) or w.get('schema_version') != 1:
+    if not isinstance(w, dict) or type(w.get('schema_version')) is not int or w.get('schema_version') != 1:
         return {'errors': ['workflow must use schema_version 1'], 'warnings': []}
     if w.get('mode') not in ('studio', 'autopilot'):
         errors.append('workflow mode is invalid')
@@ -82,8 +82,13 @@ def validate_workflow(w, final=False, root=None):
     selected = selection.get('status') in ('confirmed', 'delegated') and bool(selection.get('id')) and bool(selection.get('source'))
     if selection.get('status') not in ('open', 'proposed', 'confirmed', 'delegated'):
         errors.append('selection status is invalid')
-    local = w.get('scope') in ('focused-fix', 'critique-only')
-    if not local and w.get('mode') == 'studio' and w.get('stage') in ('design', 'deliver') and not selected:
+    scope = w.get('scope')
+    if not isinstance(scope, str) or scope not in ('greenfield', 'broad-redesign', 'system-extension', 'polish', 'focused-fix', 'critique-only'):
+        errors.append('workflow scope is invalid')
+    local = scope in ('focused-fix', 'critique-only')
+    review_only = scope == 'critique-only'
+    implementing = w.get('stage') == 'design' or (w.get('stage') == 'deliver' and stage != 'concept')
+    if not local and w.get('mode') == 'studio' and implementing and not selected:
         errors.append('Studio implementation requires confirmed or delegated selection')
     if final and stage == 'production' and not local and not selected:
         errors.append('production requires a selected direction or recorded existing-system decision')
@@ -110,6 +115,13 @@ def validate_workflow(w, final=False, root=None):
             errors.append(failure)
     if final and not sources:
         errors.append('final review requires source-bound evidence')
+    source_map = {item.get('path'): item.get('sha256') for item in sources if isinstance(item, dict) and isinstance(item.get('path'), str)}
+    if len(source_map) != len(sources):
+        errors.append('artifact source paths must be unique and well formed')
+    if final:
+        for item in by_id.values():
+            if item.get('inspection') == 'inspected' and item.get('source_hashes') != source_map:
+                errors.append('inspection is not bound to the current artifact sources: ' + item['id'])
     assets = w.get('assets') if isinstance(w.get('assets'), list) else []
     asset_ids = set()
     for asset in assets:
@@ -119,6 +131,9 @@ def validate_workflow(w, final=False, root=None):
         if asset['id'] in asset_ids:
             errors.append('duplicate asset id: ' + asset['id'])
         asset_ids.add(asset['id'])
+        asset_medium = asset.get('medium')
+        if not isinstance(asset_medium, str) or asset_medium not in MEDIA | {'3d', 'animation', 'icon'}:
+            errors.append('asset medium must be explicit: ' + asset['id'])
         if asset.get('status') not in ('ready', 'placeholder', 'omitted'):
             errors.append('asset status is invalid: ' + asset['id'])
         if type(asset.get('required')) is not bool:
@@ -138,6 +153,12 @@ def validate_workflow(w, final=False, root=None):
             ids = asset.get('evidence', [])
             if not isinstance(ids, list) or not ids or any(not isinstance(i, str) or i not in by_id or by_id[i].get('inspection') != 'inspected' for i in ids):
                 errors.append('asset needs inspected integration evidence: ' + asset['id'])
+            elif stage != 'concept' and asset.get('status') == 'ready':
+                observed_kinds = {by_id[i].get('kind') for i in ids}
+                if asset_medium in ('video', '3d', 'animation') and 'playback' not in observed_kinds:
+                    errors.append('time-based asset requires playback evidence: ' + asset['id'])
+                if asset_medium == 'audio' and 'listening' not in observed_kinds:
+                    errors.append('audio asset requires listening evidence: ' + asset['id'])
     checks = w.get('checks')
     if not isinstance(checks, dict):
         errors.append('checks must be an object')
@@ -159,6 +180,8 @@ def validate_workflow(w, final=False, root=None):
                 if not isinstance(ids, list) or not ids or any(not isinstance(i, str) or i not in by_id or by_id[i].get('inspection') != 'inspected' for i in ids):
                     errors.append('check needs inspected evidence: ' + name)
         kinds = {e.get('kind') for e in by_id.values() if e.get('inspection') == 'inspected'}
+        if not kinds.intersection({'render', 'playback', 'listening'}):
+            errors.append('final review requires actual rendered or time-based media evidence')
         if 'audio' in media and 'listening' not in kinds:
             errors.append('audio requires actual listening evidence')
         if 'video' in media and 'playback' not in kinds and stage != 'concept':
@@ -175,17 +198,28 @@ def validate_workflow(w, final=False, root=None):
         errors.append('target_score must be finite and between 9 and 10')
     if type(budget.get('max_cycles')) is not int or budget['max_cycles'] < 1:
         errors.append('max_cycles must be a positive integer')
+    for key in ('severe_gaps', 'protected', 'cycles'):
+        if not isinstance(quality.get(key), list):
+            errors.append('quality.' + key + ' must be an array')
+    if not isinstance(selection.get('protected'), list) or any(not isinstance(name, str) or not name.strip() for name in selection.get('protected', [])):
+        errors.append('selection.protected must contain named qualities')
     score = quality.get('score')
     if score is not None and (not number(score) or not 0 <= score <= 10):
         errors.append('quality score must be finite and between 0 and 10')
     if final:
-        if not number(score) or not number(target) or score < target:
+        if not number(score) or (not review_only and (not number(target) or score < target)):
             errors.append('quality target is unmet; budget exhaustion is not acceptance')
-        if quality.get('severe_gaps'):
+        if quality.get('severe_gaps') and not review_only:
             errors.append('serious quality gaps remain')
         protected = quality.get('protected')
-        if not isinstance(protected, list) or any(not isinstance(p, dict) or p.get('status') != 'preserved' for p in protected):
+        if not isinstance(protected, list) or any(not isinstance(p, dict) or (not review_only and p.get('status') != 'preserved') for p in protected):
             errors.append('protected qualities are regressed or unverified')
+        required_protected = selection.get('protected', [])
+        if isinstance(required_protected, list) and all(isinstance(name, str) for name in required_protected):
+            reviewed = {p.get('name') for p in (protected or []) if isinstance(p, dict) and isinstance(p.get('name'), str)} if isinstance(protected, list) else set()
+            for name in required_protected:
+                if name not in reviewed:
+                    errors.append('protected quality lacks an explicit review: ' + name)
         if quality.get('isolation') != 'independent':
             warnings.append('independent critic isolation was unavailable or unverified')
         dims = quality.get('dimensions')
@@ -234,9 +268,9 @@ def next_review_action(quality, budget):
     return 'repair-and-compare'
 
 def atomic_write(path, value):
-    path = Path(path)
-    if path.is_symlink():
-        raise ValueError('refusing to overwrite a symlink')
+    path = Path(path).absolute()
+    if any(parent.is_symlink() for parent in (path, *path.parents)):
+        raise ValueError('refusing to overwrite through a symlink')
     fd, temp = tempfile.mkstemp(dir=path.parent, prefix='.workflow-')
     try:
         with os.fdopen(fd, 'w', encoding='utf-8') as handle:

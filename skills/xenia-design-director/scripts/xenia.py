@@ -10,7 +10,6 @@ from runtime.engine import Runtime
 from runtime.actions import adapter_capabilities, register_runtime_actions
 from runtime.integration import compare, finish, install_workbench, run_local
 from runtime.contracts import migrate_legacy
-from runtime.contact_sheet import create_contact_sheet
 from runtime.packets import build_context_packet, installed_tokenizer
 from runtime.generation import accept_generation, request_generation
 
@@ -92,7 +91,7 @@ def _new_project_file(project: str, name: str) -> Path:
 def _packet_spec(path: str) -> dict:
     try: value = json.loads(Path(path).read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc: raise ValueError("cannot read packet specification") from exc
-    allowed = {"objective", "files", "constraints", "output_contract", "checks", "byte_budget"}
+    allowed = {"objective", "files", "constraints", "output_contract", "checks", "byte_budget", "quality_authorization"}
     if not isinstance(value, dict) or set(value) - allowed:
         raise ValueError("packet specification has unknown fields or is not an object")
     required = {"objective", "files", "constraints", "output_contract", "checks"}
@@ -112,7 +111,7 @@ def main(argv=None):
     init = sub.add_parser("init"); init.add_argument("file")
     for name in ("doctor", "status", "next", "resume"): sub.add_parser(name)
     exe = sub.add_parser("execute"); exe.add_argument("stage_id"); exe.add_argument("action"); exe.add_argument("parameters")
-    routing_tasks = ("bounded coding", "coding", "implementation", "judgment", "architecture", "review", "frontier")
+    routing_tasks = ("bounded coding", "coding", "implementation", "judgment", "architecture", "review", "frontier", "art-direction", "visual-critique", "design-diagnosis")
     request = sub.add_parser("request"); request.add_argument("stage_id"); request.add_argument("packet_file")
     request.add_argument("--model", required=True); request.add_argument("--effort", default="low")
     request.add_argument("--max-output-tokens", type=int, default=2048); request.add_argument("--max-output-bytes", type=int, default=16384)
@@ -182,7 +181,8 @@ def main(argv=None):
             result = build_context_packet(args.project, spec["files"], spec["objective"], spec["constraints"],
                                           spec["output_contract"], spec["checks"],
                                           byte_budget=spec.get("byte_budget", 64_000), tokenizer=count,
-                                          tokenizer_name=tokenizer[1] if tokenizer else None)
+                                          tokenizer_name=tokenizer[1] if tokenizer else None,
+                                          quality_authorization=spec.get("quality_authorization"))
             output = _new_project_file(args.project, args.output)
             _write_new_json(output, result)
             result = {"status": "created", "packet": output.relative_to(Path(args.project).resolve()).as_posix(),
@@ -199,6 +199,7 @@ def main(argv=None):
             manifest = json.loads(Path(args.manifest_file).read_text(encoding="utf-8"))
             result = compare(args.project, evidence, manifest); ok = result["status"] == "passed"
         elif args.command == "contact-sheet":
+            from runtime.contact_sheet import create_contact_sheet
             evidence_path, manifest_path = Path(args.evidence_file), Path(args.manifest_file)
             if evidence_path.is_symlink() or manifest_path.is_symlink(): raise ValueError("contact sheet input files must not be symlinks")
             evidence = json.loads(evidence_path.read_text(encoding="utf-8"))

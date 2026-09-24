@@ -87,7 +87,9 @@
     ],
     "xenia-ambition-amplifier": [
       "xenia-experience-lab",
-      "xenia-media-router"
+      "xenia-media-router",
+      "xenia-creative-seeds",
+      "xenia-visual-metaphor"
     ],
     "xenia-image-enrichment": [
       "xenia-media-router",
@@ -117,7 +119,10 @@
       "xenia-web-proof",
       "xenia-discovery"
     ],
-    "xenia-discovery": [],
+    "xenia-discovery": [
+      "xenia-design-research",
+      "xenia-naming"
+    ],
     "xenia-design-research": [],
     "xenia-visual-metaphor": [
       "xenia-creative-seeds"
@@ -129,6 +134,9 @@
     "xenia-iconography": [
       "xenia-visual-metaphor",
       "xenia-media-router"
+    ],
+    "xenia-brief-forge": [
+      "xenia-discovery"
     ]
   },
   "implicit_invocation": {

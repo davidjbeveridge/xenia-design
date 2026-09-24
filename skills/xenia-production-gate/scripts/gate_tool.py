@@ -393,7 +393,7 @@ def workflow_issues(path: Path | None, required: bool, project: Path | None) -> 
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     w = record.get("workflow") if isinstance(record, dict) else None
-    result = module.validate_workflow(w, True, project)
+    result = module.validate_workflow(w, True, project if project is not None else path.parent)
     issues = [Issue("workflow.invalid", "fail", message, str(path)) for message in result["errors"]]
     issues += [Issue("workflow.limitation", "warn", message, str(path)) for message in result["warnings"]]
     return issues, w.get("delivery_stage") if isinstance(w, dict) else None

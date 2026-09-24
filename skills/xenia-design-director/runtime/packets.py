@@ -112,7 +112,8 @@ def build_context_packet(root: str | Path, files: Iterable[Any], objective: str,
                          constraints: Any, output_contract: Any, checks: Any,
                          *, byte_budget: int = 64_000, target_tokens: int = 8_000,
                          ceiling_tokens: int = 16_000, tokenizer: Optional[Callable[[str], int]] = None,
-                         tokenizer_name: str | None = None) -> dict[str, Any]:
+                         tokenizer_name: str | None = None,
+                         quality_authorization: Optional[Mapping[str, Any]] = None) -> dict[str, Any]:
     """Build a reproducible packet from explicit project-relative file slices."""
     if not isinstance(objective, str) or not objective.strip():
         raise PacketError("objective must be non-empty text")
@@ -159,6 +160,11 @@ def build_context_packet(root: str | Path, files: Iterable[Any], objective: str,
                     "token_count_scope": _TOKEN_COUNT_SCOPE,
                     "tokenizer": tokenizer_name or ("custom" if tokenizer is not None else "unavailable")},
     }
+    if quality_authorization is not None:
+        selected = quality_authorization.get("model") if isinstance(quality_authorization, Mapping) else None
+        if not _quality_authorized(quality_authorization, selected):
+            raise PacketError("quality authorization requires explicit model approval and rationale")
+        packet["quality_authorization"] = dict(quality_authorization)
     if tokenizer is not None:
         count = tokenizer(_canonical_json(model_visible_payload(packet)))
         if type(count) is not int or count < 0:
@@ -180,17 +186,24 @@ def packet_hash(packet: Mapping[str, Any]) -> str:
     return _digest(value)
 
 
+def _quality_authorized(authority: Any, model: Any) -> bool:
+    """Match explicit host-owned authorization; snippets and preferences are not authority."""
+    aliases = {"luna": "gpt-5.6-luna", "terra": "gpt-5.6-terra", "frontier": "gpt-5.6-sol"}
+    if not isinstance(authority, Mapping) or not isinstance(model, str):
+        return False
+    selected = authority.get("model")
+    return (authority.get("approved") is True and isinstance(selected, str)
+            and aliases.get(selected, selected) == aliases.get(model, model)
+            and isinstance(authority.get("rationale"), str)
+            and bool(authority["rationale"].strip()))
+
+
 def choose_route(*, task: str = "bounded coding", requested_model: Optional[str] = None,
                  requested_effort: str = "low", frontier_failure: Optional[str] = None,
                  execution_class: str = "host", host_tool: bool = False,
                  quality_authorization: Optional[Mapping[str, Any]] = None) -> RoutingDecision:
     """Route by capability; preserve legacy policy unless quality is explicitly authorized."""
-    quality_authorized = (isinstance(quality_authorization, Mapping)
-        and quality_authorization.get("approved") is True
-        and isinstance(requested_model, str)
-        and quality_authorization.get("model") == requested_model
-        and isinstance(quality_authorization.get("rationale"), str)
-        and bool(quality_authorization["rationale"].strip()))
+    quality_authorized = _quality_authorized(quality_authorization, requested_model)
     if quality_authorization is not None and not quality_authorized:
         raise AdapterError("quality authorization must explicitly approve this model with a rationale")
     design_judgment = task in {"art-direction", "visual-critique", "design-diagnosis"}
@@ -356,8 +369,9 @@ def _validate_request(request: ModelRequest) -> None:
     if not isinstance(request.requested_model, str) or not request.requested_model.strip():
         raise AdapterError("requested model must be explicit")
     if request.requested_model in {"astra", "sol", "frontier", "gpt-6-astra", "gpt-5.6-sol"}:
-        if not isinstance(request.failure_record, str) or not request.failure_record.strip():
-            raise AdapterError("frontier request requires a recorded primary-route failure")
+        authorized = _quality_authorized(request.packet.get("quality_authorization"), request.requested_model)
+        if (not isinstance(request.failure_record, str) or not request.failure_record.strip()) and not authorized:
+            raise AdapterError("frontier request requires a recorded primary-route failure or explicit quality authorization")
     if type(request.max_output_tokens) is not int or not 1 <= request.max_output_tokens <= 16384:
         raise AdapterError("max_output_tokens must be an integer between 1 and 16384")
     if type(request.max_output_bytes) is not int or not 1 <= request.max_output_bytes <= 1048576:

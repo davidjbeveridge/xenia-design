@@ -52,7 +52,7 @@ class NamespaceMigrationTests(unittest.TestCase):
     def test_xenia_manifest_has_alias_and_complete_dependency_closure(self) -> None:
         manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["name"], "xenia-design")
-        self.assertEqual(manifest["version"], "3.0.0")
+        self.assertEqual(manifest["version"], "3.1.0")
         self.assertEqual(manifest["primary_skill"], "xenia")
         self.assertIn("xenia", manifest["skills"])
         self.assertTrue(manifest["implicit_invocation"]["xenia"])
@@ -349,11 +349,11 @@ class PackagingTests(unittest.TestCase):
         result = run(PYTHON, ROOT / "validate_suite.py", "--json")
         report = json.loads(result.stdout)
         self.assertTrue(report["valid"])
-        self.assertEqual(report["summary"]["skills"], 19)
+        self.assertEqual(report["summary"]["skills"], 24)
 
     def test_installer_expands_director_dependencies(self) -> None:
         result = run(PYTHON, ROOT / "install.py", "--target", "codex-repo", "--repo", "/tmp/example-project", "--skills", "xenia-design-director", "--dry-run")
-        self.assertIn("skills selected: 18", result.stdout)
+        self.assertIn("skills selected: 23", result.stdout)
         self.assertIn("xenia-design-director", result.stdout)
         self.assertIn("xenia-creative-seeds", result.stdout)
 
