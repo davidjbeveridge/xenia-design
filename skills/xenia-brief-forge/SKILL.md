@@ -60,3 +60,9 @@ When extending a mature product, `creative_direction.mode` must be `system-exten
 The validated JSON is the source of truth. The rendered Markdown is for human review. Pass the JSON—not a loose conversational summary—to the implementer and critic.
 
 Read [references/brief-guide.md](references/brief-guide.md) for field-level guidance.
+
+## Discovery and delivery-stage handoff
+
+Consume the discovery/research question-and-evidence map, selected naming and metaphor decisions where relevant, actual visual studies, user feedback, and protected qualities before finalizing the executable brief. Message strategy happens before layout; copy polish remains a final pass. Reference `visual-design-run.json.workflow` for mode, stage, approval, asset status, and evidence rather than maintaining a second decision authority.
+
+Do not finalize Studio implementation from a proposed selection. Concepts can be presented with labeled media placeholders and replacement briefs, but they cannot claim production readiness. Record which facts, system rules, and chosen strengths are fixed versus which parameters remain open to refinement. The production compiler's workflow validation checks those handoffs alongside this brief's existing validation.

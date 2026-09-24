@@ -50,3 +50,7 @@ Retain a silent functional fallback and reduced-motion/touch behavior.
 
 This skill preserves artifacts and metadata only. It does not run application
 code, renderers, uploads, publishing, or external providers.
+
+## Studio concept studies and controlled refinement
+
+The director chooses the working mode and next decision. Show enough actual visual/media evidence to judge the direction without building every candidate fully. Respect requested concept counts. Record feedback text separately from interpretations, retain unselected strong branches, and vary only unresolved parameters after selection. Archives must include source versions, bank hashes, render state, and actual files: seed replay alone does not reproduce model output. Concept placeholders must be labeled and include replacement briefs. Approval of a still does not approve a motion treatment that has not been played.

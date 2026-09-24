@@ -81,3 +81,9 @@ Return:
 - Linter findings resolved or consciously retained.
 - Viewports and states rechecked.
 - Unresolved claims or missing product facts.
+
+## 3.1: early message strategy, then final visible-copy polish
+
+Discovery establishes audience questions, supported answers, proof, message order, intended outcomes, and voice before layout commitment; it does not run this final polish pass early. At the final pass, discover installed writing skills and project VOICE.md or equivalent canonical guidance and apply them to visible text. Do not replace established voice rules with a parallel style guide.
+
+Use no unnecessary words, not the fewest possible words. Preserve useful explanation, specificity, rhythm, personality, and audience-appropriate technical terms. Remove invented shorthand, unexplained internal codes, unsupported swagger, vague promises, and redundant headings/explanations. Conventional labels usually beat clever names for critical actions. Confirm what happens next and provide contextual later opportunities without pressuring an explicit opt-out. Re-render after every substantive copy change and verify line breaks, fit, and reading order across delivery sizes.

@@ -182,19 +182,33 @@ def packet_hash(packet: Mapping[str, Any]) -> str:
 
 def choose_route(*, task: str = "bounded coding", requested_model: Optional[str] = None,
                  requested_effort: str = "low", frontier_failure: Optional[str] = None,
-                 execution_class: str = "host", host_tool: bool = False) -> RoutingDecision:
-    """Apply the explicit cheap-model policy; frontier requires recorded failure."""
+                 execution_class: str = "host", host_tool: bool = False,
+                 quality_authorization: Optional[Mapping[str, Any]] = None) -> RoutingDecision:
+    """Route by capability; preserve legacy policy unless quality is explicitly authorized."""
+    quality_authorized = (isinstance(quality_authorization, Mapping)
+        and quality_authorization.get("approved") is True
+        and isinstance(requested_model, str)
+        and quality_authorization.get("model") == requested_model
+        and isinstance(quality_authorization.get("rationale"), str)
+        and bool(quality_authorization["rationale"].strip()))
+    if quality_authorization is not None and not quality_authorized:
+        raise AdapterError("quality authorization must explicitly approve this model with a rationale")
+    design_judgment = task in {"art-direction", "visual-critique", "design-diagnosis"}
+    if design_judgment and requested_effort == "low":
+        requested_effort = "high"
+    if quality_authorized and requested_effort == "low":
+        requested_effort = "high"
     if execution_class not in {"host", "local"}:
         raise AdapterError("routing execution class must be host or local")
     if host_tool:
         if execution_class != "host" or not isinstance(requested_model, str) or not requested_model.startswith("media-provider:") or not requested_model[len("media-provider:"):].strip():
             raise AdapterError("host-tool route requires an explicit media-provider identifier")
         return RoutingDecision("host-tool", requested_model, requested_effort, "explicit registered host tool", frontier_failure)
-    if task in {"judgment", "architecture", "review"}:
+    if task in {"judgment", "architecture", "review", "art-direction", "visual-critique", "design-diagnosis"}:
         model, route, reason = "terra", "judgment", "judgment task"
     elif task == "frontier":
-        if not frontier_failure:
-            raise AdapterError("frontier route requires an explicit recorded failure")
+        if not frontier_failure and not quality_authorized:
+            raise AdapterError("frontier route requires an explicit recorded failure or quality authorization")
         model, route, reason = "frontier", "frontier", "explicit primary-route failure"
     elif task in {"bounded coding", "coding", "implementation"}:
         model, route, reason = "luna", "bounded", "bounded coding task"
@@ -211,8 +225,10 @@ def choose_route(*, task: str = "bounded coding", requested_model: Optional[str]
     actual = aliases.get(actual, actual)
     known = {"gpt-5.6-luna", "gpt-5.6-terra", "gpt-5.6-sol", "gpt-6-astra"}
     if actual not in known: raise AdapterError(f"unknown model: {actual}")
-    if actual in {"gpt-5.6-sol", "gpt-6-astra"} and not frontier_failure:
+    if actual in {"gpt-5.6-sol", "gpt-6-astra"} and not frontier_failure and not quality_authorized:
         raise AdapterError("frontier route requires an explicit recorded failure")
+    if quality_authorized:
+        reason = "explicit quality authorization: " + quality_authorization["rationale"]
     return RoutingDecision(route, actual, requested_effort, reason, frontier_failure)
 
 

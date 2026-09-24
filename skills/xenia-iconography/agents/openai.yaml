@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xenia Iconography"
+  short_description: "Iconography for purposeful visual design"
+  default_prompt: "Use $xenia-iconography for the relevant part of this design task."
+policy:
+  allow_implicit_invocation: false

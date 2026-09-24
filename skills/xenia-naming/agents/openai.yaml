@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xenia Naming"
+  short_description: "Naming for purposeful visual design"
+  default_prompt: "Use $xenia-naming for the relevant part of this design task."
+policy:
+  allow_implicit_invocation: false

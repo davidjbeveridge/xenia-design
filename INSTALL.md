@@ -100,3 +100,7 @@ python3 scripts/verify_runtime.py --node /path/to/node --node-modules-root /path
 ```
 
 Before `--force`, copy the exact selected skill directories to a backup outside skill discovery and record their hashes. Manual uninstall means moving only those selected directories out of discovery. Manual rollback means restoring those exact backup copies and checking their hashes, while leaving unrelated skills and project `.visual-design/` data intact. The installer has no automatic uninstall or rollback command. Temporary external-project tests cover copy, selective dependency closure, upgrade isolation and this manual backup/restore procedure; they do not prove a live client reload or cross-platform release.
+
+## Updating to 3.1
+
+Use the existing installer/update procedure from the checked-out 3.1 branch or eventual release. The manifest includes five additional specialists in the `$xenia` closure. Preserve client project contracts, approved brand systems, provider preferences, and writing guidance. New workflow records are additive; historical runbooks do not require migration to remain readable. See [release notes](docs/RELEASE-3.1.0.md) for mode and verification changes.
