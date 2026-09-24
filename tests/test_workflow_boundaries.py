@@ -7,11 +7,12 @@ import subprocess
 import sys
 import tempfile
 import unittest
-from test_design_workflow import W, WorkflowTests, load, ROOT
+import test_design_workflow as workflow_fixtures
+W, load, ROOT = workflow_fixtures.W, workflow_fixtures.load, workflow_fixtures.ROOT
 
 class WorkflowBoundaryTests(unittest.TestCase):
     def complete(self, temp, **kwargs):
-        return WorkflowTests().complete(temp, **kwargs)
+        return workflow_fixtures.WorkflowTests().complete(temp, **kwargs)
 
     def test_malformed_nested_values_return_errors(self):
         for key, value in [('scope', []), ('schema_version', True), ('media', []), ('evidence', {}), ('selection', []), ('quality', []), ('budget', None)]:

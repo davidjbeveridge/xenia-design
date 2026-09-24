@@ -345,10 +345,15 @@ def status_for(issues: list[Issue], strict: bool) -> str:
 
 
 def markdown_report(result: dict[str, Any]) -> str:
+    delivery_stage = result.get("delivery_stage")
+    stage_note = (f"**Delivery stage:** {delivery_stage}. This is not production readiness."
+                  if delivery_stage in {"concept", "prototype"}
+                  else f"**Delivery stage:** {delivery_stage or 'not declared (legacy record)'}")
     lines = [
         "# Production design gate",
         "",
         f"**Status:** {result['status']}",
+        stage_note,
         f"**Critic score:** {result['critic_score'] if result['critic_score'] is not None else 'not supplied'}",
         f"**Functional checks:** {result['functional']['passed']}/{result['functional']['total']} passed",
         "",

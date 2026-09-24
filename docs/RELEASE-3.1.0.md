@@ -29,3 +29,7 @@ Full final verification for new runs adds `--workflow-record visual-design-run.j
 ## Validation
 
 The release adds executable tests for Studio selection, Autopilot, local fixes, placeholder boundaries, stale/uninspected evidence, rights/status, scoped feedback, source hashes, score integrity, protected regressions, modality evidence, sampler replay/diversity/conflicts, legacy records, manifest closure, gate integration, and quality-first authorization. Existing regression tests must continue to pass. Automated tests verify contracts, not creative outcomes; comparative human/agent artifact evaluations remain necessary for claims of design improvement.
+
+## Test environment and limits
+
+CI installs Pillow, python-docx, FFmpeg, and Playwright/Chromium and runs real browser, media, document, installer, and workflow tests. Native slide-export integration additionally needs a separately configured `@oai/artifact-tool` package. Those two optional integration tests explicitly skip when that package is absent; the missing-package rejection path is tested and remains blocking. A skip is not evidence that native slide rendering passed. Behavioral evaluation scenarios are supplied for host/human evaluation, not represented as completed creative benchmarks.

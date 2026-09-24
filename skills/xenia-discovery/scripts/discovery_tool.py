@@ -144,9 +144,9 @@ def validate_workflow(w, final=False, root=None):
             errors.append('asset rights must be explicit')
         if asset.get('status') == 'placeholder' and (not asset.get('label') or not asset.get('replacement_brief')):
             errors.append('placeholder needs a label and replacement brief: ' + asset['id'])
-        if final and stage == 'production':
-            if asset.get('required') and asset.get('status') != 'ready':
-                errors.append('required production asset is unfinished: ' + asset['id'])
+        if final and stage == 'production' and not review_only:
+            if asset.get('status') == 'placeholder' or (asset.get('required') and asset.get('status') != 'ready'):
+                errors.append('production asset is unfinished: ' + asset['id'])
             if asset.get('status') != 'omitted' and asset.get('rights') != 'cleared':
                 errors.append('production asset rights are not cleared: ' + asset['id'])
         if final and asset.get('status') in ('ready', 'placeholder'):

@@ -170,7 +170,7 @@ def validate(record: dict[str, Any], final: bool) -> dict[str, list[str]]:
         errors.append("task must be an object")
         task = {}
     scope = task.get("scope")
-    if scope not in SCOPES:
+    if not isinstance(scope, str) or scope not in SCOPES:
         errors.append(f"task.scope must be one of {sorted(SCOPES)}")
     for field, allowed in (
         ("ambition", AMBITIONS),
