@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import importlib.util
 import json
 import sys
 from collections import Counter
@@ -39,6 +40,9 @@ class Issue:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--workflow-record", type=Path)
+    parser.add_argument("--require-workflow", action="store_true")
+    parser.add_argument("--project", type=Path)
     parser.add_argument("--brief-validation", type=Path)
     parser.add_argument("--inspect", type=Path, action="append", default=[])
     parser.add_argument("--critic", type=Path)
@@ -341,10 +345,15 @@ def status_for(issues: list[Issue], strict: bool) -> str:
 
 
 def markdown_report(result: dict[str, Any]) -> str:
+    delivery_stage = result.get("delivery_stage")
+    stage_note = (f"**Delivery stage:** {delivery_stage}. This is not production readiness."
+                  if delivery_stage in {"concept", "prototype"}
+                  else f"**Delivery stage:** {delivery_stage or 'not declared (legacy record)'}")
     lines = [
         "# Production design gate",
         "",
         f"**Status:** {result['status']}",
+        stage_note,
         f"**Critic score:** {result['critic_score'] if result['critic_score'] is not None else 'not supplied'}",
         f"**Functional checks:** {result['functional']['passed']}/{result['functional']['total']} passed",
         "",
@@ -380,6 +389,21 @@ def markdown_report(result: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
+def workflow_issues(path: Path | None, required: bool, project: Path | None) -> tuple[list[Issue], str | None]:
+    if path is None:
+        return ([Issue("workflow.missing", "fail", "Required workflow record is missing.", "workflow")] if required else []), None
+    record = read_json(path, "workflow record")
+    helper = Path(__file__).resolve().parents[2] / "xenia-discovery" / "scripts" / "discovery_tool.py"
+    spec = importlib.util.spec_from_file_location("xenia_workflow", helper)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    w = record.get("workflow") if isinstance(record, dict) else None
+    result = module.validate_workflow(w, True, project if project is not None else path.parent)
+    issues = [Issue("workflow.invalid", "fail", message, str(path)) for message in result["errors"]]
+    issues += [Issue("workflow.limitation", "warn", message, str(path)) for message in result["warnings"]]
+    return issues, w.get("delivery_stage") if isinstance(w, dict) else None
+
+
 def main() -> int:
     args = parse_args()
     if not 0 <= args.critic_threshold <= 10:
@@ -403,11 +427,14 @@ def main() -> int:
 
     waivers = load_waivers(args.waivers)
     apply_waivers(issues, waivers)
+    workflow_findings, delivery_stage = workflow_issues(args.workflow_record, args.require_workflow, args.project)
+    issues.extend(workflow_findings)  # Integrity failures cannot be waived into verified approval.
     status = status_for(issues, args.strict)
     active = [issue for issue in issues if not issue.waived]
     result = {
         "schema_version": 1,
         "kind": "xenia-production-gate",
+        "delivery_stage": delivery_stage,
         "status": status,
         "strict": args.strict,
         "critic_score": critic_score,

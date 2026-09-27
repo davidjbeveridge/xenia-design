@@ -370,7 +370,7 @@ class Runtime:
             self._finalize_attempt(state, old or {})
             attempts = (old or {}).get("attempts", 0) + 1
             if attempts > stage["budget"]["max_attempts"]: raise ValueError("stage attempt budget exhausted")
-            decision = choose_route(task=routing_task, requested_model=model, requested_effort=effort,
+            decision = choose_route(quality_authorization=packet.get("quality_authorization"), task=routing_task, requested_model=model, requested_effort=effort,
                                     frontier_failure=failure_record, execution_class=stage["execution_class"],
                                     host_tool=packet.get("kind") == "host-media-generation")
             request = HostAdapter().emit_request(packet, model=decision.requested_model, effort=decision.requested_effort, max_output_tokens=max_output_tokens,

@@ -127,5 +127,56 @@
     "novel navigation may require excessive explanation",
     "minimalism may hide necessary context",
     "the tension may read as inconsistency rather than intent"
+  ],
+  "premise": [
+    "make the outcome tangible",
+    "reveal the mechanism",
+    "show the human context",
+    "resolve a meaningful contrast",
+    "follow a transformation",
+    "make complexity legible",
+    "invite a useful experiment",
+    "foreground credible evidence"
+  ],
+  "content_opening": [
+    "outcome then mechanism then proof",
+    "problem then demonstration then choice",
+    "evidence then explanation then action",
+    "human situation then process then result",
+    "interactive example then interpretation",
+    "comparison then tradeoffs then decision"
+  ],
+  "audience_role": [
+    "observer",
+    "explorer",
+    "comparer",
+    "participant",
+    "editor",
+    "guided reader"
+  ],
+  "metaphor_strategy": [
+    "literal product example",
+    "concrete object analogy",
+    "choreographed activity",
+    "abstract relationship",
+    "environmental association",
+    "diagram of the real process"
+  ],
+  "media_strategy": [
+    "documentary photography led",
+    "product demonstration led",
+    "illustrated visual narrative",
+    "typographic and editorial",
+    "spatial object or environment",
+    "cinematic footage sequence",
+    "information visualization led"
+  ],
+  "continuity": [
+    "shared spatial anchor",
+    "visual rhythm across panels",
+    "continuous transformation",
+    "progressive focus",
+    "recurring human perspective",
+    "cause and effect sequence"
   ]
 }

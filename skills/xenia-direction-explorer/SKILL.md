@@ -1,93 +1,30 @@
 ---
 name: xenia-direction-explorer
-description: Generates multiple materially different visual directions before implementation. Use for greenfield products, broad redesigns, concept exploration, art direction, or when a design feels generic and needs a stronger point of view. It combines external entropy with a deterministic direction matrix, then turns the strongest candidates into developed creative directions. Do not use for routine extensions inside a mature design system unless the user explicitly invites divergence.
+description: Generate broad seeded concept pools and select materially distinct visual directions before implementation. Explore premise, content arrangement, metaphor, media, and behavior rather than cosmetic variations.
 license: MIT
-compatibility: Requires Python 3.9+ for the bundled matrix generator. Uses xenia-creative-seeds when installed as a sibling skill.
 metadata:
   suite: xenia-design
-  version: "1.0.0"
-  role: design-technique
+  version: "3.1.0"
 ---
 
-# Xenia Design Direction Explorer
+# Xenia Direction Explorer
 
-Go broad before deep. Produce different design ideas, not cosmetic variants of one idea.
+Go broad before deep. Read the actual brief, identity invariants, audience questions, intended outcome, content, platform, constraints, and explicit dislikes. Fixed facts are never randomized. Constrained extensions and focused fixes keep their shorter route unless divergence was invited.
 
-## Inputs
+Use `xenia-creative-seeds` for real entropy. The local `scripts/direction_matrix.py` accepts existing --count/--seed/--lock/--exclude/--format options and adds --pool-size and --min-distance. Record the emitted seed, axis-bank hash, sampled inputs, and rejected/selected candidates. A seed replays sampling, not the model's complete creative output.
 
-Collect or infer:
+Generate a broad concise inventory before prose treatments. For substantial exploration, 24-60 useful candidate ideas is a starting budget; stop when new candidates repeat rather than expand the space. Expand premise, content opening/sequence, arrangement, visitor role, metaphor, media, continuity, scale, and behavior. Styling supports those choices. Use `xenia-visual-metaphor` and `xenia-ambition-amplifier` to interpret promising stimuli.
 
-- Product or artifact purpose.
-- Primary audience and job.
-- Surface and platform.
-- Required content, states, and interactions.
-- Existing brand/design constraints.
-- Emotional target.
-- Feasibility and accessibility constraints.
-- Explicit dislikes and clichés to avoid.
+The sampler selects for distance on meaningful axes, rejects contradictory constraints, and reports unsatisfiable diversity rather than silently weakening it. This is a coverage aid, not semantic or aesthetic proof. Manually reject concepts with the same underlying arrangement despite different labels.
 
-For an established product, extract identity invariants first. A broad experiential request allows invention within them; do not equate strict identity with low ambition. Constrained routine extensions return to the existing system without broad exploration.
+Develop a manageable shortlist, honoring the requested count. Each treatment needs a core idea, real content hierarchy, composition, material/type/image strategy, encounter/behavior, meaningful tension, risks, and a defining visual proof. Do not fill pages with adjectives or make every candidate a full production build.
 
-## Deterministic exploration
+Use `xenia-experience-lab` to show the differences. Compare product/audience fit, distinctiveness, clarity, emotional force, extensibility, feasibility, conceptual ambition and sensory craft. No weighted average excuses a serious flaw. In Studio preserve alternatives and obtain selection/delegation; in Autopilot select within authority. Never merge incompatible ideas into a collage.
 
-1. Generate an external seed with the sibling `xenia-creative-seeds` script, or supply a stable seed from the task:
+During refinement, lock selected strengths and mutate only open axes. Preserve exact favored variants; incorporate a trait only when it belongs to the coherent selected direction. Hand the selected studies and decisions to the ambition amplifier when needed, then brief forge. Keep random stimuli out of public copy and labels.
 
-   ```bash
-   python ../xenia-creative-seeds/scripts/seedkit.py string --length 64 --format json
-   ```
+Example:
 
-2. Generate a budgeted set of stimuli, then usually develop 4–6 treatments for showcase/frontier work or 2–3 hypotheses otherwise. The matrix count is not a requirement to develop every sample:
-
-   ```bash
-   python scripts/direction_matrix.py --count 6 --seed '<seed>' --format json > directions.json
-   ```
-
-3. Use `--lock axis=value` for hard art-direction constraints and `--exclude axis=value` for known dislikes.
-
-The matrix is a stimulus, not a finished design. Do not expose random words or arbitrary axis labels in the final interface. For a showcase concept, pair its output with broad ordinary inputs and behavior/mechanism inputs from `xenia-ambition-amplifier`; their contribution must affect the concept, not merely decorate its explanation.
-
-## Expand each skeleton
-
-For each candidate, write enough to establish a viable experience. A short premise is useful for comparison; a developed treatment may need 400–900 words or more. Do not pad a complete idea, and do not cut a strong idea into an elevator pitch. Cover:
-
-1. **Core idea:** the one sentence a designer would remember.
-2. **Composition:** how the surface is organized; avoid default hero-left/art-right and repeated card grids unless justified.
-3. **Material and type:** texture, shape language, typography character, color strategy, and image language.
-4. **Encounter and behavior:** what the visitor sees or does, what changes or becomes apparent, and what remains continuous.
-5. **Tension:** the deliberately unusual pairing that keeps the result off the median.
-6. **Risk:** what could make it tacky, confusing, inaccessible, expensive, or merely a conventional page with an effect added.
-
-Reject candidates that differ only by palette, font, border radius, or illustration style.
-
-## Score and select
-
-Score 1-10 on:
-
-- Product fit.
-- Differentiation.
-- Usability and hierarchy.
-- Feasibility.
-- Emotional fit.
-- Extensibility into a coherent system.
-- Conceptual ambition: whether the artifact changes the visitor’s experience rather than merely its styling.
-- Sensory-production ambition: whether its material, light, scale, and behavior could become exceptional with craft.
-
-Default weighted selection: product fit 25%, differentiation 15%, usability 15%, feasibility 10%, emotional fit 10%, extensibility 5%, conceptual ambition 10%, sensory-production ambition 10%. Do not select an ordinary option merely because its implementation is familiar; distinguish known blockers from untested assumptions.
-
-Select one direction in autopilot mode. Preserve strong alternatives as separate branches, especially user-favored experiments; incorporation into the winner is not a condition of retention. Do not combine incompatible ideas into a collage.
-
-## Output
-
-Return or save:
-
-- The seed.
-- Candidate skeletons.
-- Expanded directions.
-- Score table.
-- Selected direction.
-- Three specific anti-patterns to avoid.
-- The rationale for selection.
-
-For showcase or frontier work, hand the selected directions—not just one winner—to `xenia-ambition-amplifier` before convergence. Otherwise hand the selected direction to `xenia-brief-forge`.
-
-Read [references/direction-axes.md](references/direction-axes.md) when adjusting the matrix or diagnosing repetitive outputs.
+```sh
+python scripts/direction_matrix.py --count 4 --pool-size 48 --min-distance 3 --seed launch-1 --format json
+```

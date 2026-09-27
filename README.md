@@ -133,3 +133,9 @@ Back up customized installed skills before upgrading. Existing project contracts
 
 MIT licensed. Created by [David Beveridge](https://github.com/davidjbeveridge).<br>
 Research and integrated-project provenance: [NOTICE.md](NOTICE.md).
+
+## 3.1: Discover, Design, Deliver, Feedback
+
+Use Studio to explore and select together, or Autopilot for delegated complete execution. Xenia now includes discovery, design research, visual metaphor, naming, and iconography alongside its existing production skills. The sequence scales from a single component to cross-media identity without requiring every technique everywhere.
+
+See [the 3.1 release notes](docs/RELEASE-3.1.0.md) and [the director workflow](skills/xenia-design-director/references/workflow.md). Concepts, prototypes, and production deliverables carry distinct evidence and asset requirements. The installer still resolves the full `$xenia` dependency closure.

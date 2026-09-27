@@ -3,10 +3,19 @@
 from __future__ import annotations
 
 import argparse
+import importlib.util
 import json
 import sys
 from pathlib import Path
 from typing import Any
+
+
+def workflow_module():
+    path = Path(__file__).resolve().parents[2] / "xenia-discovery" / "scripts" / "discovery_tool.py"
+    spec = importlib.util.spec_from_file_location("xenia_workflow", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
 
 
 TEMPLATE = Path(__file__).resolve().parents[1] / "assets" / "run-record.template.json"
@@ -90,6 +99,9 @@ def initialize(
     ambition: str = "standard",
     experience_freedom: str = "constrained",
     identity_fidelity: str = "strict",
+    mode: str = "autopilot",
+    media: list[str] | None = None,
+    delivery_stage: str = "production",
 ) -> dict[str, Any]:
     record = read_object(TEMPLATE)
     record["task"] = {
@@ -126,6 +138,27 @@ def initialize(
             if technique["id"] == "fresh-context-critic":
                 continue
             technique.update({"status": "not-applicable", "rationale": "Critique-only route does not alter the artifact."})
+    record["workflow"] = workflow_module().initial(mode, media, delivery_stage, scope)
+    if scope not in {"focused-fix", "critique-only"}:
+        prefix = ["xenia-discovery"]
+        creative = scope in {"greenfield", "broad-redesign"} or broad_experience
+        if creative:
+            prefix += ["xenia-design-research", "naming-if-needed"]
+        offset = 1 if record["route"][0] == "existing-system-extraction" else 0
+        record["route"][offset:offset] = prefix
+        if creative:
+            meaning_index = record["route"].index("xenia-ambition-amplifier") + 1
+            record["route"].insert(meaning_index, "xenia-visual-metaphor")
+            index = record["route"].index("xenia-brief-forge")
+            record["route"][index:index] = ["concept-visualization", "studio-review-or-delegated-selection"]
+            # Media is concept-bearing before a full build, not only a late embellishment.
+            for name in ("xenia-image-enrichment", "xenia-motion-enrichment"):
+                if name in record["route"]:
+                    record["route"].remove(name)
+            index = record["route"].index("concept-visualization")
+            media_steps = [name for name in ("xenia-media-router", "xenia-image-enrichment", "xenia-iconography", "xenia-motion-enrichment") if name not in record["route"]]
+            record["route"][index:index] = media_steps
+        record["route"].append("user-feedback-and-iteration")
     return record
 
 
@@ -137,7 +170,7 @@ def validate(record: dict[str, Any], final: bool) -> dict[str, list[str]]:
         errors.append("task must be an object")
         task = {}
     scope = task.get("scope")
-    if scope not in SCOPES:
+    if not isinstance(scope, str) or scope not in SCOPES:
         errors.append(f"task.scope must be one of {sorted(SCOPES)}")
     for field, allowed in (
         ("ambition", AMBITIONS),
@@ -182,6 +215,10 @@ def validate(record: dict[str, Any], final: bool) -> dict[str, list[str]]:
         gate = record.get("gate")
         if not isinstance(gate, dict) or gate.get("status") not in {"PASS", "CONDITIONAL", "FAIL", "not-applicable"}:
             errors.append("final record gate.status must be PASS, CONDITIONAL, FAIL, or not-applicable")
+    if "workflow" in record:
+        result = workflow_module().validate_workflow(record["workflow"], final)
+        errors.extend(result["errors"])
+        warnings.extend(result["warnings"])
     return {"errors": errors, "warnings": warnings}
 
 
@@ -195,6 +232,9 @@ def main() -> int:
     init.add_argument("--ambition", choices=sorted(AMBITIONS), default="standard")
     init.add_argument("--experience-freedom", choices=sorted(EXPERIENCE_FREEDOMS), default="constrained")
     init.add_argument("--identity-fidelity", choices=sorted(IDENTITY_FIDELITIES), default="strict")
+    init.add_argument("--mode", choices=["studio", "autopilot"], default="autopilot")
+    init.add_argument("--medium", action="append", choices=sorted(workflow_module().MEDIA))
+    init.add_argument("--delivery-stage", choices=["concept", "prototype", "production"], default="production")
     init.add_argument("--out", type=Path)
     check = sub.add_parser("validate")
     check.add_argument("record", type=Path)
@@ -204,7 +244,7 @@ def main() -> int:
 
     try:
         if args.command == "init":
-            write_json(initialize(args.scope, args.task_id, args.summary, args.ambition, args.experience_freedom, args.identity_fidelity), args.out)
+            write_json(initialize(args.scope, args.task_id, args.summary, args.ambition, args.experience_freedom, args.identity_fidelity, args.mode, args.medium, args.delivery_stage), args.out)
             return 0
         record = read_object(args.record)
         result = validate(record, args.final)

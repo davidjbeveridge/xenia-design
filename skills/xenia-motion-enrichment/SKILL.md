@@ -1,80 +1,38 @@
 ---
 name: xenia-motion-enrichment
-description: Chooses the simplest appropriate motion technique—no motion, CSS/native animation, canvas/WebGL, or generated video—and integrates it with performance and reduced-motion safeguards. Use for animated focal graphics, material or physical effects, keyframe interpolation, scroll-scrub transitions, or interfaces whose state change needs stronger spatial continuity. Generated video is exceptional, not the default.
+description: Art-direct and integrate meaningful video, 2D motion, 3D, interactive media, and fluid transitions with accessible, performant alternatives. Use examples or visual metaphors instead of arbitrary movement.
 license: MIT
-compatibility: Generated motion may use any user-selected built-in skill, MCP capability, CLI, local renderer, or hosted video service. Deterministic inspection scripts require Python 3.9+ and optional ffmpeg/ffprobe.
 metadata:
   suite: xenia-design
-  version: "1.0.0"
-  role: design-technique
+  version: "3.1.0"
 ---
 
-# Xenia Motion Design Enrichment
+# Xenia Motion and Interactive Media
 
-Motion must explain, orient, reward, or embody. Decorative movement alone is not enough.
+Plan time and behavior as part of the whole experience. Motion can explain, orient, embody a metaphor, demonstrate, reward, or delight. It need not be subtle, but it must not compete with the message or block the primary task.
 
-## Choose the medium
+## Select treatments together
 
-Read [references/motion-decision.md](references/motion-decision.md).
+Read [the motion decision guide](references/motion-decision.md) and `xenia-visual-metaphor`. Compare recordings/product demos, supplied or licensed footage, generated video, code-native 2D transitions, and 3D scenes. None is mandatory; no medium wins merely because it is easier to produce. A static treatment is valid where it serves the brief.
 
-Use, in order of preference:
+For each moment specify meaning/example, trigger, anchored elements, start/end/intermediate states, duration/easing, continuity, interruption/reversal, playback/loop, user control, reduced-motion and silent alternatives, touch/keyboard behavior, poster/loading/failure, performance budget, and success evidence. Reuse `assets/motion-brief.template.json` and add relevant source/rights and delivery-stage fields.
 
-1. No motion when state is already clear.
-2. CSS/native transitions for opacity, position, scale, color, and simple geometry.
-3. SVG/canvas/WebGL for interactive procedural graphics.
-4. Generated video for complex physical motion, fluid/material effects, cinematic transformation, or interpolation between designed keyframes that would be costly or implausible in code.
+## Video and generation
 
-Do not use generated video for buttons, menus, form state, charts, focus, loading indicators, or ordinary navigation.
+Read `xenia-media-router`; discover verified video capability separately from image capability. Respect explicit provider, auth, cost, upload/privacy and rights constraints. Use generation for a fitting example or metaphor, not only when code is impossible. Use recorded/supplied/stock video where stronger. Design the still composition and storyboard first; keep objects, camera, lighting, material, scale, and background coherent. Preserve actual final/initial frames when chaining shots.
 
-## Motion brief
+Integrate with explicit playback or user-driven time such as scroll/scrub/pointer where appropriate. A video cannot render arbitrary viewpoints merely because pointer movement is available. Choose prerecorded viewpoints, compositing, or a real 3D scene when needed. Clamp time, wait for metadata, handle seeking/buffering and unsupported autoplay, provide nonscrub navigation, and suspend offscreen work. Do not trap scrolling or hide information when media fails.
 
-For each motion moment, specify:
+If production capability/footage is missing, show a labeled representative poster or storyboard with intended sequence, duration, aspect, interaction, mobile/reduced-motion treatment, and replacement instructions. Do not fake a working player. A completed concept is not completed footage.
 
-- User action or system event.
-- What changes and what remains anchored.
-- Communication purpose.
-- Start and end states.
-- Duration, easing, and interruption behavior.
-- Loop behavior, if any.
-- Reduced-motion alternative.
-- Loading and poster behavior.
-- Performance budget.
-- Success evidence.
+## 3D and coordinated motion
 
-Use `assets/motion-brief.template.json`.
+Use a coherent metaphor/example, designed camera/light/materials, purposeful choreography, and meaningful interaction rather than a random rotating primitive. For web, Three.js and GSAP/ScrollTrigger are available techniques; inspect installed versions and official documentation. Prefer existing project tools when suitable. For native, print, slides, and video use medium-appropriate equivalents rather than forcing a web stack.
 
-## Generated animated graphics
+Coordinate 2D and 3D emphasis for headings, keywords, navigation, and calls to action as a hierarchy. Plan rest and transitions between sections/states. Handle resize, touch, keyboard, interruption, teardown, disposed GPU resources, GPU/context failure, and reduced motion. Keep controls and text semantic and code-native. Delight may be precise feedback rather than movement everywhere.
 
-When generated video is justified:
+## Verify actual time
 
-1. Resolve the video provider through `xenia-media-router`. The explicit current request wins, followed by project and user preferences. Verify support for video, references, duration, format, rights, and billing/auth separately.
-2. If the selected capability is unavailable, stop at a production-ready motion brief or offer an available alternative when the user needs the asset unblocked. Do not claim an image provider supports video without checking.
-3. Design the still composition first.
-4. Generate or capture a clean initial frame.
-5. Specify physical action, camera stability, material behavior, loop point, and background strategy.
-6. For transparent-looking overlays, use a solid key background or a matting workflow. For refraction or reflected light, render over the intended environment before matting when the effect depends on that environment.
-7. Inspect frames, not only playback. Use the deterministic tools below.
-8. Export a poster frame and a reduced-motion still.
-9. Encode for the target platform and test decoding, autoplay policy, memory, and bandwidth.
+Use `scripts/video_tools.py probe` and `contact-sheet` for deterministic checks, then inspect real playback and interactions. Stills do not prove timing, responsiveness, loop quality, or audio. Check first/middle/last, loop seams, artifacts, consistency, crops, fallback, decoding, CPU/GPU/bandwidth, and interruption. For sound use `xenia-music-enrichment` and actual listening evidence.
 
-## Keyframe interpolation and scroll scrubbing
-
-- Keep camera, object identity, lighting, scale, and background consistent between keyframes.
-- Seed each next segment from the actual final frame of the previous segment when continuity matters.
-- Map scroll or gesture progress deterministically to media time.
-- Clamp progress, debounce layout reads, and pause work offscreen.
-- Provide keyboard/nonscrub navigation and reduced-motion state changes.
-- Do not let a transition prevent direct access to content.
-
-## Deterministic inspection
-
-```bash
-python scripts/video_tools.py probe asset.mp4 --out probe.json
-python scripts/video_tools.py contact-sheet asset.mp4 --out contact-sheet.png --frames 12
-```
-
-`probe` requires `ffprobe`; `contact-sheet` requires both `ffprobe` and `ffmpeg`.
-
-## Verification
-
-Check first, middle, and last frames; loop seam; object consistency; text artifacts; alpha/key edges; poster frame; mobile crop; reduced motion; CPU/GPU load; and interaction interruption. Record why generated video was used instead of code.
+Record provider/interface, inputs, rights, prompt/source lineage, outputs, poster/reduced-motion assets, integration, and inspected evidence. Never report an unavailable playback/listening check as passed.

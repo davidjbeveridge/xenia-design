@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "mode": "autopilot",
+  "media": [
+    "web"
+  ],
+  "delivery_stage": "production",
+  "stage": "discover",
+  "scope": "greenfield",
+  "knowledge": [],
+  "research": [],
+  "metaphors": [],
+  "decisions": [],
+  "candidates": [],
+  "selection": {
+    "id": null,
+    "status": "open",
+    "source": null,
+    "protected": []
+  },
+  "assets": [],
+  "evidence": [],
+  "artifact_sources": [],
+  "checks": {},
+  "feedback": [],
+  "quality": {
+    "score": null,
+    "dimensions": {},
+    "severe_gaps": [],
+    "protected": [],
+    "cycles": [],
+    "requested_model": null,
+    "actual_model": null,
+    "requested_effort": null,
+    "actual_effort": null,
+    "isolation": "unknown"
+  },
+  "budget": {
+    "max_cycles": 6,
+    "target_score": 9.0
+  },
+  "invalidated": []
+}

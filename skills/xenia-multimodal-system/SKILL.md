@@ -36,7 +36,7 @@ Do not invent a logo, founder portrait, claims, licenses, or a visual direction 
 
 ## Establish or confirm a direction
 
-When a durable visual system is requested but no direction is selected, develop a set of materially distinct, high-fidelity directions before systemizing it. Six to nine is a useful range unless the user specifies another count. Each direction must be shown in at least two relevant collateral contexts; palette swatches and mood words alone are not directions.
+When a durable visual system is requested but no direction is selected, develop a set of materially distinct, high-fidelity directions before systemizing it. Honor the requested count; otherwise show a manageable, materially different visual shortlist sized to the decision. Each direction must be shown in at least two relevant collateral contexts; palette swatches and mood words alone are not directions.
 
 Capture selection in the decision record. Preserve the selected traits, explicit exclusions, and the reason for the choice. Do not average several directions into a safe, generic blend. If the user already selected or explicitly supplied a direction, document that decision and proceed.
 
@@ -86,3 +86,7 @@ For a complex or high-stakes system, obtain an independent visual audit and a fo
 ## Completion standard
 
 Call the work complete only when the entrypoint, manifest, system modules, asset registry, selected-modality templates, rendered evidence, harness playbooks, and production governance all agree. Explain what was actually rendered and validated; distinguish a reusable template from a live campaign, deployed site, or connected third-party workspace.
+
+## Shared four-stage workflow
+
+Use the director's Discover -> Design -> Deliver -> Feedback sequence and selected Studio/Autopilot mode. `xenia-discovery`, `xenia-design-research`, and `xenia-naming` establish incomplete brand facts and decisions without replacing supplied identity. Use `xenia-iconography` for coherent actual-size vector families. Respect explicitly requested counts and proportionate visual shortlists rather than imposing a fixed number of full identities. Require selection/delegation before adopting a durable identity. Labeled concept placeholders are not finished cross-media assets. Verify each actual medium, preserve canonical ownership, and recheck dependent artifacts after shared changes.

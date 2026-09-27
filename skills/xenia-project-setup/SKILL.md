@@ -63,3 +63,7 @@ python skills/xenia-project-setup/scripts/setup_tool.py check /path/to/project
 The project profile separates user-wide tool setup from project bootstrap. Keep preference, availability, authentication, and test status independent. Record choices as `confirmed`, `deferred`, or `open`; default privacy, spend, and publication gates to unapproved/unknown. A first-artifact smoke test needs suitable authentication and explicit cost approval; this skill never generates automatically.
 
 Adopt an existing `VISUAL_DESIGN_SYSTEM.md` and canonical assets; do not replace them. For media preferences, route to `xenia-media-router`. For a complete visual system, optionally route to `xenia-multimodal-system`. Setup evidence does not claim rendered, production, or live readiness.
+
+## Discovery is not tool setup
+
+For an incomplete audience, positioning, message, or brand brief, the design director routes to `xenia-discovery` and relevant research/naming specialists after setup. Do not turn environment onboarding into a brand questionnaire or replace the project's canonical identity. Capture operating mode and decision authority in the existing project contract only when agreed. One component or setup-only request does not require a full brand package.

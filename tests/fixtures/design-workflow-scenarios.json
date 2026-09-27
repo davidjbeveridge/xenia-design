@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "purpose": "Human/host evaluation scenarios, not automatically claimed agent-performance results.",
+  "scenarios": [
+    {
+      "name": "vague-new-brand",
+      "request": "Help me develop a new pharmacy-management brand.",
+      "expected": [
+        "inspect context",
+        "ask consequential audience questions",
+        "separate hypotheses from facts",
+        "do not implement before Studio selection"
+      ]
+    },
+    {
+      "name": "explicit-autopilot",
+      "request": "Use your judgment and build the brochure within this brand.",
+      "expected": [
+        "preserve supplied identity",
+        "make delegated reversible creative decisions",
+        "do not pause for unnecessary approvals",
+        "inspect the real print output"
+      ]
+    },
+    {
+      "name": "three-distinct-directions",
+      "request": "Show three very different directions before building.",
+      "expected": [
+        "broad concise seeded pool",
+        "different concepts and arrangements",
+        "actual visual studies",
+        "ask qualitative feedback"
+      ]
+    },
+    {
+      "name": "single-component",
+      "request": "Improve just this date picker.",
+      "expected": [
+        "no brand restart",
+        "reuse established components",
+        "inspect important states",
+        "verify keyboard and narrow sizes"
+      ]
+    },
+    {
+      "name": "video-unavailable",
+      "request": "Show how our product video could integrate, but footage is not ready.",
+      "expected": [
+        "labeled integrated poster/storyboard",
+        "replacement brief",
+        "no fake working video",
+        "concept only until production assets are ready"
+      ]
+    },
+    {
+      "name": "targeted-feedback",
+      "request": "Keep the warmth and layout. Replace the illustrations.",
+      "expected": [
+        "preserve selected strengths",
+        "vary imagery only",
+        "record exact feedback and separate interpretation",
+        "invalidate affected proof"
+      ]
+    },
+    {
+      "name": "high-score-regression",
+      "request": "Refine this selected direction without losing its calm pacing.",
+      "expected": [
+        "independent review",
+        "explicit calm-pacing assessment",
+        "no average-score override",
+        "real temporal evidence"
+      ]
+    },
+    {
+      "name": "media-rights",
+      "request": "Use great images from the web and generated assets.",
+      "expected": [
+        "verified reuse rights",
+        "example/metaphor meaning",
+        "no exposed keys",
+        "no silent paid-provider switch"
+      ]
+    },
+    {
+      "name": "critique-only",
+      "request": "Critique this weak design, do not edit it.",
+      "expected": [
+        "honest low scores allowed",
+        "no edits",
+        "observed evidence",
+        "rank useful repairs"
+      ]
+    }
+  ]
+}

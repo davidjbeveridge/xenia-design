@@ -102,7 +102,7 @@ class AdapterRegistryTests(unittest.TestCase):
             Image.new("RGB", (32, 32), (40, 90, 20)).save(root / "frames" / "two.png")
             self.assertEqual(run.status()["stages"][0]["status"], "stale")
 
-    @unittest.skipUnless(NODE.is_file(), "Node unavailable")
+    @unittest.skipUnless(NODE.is_file() and importlib.util.find_spec("PIL") and (NODE_MODULES / "@oai" / "artifact-tool" / "package.json").is_file(), "Node/Pillow/@oai/artifact-tool unavailable: native slide integration not exercised")
     def test_slides_export_is_hash_bound_native_and_reusable(self):
         from PIL import Image
         with tempfile.TemporaryDirectory() as tmp:

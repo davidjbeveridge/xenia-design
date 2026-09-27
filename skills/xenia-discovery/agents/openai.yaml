@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xenia Discovery"
+  short_description: "Discovery for purposeful visual design"
+  default_prompt: "Use $xenia-discovery for the relevant part of this design task."
+policy:
+  allow_implicit_invocation: false

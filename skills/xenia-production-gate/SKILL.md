@@ -92,3 +92,9 @@ If yes to the last question, fail the gate and fix them.
 Return the gate report, evidence locations, viewports/states checked, critic score, waived issues, intentional deviations, and the technique ledger. Do not say “pixel perfect” or “fully accessible” unless evidence supports those exact claims.
 
 Read [references/gate-criteria.md](references/gate-criteria.md) for issue codes and waiver format.
+
+## 3.1 stage-aware workflow verification
+
+New director runs also pass `--workflow-record visual-design-run.json --require-workflow --project .`. The compiler validates Studio selection/delegation, explicit delivery stage, scoped feedback invalidation, actual-source hashes, inspected evidence, required checks, quality gaps and protected regressions, and asset rights/status. It does not infer these from prose or a successful build. Legacy callers without this flag retain their existing contract.
+
+A concept can pass as a concept with labeled placeholders and replacement briefs; this does not produce a production PASS. Production blocks required placeholders, unknown rights, absent selection, stale/uninspected evidence, and unresolved serious defects. Workflow integrity failures cannot be waived into approval. Final reports include delivery stage and never imply publication. The no-required-inspect switch remains correct for non-web output, but real medium-native proof is still required.

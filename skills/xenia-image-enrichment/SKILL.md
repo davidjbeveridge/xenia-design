@@ -1,70 +1,24 @@
 ---
 name: xenia-image-enrichment
-description: Decides whether a visual design needs imagery, then specifies, generates, selects, and integrates purposeful assets such as product renders, illustrations, textures, scenes, diagrams, or transparent cutouts. Use when a design is visually thin, relies on generic CSS decoration, needs a memorable focal asset, or would communicate better through imagery. Do not generate images merely because an image tool exists; preserve code-native text, controls, charts, and interactions.
+description: Source, generate, art-direct, and integrate purposeful photographs, product examples, metaphor-based imagery, illustrations, textures, and icon families. Use early, not only as final decoration.
 license: MIT
-compatibility: Uses any user-selected built-in skill, MCP capability, CLI, local renderer, or hosted image service when available; otherwise produces an implementation-ready asset brief.
 metadata:
   suite: xenia-design
-  version: "1.0.0"
-  role: design-technique
+  version: "3.1.0"
 ---
 
-# Xenia Image Design Enrichment
+# Xenia Image Enrichment
 
-Use imagery to carry meaning, atmosphere, or product identity—not to hide weak layout.
+Use imagery generously where it adds comprehension, brand memory, atmosphere, or tangibility. Actively identify opportunities where a photograph, real product example, or meaningful illustration beats generic geometry. Do not add filler or obscure essential tasks.
 
-## Decide first
+Before choosing production, establish purpose, intended meaning, location, aspect/size, responsive crops, camera/light/material, style family, safe zones, accessibility, format/loading, and approval status. Use the existing `assets/image-brief-template.md`. Read `xenia-visual-metaphor` for central objects and motifs, and `xenia-iconography` for clean consistent vectors.
 
-Read [references/asset-decision.md](references/asset-decision.md). Apply this skill only when at least one role is explicit:
+Consider supplied assets, licensed libraries or public sources with verified terms, generated images, 3D renders, and diagrams. Reference discovery is not permission to republish. Keep source URL/creator/license, attribution, modification constraints, approved use, and replacement instructions. Generated people, workplaces, or screenshots must not be represented as real customer evidence. Never fabricate proof or rasterize functional UI, long copy, charts, navigation, or forms.
 
-- Explain a product, object, place, state, or process faster than prose.
-- Make a digital product feel tangible.
-- Establish a memorable world or atmosphere.
-- Provide a central visual object for composition.
-- Create a branded asset unavailable from existing sources.
-- Replace generic gradients, blobs, or coded patterns with something specific.
+Read `xenia-media-router` before generation. Discover built-in image tools, connected capabilities, installed renderers, and configured providers; preference, availability, capability, auth, rights, and cost are separate. Preserve explicit provider choices. Never reveal keys or silently fall back to a metered API. Missing capability yields a complete asset brief and an honest placeholder or authorized alternative.
 
-Skip when imagery would be filler, duplicate the copy, obscure task UI, create licensing uncertainty, or harm performance without compensating value.
+Generate family-consistent assets with practical framing, backgrounds, edges, transparent cutouts only where needed, and crop space. Verify depicted text where essential; prefer code-native text. References guide composition and material, not copying a protected identity. Keep source/prompts and derivative lineage.
 
-## Asset inventory
+Integrate through deliberate crop, edge treatment, light, background, size constraints, compression, responsive sources, alt/decorative status, and loading priority. Avoid washed-out overlays that destroy a crafted asset. Render actual contexts at relevant sizes and inspect focal subjects, text contrast, layout shifts, loading/failure, and coherence across the family.
 
-Before generation, list every asset with:
-
-- Purpose and page/state location.
-- Required content and exact text, if any text belongs inside the asset.
-- Aspect ratio and target rendered size.
-- Background: opaque, transparent, cutout, or environment-matched.
-- Lighting, camera, material, palette, and style relationship to the design brief.
-- Safe zones for overlaid UI.
-- Responsive crop behavior.
-- Accessibility text or decorative status.
-- File format, compression, and loading priority.
-
-Use `assets/image-brief-template.md`.
-
-## Generation rules
-
-1. Resolve the image provider through `xenia-media-router`. An explicit provider named in the current request wins; otherwise use the saved project or user preference. The built-in image-generation skill is the default when the client provides it, but any user-selected service is valid. Verify availability, capability, and billing/auth separately; never assume a provider is free or subscribed.
-2. Generate the visual asset separately from code-native UI whenever the asset must be reused, layered, cropped, or optimized.
-3. Ask for exact aspect ratio, clean edges, coherent lighting, and practical compositing.
-4. Request transparency only when the subject genuinely needs to layer into the UI.
-5. Generate a matching family for related assets; do not mix unrelated image styles.
-6. Avoid visible text in generated imagery unless that text belongs to the depicted object and exact rendering is essential. Verify it manually.
-7. Never rasterize functional UI, charts, navigation, forms, or long copy into an image.
-8. Do not imitate a living artist or copy a reference's protected identity. Use references for quality, composition, or material language.
-
-If the selected generator is unavailable, return the complete prompt and asset brief, then offer an available alternative only when needed to unblock the requested asset.
-
-## Integrate and verify
-
-- Match image edges, background, lighting, crop, radius, and shadow to the composition.
-- Avoid color overlays that wash out a deliberately rendered asset.
-- Generate or edit a better-fitting asset instead of forcing a poor crop.
-- Provide width/height or aspect-ratio constraints to prevent layout shift.
-- Use responsive sources and modern formats where supported.
-- Add meaningful alt text for informative assets; use empty alt for decorative assets.
-- Render at every relevant viewport. Inspect the focal crop, text contrast, loading behavior, and edge blending.
-
-## Output
-
-Return the asset inventory, prompts/briefs, generated file paths or tool results, integration changes, and evidence that each asset renders correctly. Record a skip rationale when no image is justified.
+Return the asset inventory, source/rights and prompt records, editable source where applicable, integrated outputs, and observed proof. Record purposeful skips. Concept placeholders need a representative image and replacement brief; production requires finished necessary assets or an explicitly approved complete alternative.

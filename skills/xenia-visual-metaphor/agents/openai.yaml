@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xenia Visual Metaphor"
+  short_description: "Visual Metaphor for purposeful visual design"
+  default_prompt: "Use $xenia-visual-metaphor for the relevant part of this design task."
+policy:
+  allow_implicit_invocation: false

@@ -1,22 +1,7 @@
-# Image decision rubric
+# Choose the asset for the meaning
 
-Score each proposed asset from 0-2 on:
+First name the audience job and visual role: literal example/proof, metaphor, orientation, product tangibility, or a specific supporting atmosphere. Compare plausible supplied, licensed, generated, illustrated, rendered, and typography-only treatments. Code is not preferred merely because it is convenient for the agent.
 
-- **Meaning:** communicates something the interface otherwise struggles to convey.
-- **Identity:** makes the product recognizably its own.
-- **Composition:** supports hierarchy or creates a useful focal point.
-- **Feasibility:** can be produced and integrated at sufficient quality.
-- **Performance:** value justifies file and rendering cost.
-- **Accessibility:** remains understandable with the asset unavailable.
+Use imagery generously when it earns its place; preserve quiet space and readable content. Check consistency of subject, crop, lighting, material, visual density, and cultural/category signals. Metaphorical imagery must not imply unsupported functionality, and generated scenes are not documentary proof.
 
-Generate or source the asset when the total is at least 8/12 and no category is zero. This is a decision aid, not an automatic rule.
-
-Prefer, in order:
-
-1. Existing approved brand/product assets.
-2. Original photography or illustrations supplied by the user.
-3. Licensed or public-domain material with verified rights.
-4. Generated assets with a clear brief and integration plan.
-5. Code-native graphics when they are semantically appropriate.
-
-Do not use a generic stock image or decorative gradient as a reflex.
+Research/source selection -> rights verification -> art direction -> production -> integration -> actual-size/context inspection. Keep reference-only assets separate from publishable assets. Unknown rights block production use; absence of a generator can still permit licensed stock or a transparent concept placeholder. Include precise replacement instructions and proof of integration rather than a dead placeholder box.

@@ -1,87 +1,26 @@
 ---
 name: xenia-critic-loop
-description: Runs a bounded visual-quality feedback loop using screenshots or rendered frames in a fresh context, separated from implementation code and prior rationale. Use when a design needs objective aesthetic critique, comparison against references, agency-level polish, or a scored repair plan. Deterministic diagnostics should run first; use this skill only for judgment that scripts cannot provide. It can be invoked directly for critique without editing.
+description: Run constructive design development and independent evidence-based visual critique with strong appropriate reasoning, protected strengths, honest quality thresholds, and resource-bounded repair.
 license: MIT
-compatibility: Needs rendered images and preferably a fresh-context subagent with vision. Python 3.9+ builds critic packets. Has a single-context fallback when subagents are unavailable.
 metadata:
   suite: xenia-design
-  version: "1.0.0"
-  role: design-technique
+  version: "3.1.0"
 ---
 
-# Xenia Visual Critic Loop
+# Xenia Critic Loop
 
-Judge the rendered result, not the effort, code, or implementer's explanation.
+Judge the actual result, not effort or explanation. Separate constructive development partners from independent acceptance reviewers. Development partners can deepen the concept, assets, composition, and implementation; independent critics must not inherit the implementer's justification, previous scores, or target score.
 
-## Before invoking a critic
+Run deterministic diagnostics first. Provide the validated brief, current rendered/exported evidence at relevant sizes/states, selected protected qualities, and optional 2-4 credible references for quality calibration, not copying. For temporal work supply real playback/interaction/listening evidence. Match baseline/candidate viewport, time, scroll, inputs, and source versions. A listed file has not necessarily been inspected.
 
-1. Run deterministic capture and diagnostics first. For web work, use `xenia-web-proof`.
-2. Supply the validated design brief.
-3. Supply the current screenshot(s) at relevant states and viewports.
-4. For a showcase `signature_experience`, supply the first proof and baseline/candidate under matched viewport, time, scroll and input state. Supply playback or interaction evidence for timing, depth, continuity and response; still sequences cannot prove timing or audio. Include actual listening evidence when sound matters; explicitly mark unavailable inspection unresolved.
-5. Optionally supply 2-4 professional references as a quality baseline or moodboard, not a copying target.
-6. Do not supply source code, implementation history, prior critiques, token cost, or sunk effort.
+Use `scripts/build_critic_packet.py` with the existing brief/screenshot/reference/iteration/media arguments. Read [the critic protocol](references/critic-protocol.md) for its existing output schema. Add dimension evidence, protected-quality outcomes, actual inspection availability, and requested/actual model/effort where available. Select strong appropriate reasoning/perception from the outset within authorization. Discover actual subagent capabilities instead of inventing model parameters.
 
-Build a consistent packet:
+No independent context means one honestly non-isolated review. Save the packet, inspect the result first, and state the limitation. Do not roleplay multiple subagents in a single context and report them as independent.
 
-```bash
-python scripts/build_critic_packet.py \
-  --brief design-brief.json \
-  --screenshot renders/desktop.png \
-  --screenshot renders/mobile.png \
-  --reference references/reference-1.png \
-  --iteration 1 \
-  --out critic/iteration-01.md
-```
+Score relevant dimensions with visible evidence: audience/product fit, meaning/metaphor, composition, craft, usability/outcomes, continuity/delight, accessibility, and medium realization. Separate conceptual ambition from sensory craft. A simple concept can satisfy ambitious craft. Name the top 1-3 gaps and what must survive. Scores are judgments, not measured truth or proof of world-class quality.
 
-Attach the named images when invoking the critic. Add repeatable `--media <path>` entries for playback/interaction evidence; listing a file does not inspect it. Use supported playback/listening tools and report any unavailable modality.
+Repair -> re-render/play -> fresh comparison. Preserve the best exact version. The director targets 9+/10 with no high/critical gap and no protected regression, but the independent critic must not be told that target. Do not average away a serious problem or inflate scores to finish.
 
-## Fresh-context rule
+Use an explicit task/resource budget instead of a universal two/three-cycle ceiling. Plateau, less than 0.25 improvement, or repeated advice is a diagnosis trigger, not success. Change the framing, asset, implementation, or reviewer as appropriate within authority. An exhausted budget below the bar remains unfinished. Do not retry unchanged instructions or expand spend silently. The critic cannot authorize invented facts, inaccessible behavior, brand changes, or legal conclusions.
 
-Preferred: invoke a strong vision-capable critic in a fresh context with only the packet and images.
-
-Fallback when no fresh-context tool exists:
-
-- Save the packet.
-- Deliberately ignore implementation details and prior rationale.
-- Evaluate from the images first.
-- State that context isolation was unavailable.
-- Run one critique pass, not a pretend multi-agent conversation in the same context.
-
-## Critic output
-
-Require strict JSON matching the schema described in [references/critic-protocol.md](references/critic-protocol.md). The critic must:
-
-- Score every rubric dimension.
-- Give an overall score from 0-10.
-- Name at most three highest-leverage gaps.
-- Cite visible evidence by viewport/state and region.
-- Identify what must be preserved.
-- Score conceptual ambition and sensory realization separately. A simple concept can satisfy showcase ambition through exceptional craft; conceptual novelty cannot compensate for weak execution. Judge against the actual contract, not a preference for complexity.
-- Report protected qualities individually as preserved, regressed or unverified, with evidence. A higher average never compensates for losing a selected strength.
-- Penalize generic, excessive, decorative, incoherent, inaccessible, or obviously generated patterns.
-- Avoid implementation prescriptions unless they are necessary to explain the visual fix.
-
-## Repair loop
-
-1. Implement only the top one to three gaps.
-2. Re-render the same states and dimensions.
-3. Invoke a fresh critic with the same rubric and no earlier critique.
-4. Compare scores outside the critic context.
-
-Default stop threshold: 9.0/10 and no high-severity gap.
-
-Default maximum: two repair cycles; three for explicitly showcase-level work.
-
-Stop early when:
-
-- Improvement is less than 0.25 points.
-- The critic repeats the same advice.
-- A recommendation conflicts with product truth, accessibility, platform convention, or the design brief.
-- The remaining issue is a conscious tradeoff.
-
-Do not tell the critic the target score. The orchestrator owns stopping criteria.
-
-## Reference-calibrated mode
-
-When references exist, ask the critic to rank all images by polish and taste, then score the product separately against the brief. References establish a quality bar; they do not authorize copying layout, art, or identity.
+Return the structured critique, observed evidence, capability limitations, preserved/regressed qualities, repair actions, and actual acceptance/budget status. Do not give a final score for a modality that could not be inspected.

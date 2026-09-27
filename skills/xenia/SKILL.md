@@ -4,7 +4,7 @@ description: Invoke the Xenia visual design director and its complete dependency
 license: MIT
 metadata:
   suite: xenia-design
-  version: "3.0.0"
+  version: "3.1.0"
   role: alias
 ---
 

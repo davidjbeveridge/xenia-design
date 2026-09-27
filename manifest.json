@@ -1,7 +1,7 @@
 {
   "name": "xenia-design",
-  "version": "3.0.0",
-  "description": "A modular deterministic-first visual design workflow with one automatic director and independently callable techniques.",
+  "version": "3.1.0",
+  "description": "Discover, design, deliver, and refine across media with Studio or Autopilot collaboration, meaningful creative exploration, and verified production.",
   "primary_skill": "xenia",
   "agent_skills_standard": true,
   "generic_utilities": [
@@ -11,6 +11,11 @@
   "skills": [
     "xenia",
     "xenia-design-director",
+    "xenia-discovery",
+    "xenia-design-research",
+    "xenia-visual-metaphor",
+    "xenia-naming",
+    "xenia-iconography",
     "xenia-project-setup",
     "xenia-multimodal-system",
     "xenia-creative-seeds",
@@ -50,7 +55,12 @@
       "xenia-ai-tell-audit",
       "xenia-copy-polish",
       "xenia-web-proof",
-      "xenia-production-gate"
+      "xenia-production-gate",
+      "xenia-discovery",
+      "xenia-design-research",
+      "xenia-visual-metaphor",
+      "xenia-naming",
+      "xenia-iconography"
     ],
     "xenia-project-setup": [
       "xenia-media-router",
@@ -65,20 +75,30 @@
       "xenia-image-enrichment",
       "xenia-motion-enrichment",
       "xenia-music-enrichment",
-      "xenia-production-gate"
+      "xenia-production-gate",
+      "xenia-discovery",
+      "xenia-design-research",
+      "xenia-naming",
+      "xenia-iconography"
     ],
     "xenia-direction-explorer": [
-      "xenia-creative-seeds"
+      "xenia-creative-seeds",
+      "xenia-visual-metaphor"
     ],
     "xenia-ambition-amplifier": [
       "xenia-experience-lab",
-      "xenia-media-router"
+      "xenia-media-router",
+      "xenia-creative-seeds",
+      "xenia-visual-metaphor"
     ],
     "xenia-image-enrichment": [
-      "xenia-media-router"
+      "xenia-media-router",
+      "xenia-visual-metaphor",
+      "xenia-iconography"
     ],
     "xenia-motion-enrichment": [
-      "xenia-media-router"
+      "xenia-media-router",
+      "xenia-visual-metaphor"
     ],
     "xenia-music-enrichment": [
       "xenia-media-router"
@@ -96,7 +116,27 @@
       "xenia-web-proof"
     ],
     "xenia-production-gate": [
-      "xenia-web-proof"
+      "xenia-web-proof",
+      "xenia-discovery"
+    ],
+    "xenia-discovery": [
+      "xenia-design-research",
+      "xenia-naming"
+    ],
+    "xenia-design-research": [],
+    "xenia-visual-metaphor": [
+      "xenia-creative-seeds"
+    ],
+    "xenia-naming": [
+      "xenia-creative-seeds",
+      "xenia-design-research"
+    ],
+    "xenia-iconography": [
+      "xenia-visual-metaphor",
+      "xenia-media-router"
+    ],
+    "xenia-brief-forge": [
+      "xenia-discovery"
     ]
   },
   "implicit_invocation": {
