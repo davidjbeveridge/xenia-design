@@ -1,0 +1,6 @@
+interface:
+  display_name: "Make It Pop"
+  short_description: "Turn vague feedback into extraordinary impact"
+  default_prompt: "Use $xenia-make-it-pop to inspect this existing design, choose reimagine, recompose, or amplify, and make the important elements unmistakably more arresting within the requested scope."
+policy:
+  allow_implicit_invocation: false

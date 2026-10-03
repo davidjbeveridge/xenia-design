@@ -21,6 +21,7 @@
     "xenia-creative-seeds",
     "xenia-direction-explorer",
     "xenia-ambition-amplifier",
+    "xenia-make-it-pop",
     "xenia-experience-lab",
     "xenia-media-router",
     "xenia-music-enrichment",
@@ -44,6 +45,7 @@
       "xenia-creative-seeds",
       "xenia-direction-explorer",
       "xenia-ambition-amplifier",
+      "xenia-make-it-pop",
       "xenia-experience-lab",
       "xenia-media-router",
       "xenia-music-enrichment",
@@ -137,6 +139,22 @@
     ],
     "xenia-brief-forge": [
       "xenia-discovery"
+    ],
+    "xenia-make-it-pop": [
+      "xenia-creative-seeds",
+      "xenia-direction-explorer",
+      "xenia-ambition-amplifier",
+      "xenia-visual-metaphor",
+      "xenia-experience-lab",
+      "xenia-media-router",
+      "xenia-brief-forge",
+      "xenia-image-enrichment",
+      "xenia-motion-enrichment",
+      "xenia-music-enrichment",
+      "xenia-critic-loop",
+      "xenia-subtraction",
+      "xenia-web-proof",
+      "xenia-production-gate"
     ]
   },
   "implicit_invocation": {
