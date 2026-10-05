@@ -349,13 +349,17 @@ class PackagingTests(unittest.TestCase):
         result = run(PYTHON, ROOT / "validate_suite.py", "--json")
         report = json.loads(result.stdout)
         self.assertTrue(report["valid"])
-        self.assertEqual(report["summary"]["skills"], 24)
+        manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(report["summary"]["skills"], len(manifest["skills"]))
 
     def test_installer_expands_director_dependencies(self) -> None:
         result = run(PYTHON, ROOT / "install.py", "--target", "codex-repo", "--repo", "/tmp/example-project", "--skills", "xenia-design-director", "--dry-run")
-        self.assertIn("skills selected: 23", result.stdout)
-        self.assertIn("xenia-design-director", result.stdout)
-        self.assertIn("xenia-creative-seeds", result.stdout)
+        manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+        # The director installs every specialist, but not the xenia entry-point alias.
+        expected = [name for name in manifest["skills"] if name != manifest["primary_skill"]]
+        selected = [line.split()[1] for line in result.stdout.splitlines() if line.startswith("COPY  ")]
+        self.assertCountEqual(selected, expected)
+        self.assertIn(f"skills selected: {len(expected)}\n", result.stdout)
 
     @unittest.skipUnless(shutil.which("node"), "Node is unavailable")
     def test_browser_scripts_expose_help_without_playwright(self) -> None:
