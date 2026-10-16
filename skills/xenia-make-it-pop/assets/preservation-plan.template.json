@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "contexts": [
+    {
+      "id": "desktop",
+      "route": "/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "reduced_motion": "no-preference",
+      "color_scheme": "light"
+    }
+  ],
+  "coverage": {
+    "identity_assets": {
+      "status": "unreviewed",
+      "notes": ""
+    },
+    "palette": {
+      "status": "unreviewed",
+      "notes": ""
+    },
+    "critical_content": {
+      "status": "unreviewed",
+      "notes": ""
+    },
+    "functional_paths": {
+      "status": "unreviewed",
+      "notes": ""
+    },
+    "interactions": {
+      "status": "unreviewed",
+      "notes": ""
+    },
+    "motion": {
+      "status": "unreviewed",
+      "notes": ""
+    },
+    "domain_realism": {
+      "status": "unreviewed",
+      "notes": ""
+    }
+  },
+  "authority_files": [],
+  "items": []
+}

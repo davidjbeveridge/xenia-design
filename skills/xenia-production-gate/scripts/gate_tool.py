@@ -42,6 +42,7 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--workflow-record", type=Path)
     parser.add_argument("--require-workflow", action="store_true")
+    parser.add_argument("--require-preservation", action="store_true", help="Require a locked pre/post preservation comparison for Make It Pop")
     parser.add_argument("--project", type=Path)
     parser.add_argument("--brief-validation", type=Path)
     parser.add_argument("--inspect", type=Path, action="append", default=[])
@@ -404,6 +405,21 @@ def workflow_issues(path: Path | None, required: bool, project: Path | None) -> 
     return issues, w.get("delivery_stage") if isinstance(w, dict) else None
 
 
+def preservation_issues(path: Path | None, required: bool, project: Path | None) -> list[Issue]:
+    """Recompute preservation, including hashes and pixels; never trust a PASS receipt."""
+    if path is None:
+        return [Issue("preservation.failure", "fail", "Preservation requires a workflow record.", "preservation")] if required else []
+    try:
+        helper = Path(__file__).with_name("preservation.py")
+        spec = importlib.util.spec_from_file_location("xenia_preservation", helper)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        result = module.verify_run(module.load(path), project if project is not None else path.parent, required)
+        return [Issue("preservation.failure", "fail", message, str(path)) for message in result["errors"]]
+    except (OSError, ValueError, TypeError, ImportError) as exc:
+        return [Issue("preservation.failure", "fail", str(exc), str(path))]
+
+
 def main() -> int:
     args = parse_args()
     if not 0 <= args.critic_threshold <= 10:
@@ -427,6 +443,7 @@ def main() -> int:
 
     waivers = load_waivers(args.waivers)
     apply_waivers(issues, waivers)
+    issues.extend(preservation_issues(args.workflow_record, args.require_preservation, args.project))
     workflow_findings, delivery_stage = workflow_issues(args.workflow_record, args.require_workflow, args.project)
     issues.extend(workflow_findings)  # Integrity failures cannot be waived into verified approval.
     status = status_for(issues, args.strict)

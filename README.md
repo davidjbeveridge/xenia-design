@@ -60,7 +60,7 @@ For repository-scoped installation, Claude Code, upgrades and optional dependenc
 
 ## One invocation. A whole studio.
 
-The suite contains 18 namespaced skills plus the `xenia` entry point. Specialists are also directly callable.
+The suite contains 24 namespaced skills plus the `xenia` entry point. Specialists are also directly callable.
 
 | When you need… | Start here |
 |---|---|
@@ -68,6 +68,7 @@ The suite contains 18 namespaced skills plus the `xenia` entry point. Specialist
 | Tool onboarding or project setup | `xenia-project-setup` |
 | A durable identity across media | `xenia-multimodal-system` |
 | New directions and greater creative range | `xenia-direction-explorer`, `xenia-ambition-amplifier`, `xenia-creative-seeds` |
+| Vague feedback like "make it pop" on existing work | `xenia-make-it-pop` |
 | Real experiments and preserved variants | `xenia-experience-lab` |
 | An executable design contract | `xenia-brief-forge` |
 | Images, motion or music | `xenia-media-router` and the enrichment skills |
@@ -75,6 +76,23 @@ The suite contains 18 namespaced skills plus the `xenia` entry point. Specialist
 | Rendered evidence and a handoff decision | `xenia-web-proof`, `xenia-production-gate` |
 
 The director scales the process to the task. A small fix stays small. A flagship experience gets room to explore.
+
+## Make It Pop
+
+Say it about a whole piece or a selected element, in any medium:
+
+```text
+$xenia Make it pop.
+$xenia Make this book cover pop. Keep the title and author unchanged.
+$xenia Make only this icon pop. Leave the rest of the interface alone.
+$xenia-make-it-pop Make this title sequence much more arresting.
+```
+
+[Make It Pop](skills/xenia-make-it-pop/SKILL.md) inspects the actual work before deciding whether to **reimagine** a weak foundation, **recompose** a failing presentation, or **amplify** an already strong design. It uses real randomness to explore unusually broad alternatives, decides what deserves attention, and protects the defining idea through refinement. The target is a conspicuous increase in impact—not saturation, glow, or animation by default.
+
+Scope stays independent of intensity. Explicit identity constraints, "a little", "no motion", and "show options first" still apply. Print, imagery, presentations, audiovisual work, and focused components are not forced into website conventions. The director recognizes the phrase in design-feedback context; the specialist remains explicitly callable rather than enabling all leaf skills implicitly.
+
+See [evaluation scenarios](skills/xenia-make-it-pop/references/acceptance.md) for the before/after review cases. Structural checks verify packaging and instructions; actual creative success requires inspecting the result.
 
 ## Bring the tools you already use
 

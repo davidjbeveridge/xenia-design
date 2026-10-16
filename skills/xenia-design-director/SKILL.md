@@ -1,6 +1,6 @@
 ---
 name: xenia-design-director
-description: Direct Discover, Design, Deliver, and Feedback across components, sites, apps, print, documents, slides, imagery, motion, and sound. Select Studio or Autopilot, coordinate specialists, preserve identity, and verify the actual result.
+description: Direct Discover, Design, Deliver, and Feedback across components, sites, apps, print, documents, slides, imagery, motion, and sound. Route "make it pop" feedback on existing work, select Studio or Autopilot, coordinate specialists, preserve identity, and verify the actual result.
 license: MIT
 metadata:
   suite: xenia-design
@@ -18,6 +18,8 @@ Read [routing](references/routing.md). First choose lifecycle: Set up, Create, S
 Classify scope, ambition (`standard`, `showcase`, `frontier`), identity fidelity (`strict`, `evolve`, `open`), experiential freedom (`constrained`, `broad`), medium, repeat exposure, task criticality, budget, and delivery stage independently. Strict identity does not impose a ceiling on craft. Focused fixes do not reopen the brand. Critique-only does not edit.
 
 Select **Studio** for collaborative discovery, reviews, and 'show options first'. Select **Autopilot** for a clear build request or delegated execution. A vague new-brand brief gets a short discovery exchange unless decisions were delegated. Read [collaboration](references/collaboration.md). The same design standards apply to both modes. Autopilot does not grant new product facts, paid generation, brand replacement, publication, or account permissions.
+
+For "make it pop", "more wow", or comparable requests for greater impact on existing work, read [Make It Pop](../xenia-make-it-pop/SKILL.md) before choosing a treatment. Diagnose reimagine/recompose/amplify, establish attention targets, and explore beyond ordinary polish without expanding scope or overriding protected identity. Reuse this run and the selected collaboration mode; do not repeat the discovery pipeline.
 
 ## Initialize once
 
@@ -58,6 +60,8 @@ Run `xenia-web-proof` where applicable and medium-native proof elsewhere. Run `x
 ## 4. Feedback and iteration
 
 Present the work with focused review questions. Record exact feedback separately from interpretation; distinguish owner taste from audience evidence. Return to the earliest affected stage, invalidate stale proof, preserve approved qualities and branches, and recheck dependent outputs. Do not restart the brand because one image changed. Feedback remains task-local unless the user authorizes a broader preference.
+
+Route vague amplification feedback through `xenia-make-it-pop`, not straight to ornamental polish. Carry its protected signature and attention hierarchy into critique and subtraction. On repeated "more pop", diagnose the current result and change the mechanism when needed instead of mechanically escalating effects.
 
 ## Runtime and closeout
 
