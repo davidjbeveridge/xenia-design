@@ -1,6 +1,6 @@
 ---
 name: xenia-ambition-amplifier
-description: Expand the underlying ideas and sensory ambition of a design without expanding word count or adding arbitrary effects. Use before convergence on substantial creative work.
+description: Expand a design brief with Prompt Ambition Expander's Altitude, Depth, Range, and Speed, then develop its underlying ideas and sensory ambition without arbitrary scope or effects. Use before convergence on substantial creative work.
 license: MIT
 metadata:
   suite: xenia-design
@@ -12,6 +12,8 @@ metadata:
 Expand the ideas, not their descriptions. A commissioned experience can be vivid, playful, precise, calm, or materially exquisite. It need not be a fictional installation, and more effects are not automatically more ambition.
 
 Inventory truthful facts, audience, outcome, identity constraints, budget, and current candidates. Distinguish ordinary stimuli (objects, places, routines, tools, materials) from relationships/mechanisms (coordination, focus, thresholds, accumulation, continuity, reversal, rhythm).
+
+Before generating candidates, follow [the prompt-expansion integration](references/ambition-protocol.md#prompt-expansion) and apply the [bundled Ambition Expander](references/prompt-ambition-expander.md) to the scoped brief. Evaluate Altitude, Depth, Range, and Speed; keep only useful upgrades within the original intent and constraints. Its prompt-only restriction applies to this rewrite subtask: consume the expanded prompt internally, then continue the Xenia workflow below. Reuse the expansion while the brief is unchanged; do not run four separate expansion loops or stop at a rewritten prompt unless that is the requested deliverable.
 
 Generate many concise possibilities before developing a shortlist. Use `scripts/entropy_packet.py` for sampling/replay/mutation when useful; use `scripts/sample_references.py` and its corpus only as starting references, verifying originals. Keep an unprimed branch and relevant non-web inputs. The corpus is not a closed vocabulary. See [the protocol](references/ambition-protocol.md) for lineage and existing record compatibility.
 

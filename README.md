@@ -77,6 +77,10 @@ The suite contains 24 namespaced skills plus the `xenia` entry point. Specialist
 
 The director scales the process to the task. A small fix stays small. A flagship experience gets room to explore.
 
+### Ambition expansion
+
+`xenia-ambition-amplifier` uses [Prompt Ambition Expander](https://github.com/davidjbeveridge/prompt-ambition-expander) before concept generation. It evaluates **Altitude, Depth, Range, and Speed**, keeps the useful upgrades within the brief's constraints, then continues into Xenia's design exploration and proof. The combined prompt is bundled at a pinned revision, so no separate installation or network access is required. See [the integration and source revision](skills/xenia-ambition-amplifier/references/ambition-protocol.md#prompt-expansion).
+
 ## Make It Pop
 
 Say it about a whole piece or a selected element, in any medium:

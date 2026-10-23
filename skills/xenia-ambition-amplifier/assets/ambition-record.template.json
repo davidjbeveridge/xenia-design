@@ -1,5 +1,18 @@
 {
   "record_version": "1.0",
+  "prompt_expansion": {
+    "source": {
+      "repository": "https://github.com/davidjbeveridge/prompt-ambition-expander",
+      "path": "skills/ambition-expander/SKILL.md",
+      "revision": "638394999cb76969c447475724ff643f32f00a5d"
+    },
+    "original_request": "",
+    "reframing": "",
+    "expanded_prompt": "",
+    "dimensions_used": [],
+    "key_upgrades": [],
+    "constraint_check": ""
+  },
   "brief": {
     "artifact_identity": "",
     "truthful_facts": [],
