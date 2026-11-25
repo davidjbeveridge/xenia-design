@@ -1,0 +1,75 @@
+{
+  "id": "tradeassembly-studio",
+  "schema_version": 1,
+  "product": "TradeAssembly Studio",
+  "preset_status": "planning_only_unverified_surface_inventory",
+  "audience": ["self-directed trader testing an idea", "quant-curious developer auditing an agent"],
+  "product_context": {
+    "goal": "Get from an idea to a trustworthy, inspectable paper-trading test.",
+    "owner_provided": ["Agent-first trading and research", "Install to paper-trading demo path", "Alpaca integration", "Users need to understand what the agent did"],
+    "disclaimer": "The inventory is a proposed task and evidence map, not a claim that these routes or interactions are shipped. No app inspection or capture was performed."
+  },
+  "capture": {
+    "authorization": "Owner-approved disposable instance only. No capture performed.",
+    "data": "Deterministic fake research, market, portfolio, broker and order fixtures only; no live quotes, account IDs, keys, real order records or personal information.",
+    "modes": ["desktop light", "desktop dark", "narrow viewport or window where supported", "keyboard focus", "reduced motion"],
+    "pairing": "Same task, viewport, data, latency and outcome across A/B; motion gets an original synthetic recording or a frame sequence."
+  },
+  "surfaces": [
+    {
+      "id": "first-run-install",
+      "user_task": "Start safely and understand what to do next.",
+      "states": ["first launch", "signed out or unconfigured", "onboarding interrupted and resumed", "offline"],
+      "components": ["primary setup CTA", "steps/progress", "environment indication", "retry/recovery action"],
+      "hard_negative": "Beautiful empty screen with a decorative CTA, but no clear setup path or resumption."
+    },
+    {
+      "id": "strategy-research",
+      "user_task": "State a strategy, identify assumptions and tell whether a research run has started.",
+      "states": ["new strategy", "queued", "in progress", "completed", "interrupted", "invalid parameters or missing inputs"],
+      "components": ["prompt composer", "assumption summary", "run stage and timestamp", "error and retry", "source evidence"],
+      "hard_negative": "Conversational copy and confident gradients imply results before any evidence exists."
+    },
+    {
+      "id": "backtest-inspection",
+      "user_task": "Compare research outcomes without mistaking a scenario for an actual result.",
+      "states": ["no runs", "running", "complete", "no trades", "partial data", "failed", "two scenarios compared"],
+      "components": ["equity and benchmark chart", "date range and data provenance", "trade table", "assumptions, costs and statistics", "empty and error messages"],
+      "hard_negative": "A beautiful equity curve obscures time window, fees, benchmark, missing periods or measurement units."
+    },
+    {
+      "id": "agent-evidence-and-control",
+      "user_task": "Understand a proposed or completed agent action and stop or approve it safely when applicable.",
+      "states": ["proposal", "permission needed", "approved", "blocked", "stopped", "result logged"],
+      "components": ["action timeline", "evidence details", "why this action", "approval/reject affordances", "receipt and status"],
+      "hard_negative": "A visually strong activity feed collapses proposal, authorization and actual execution into one status."
+    },
+    {
+      "id": "paper-connection",
+      "user_task": "Use the sandbox connection and distinguish healthy, expired or disconnected states.",
+      "states": ["unconnected", "authorization pending", "connected to paper", "expired", "reconnect", "disconnected", "wrong environment rejected"],
+      "components": ["paper mode badge", "provider row", "connection status and timestamp", "reconnect affordance", "retry and errors", "keyboard focus"],
+      "hard_negative": "A low-contrast mode token or optimistic first-run copy disguises a disconnected or live configuration."
+    },
+    {
+      "id": "paper-order-and-monitoring",
+      "user_task": "Review a simulated order and explain what changed, without mistaking paper for real activity.",
+      "states": ["draft or proposed", "confirmation if applicable", "submitted", "partially filled", "filled", "rejected or canceled", "stale/reconnecting"],
+      "components": ["paper environment label", "order details and amount", "status/timestamps", "positions/orders table", "logs and safety gate", "cancel and revoke controls if present"],
+      "hard_negative": "A successful-looking alert hides rejection, delays, or ambiguous order mode."
+    }
+  ],
+  "comparison_references": [
+    {"product": "QuantConnect", "url": "https://www.quantconnect.com/docs/v2/cloud-platform/backtesting/results", "study_task": "Understand assumptions, performance, runtime logs, trades and chart context.", "status": "official_public_link_only"},
+    {"product": "TradingView", "url": "https://www.tradingview.com/support/solutions/43000712747-bar-replay-how-and-why-to-test-a-strategy-in-the-past/", "study_task": "Distinguish a historical replay from present-market pricing or order modes.", "status": "official_public_link_only"},
+    {"product": "Alpaca", "url": "https://docs.alpaca.markets/docs/paper-trading", "study_task": "Understand simulated execution and caveats, with no credentials or orders.", "status": "official_public_link_only"},
+    {"product": "Interactive Brokers", "url": "https://portal.interactivebrokers.com/en/trading/tws.php", "study_task": "Inspect information hierarchy under professional trading density.", "status": "official_public_link_only"}
+  ],
+  "rules": [
+    "Do not launch, inspect, change or capture the real app from this preset alone.",
+    "Do not authenticate to or capture from comparison products, sign up for trials, replay real trades, or submit either paper or live orders.",
+    "Reference-only links are not training, hosting or distribution permission.",
+    "Never use third-party proprietary screenshots or customer/broker data in the dataset absent explicit authorized use.",
+    "Avoid financial performance judgments. Correct labels, environment boundaries, account state and recovery are task-specific release gates independent of visual preference."
+  ]
+}

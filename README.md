@@ -161,3 +161,10 @@ Research and integrated-project provenance: [NOTICE.md](NOTICE.md).
 Use Studio to explore and select together, or Autopilot for delegated complete execution. Xenia now includes discovery, design research, visual metaphor, naming, and iconography alongside its existing production skills. The sequence scales from a single component to cross-media identity without requiring every technique everywhere.
 
 See [the 3.1 release notes](docs/RELEASE-3.1.0.md) and [the director workflow](skills/xenia-design-director/references/workflow.md). Concepts, prototypes, and production deliverables carry distinct evidence and asset requirements. The installer still resolves the full `$xenia` dependency closure.
+
+### Optional: Visual Taste Lab
+
+[`xenia-visual-taste`](skills/xenia-visual-taste/SKILL.md) is a local, blinded
+review lab and optional visual model for same-task UI pairs. It separates
+preference from whether either design clears your bar and exports a design
+system brief. Includes synthetic captures and a planning-only Studio preset.

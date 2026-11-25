@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xenia Visual Taste"
+  short_description: "Compare UI alternatives against user taste"
+  default_prompt: "Use xenia-visual-taste to compare rendered alternatives for the same task and independently assess readiness."
+policy:
+  allow_implicit_invocation: false

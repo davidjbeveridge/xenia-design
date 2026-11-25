@@ -6,7 +6,8 @@
   "agent_skills_standard": true,
   "generic_utilities": [
     "xenia-creative-seeds",
-    "xenia-web-proof"
+    "xenia-web-proof",
+    "xenia-visual-taste"
   ],
   "skills": [
     "xenia",
@@ -33,7 +34,8 @@
     "xenia-ai-tell-audit",
     "xenia-copy-polish",
     "xenia-web-proof",
-    "xenia-production-gate"
+    "xenia-production-gate",
+    "xenia-visual-taste"
   ],
   "dependencies": {
     "xenia": [
@@ -155,6 +157,9 @@
       "xenia-subtraction",
       "xenia-web-proof",
       "xenia-production-gate"
+    ],
+    "xenia-visual-taste": [
+      "xenia-web-proof"
     ]
   },
   "implicit_invocation": {

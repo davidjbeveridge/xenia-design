@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Xenia · Taste Lab</title>
+<style>
+:root{font:16px/1.45 system-ui;color:#E9EAF0;background:#16171B;color-scheme:dark}body{margin:0}header,main{max-width:1220px;margin:auto;padding:22px}header{display:flex;justify-content:space-between;border-bottom:1px solid #383942}h1{font-size:1.4rem;margin:0}h2{font-size:1.6rem;margin:4px 0}.muted{color:#a9adba}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}article{background:#202128;border:1px solid #3a3d48;padding:12px;border-radius:10px}img{width:100%;height:auto;display:block;border-radius:6px}fieldset{border:0;margin:10px 0;padding:0}legend{font-weight:700}label{margin:3px 12px 3px 0;display:inline-block}button,input,textarea{font:inherit}button{cursor:pointer;padding:9px 14px;border:1px solid #7E80A4;border-radius:6px}button[type=submit]{background:#CACCFF;color:#171829;font-weight:750}textarea{width:100%;display:block;box-sizing:border-box;min-height:55px}.controls{display:flex;gap:12px;align-items:center}.status{min-height:2em}@media(max-width:680px){.grid{grid-template-columns:1fr}header,main{padding:14px}}
+</style></head><body><header><h1>Xenia Taste Lab</h1><span id="count" aria-live="polite">Loading</span></header><main>
+<div class="muted" id="context"></div><h2 id="task">Compare two screens</h2><p>Choose the better design for this task. Decide separately whether you’d actually ship either one.</p>
+<form id="review" hidden>
+<div class="grid"><article><h3>Design A</h3><img id="a" alt="Design A screenshot">
+<fieldset><legend>Would you ship A?</legend><label><input type="radio" name="ship_a" value="yes" required> Yes</label><label><input type="radio" name="ship_a" value="no"> No</label><label><input type="radio" name="ship_a" value="unknown"> Unsure</label></fieldset></article>
+<article><h3>Design B</h3><img id="b" alt="Design B screenshot">
+<fieldset><legend>Would you ship B?</legend><label><input type="radio" name="ship_b" value="yes" required> Yes</label><label><input type="radio" name="ship_b" value="no"> No</label><label><input type="radio" name="ship_b" value="unknown"> Unsure</label></fieldset></article></div>
+<fieldset><legend>Which works better?</legend><label><input type="radio" name="winner" value="a" required> A</label><label><input type="radio" name="winner" value="b"> B</label><label><input type="radio" name="winner" value="tie"> Tie</label><label><input type="radio" name="winner" value="abstain"> Not enough evidence</label></fieldset>
+<label for="note">Why? <span class="muted">Optional</span></label><textarea id="note" name="note" maxlength="600"></textarea>
+<p class="controls"><button type="submit">Save and continue</button><button type="button" id="skip">Skip</button></p></form><p id="status" class="status" role="status"></p></main>
+<script>
+const q=s=>document.querySelector(s),token='__TOKEN__',form=q('#review'),status=q('#status');let rows=[],i=0,busy=false;
+function show(){const p=rows[i];q('#count').textContent=p?i+1+' / '+rows.length:'Done';form.hidden=!p;if(!p){q('#task').textContent='Review complete';status.textContent='Saved labels are ready in your local output file.';return;}
+form.reset();q('#task').textContent=p.task;q('#context').textContent=p.product_class+' · '+p.state;for(const k of ['a','b'])q('#'+k).src='/image/'+encodeURIComponent(p.id)+'/'+k;}
+async function load(){try{const r=await fetch('/pairs');if(!r.ok)throw Error();rows=await r.json();show();}catch(_){status.textContent='Could not load pairs.';}}
+q('#skip').onclick=()=>{if(!busy){i++;show();}};
+form.onsubmit=async e=>{e.preventDefault();if(busy)return;busy=true;const btn=form.querySelector('button[type=submit]');btn.disabled=true;const x=Object.fromEntries(new FormData(form)),val=y=>y==='unknown'?null:y==='yes';try{
+const r=await fetch('/label',{method:'POST',headers:{'X-Xenia-Token':token,'Content-Type':'application/json'},body:JSON.stringify({pair_id:rows[i].id,winner:x.winner,ship_a:val(x.ship_a),ship_b:val(x.ship_b),note:x.note})});
+if(!r.ok)throw Error();status.textContent='Label saved.';i++;show();}catch(_){status.textContent='Label was not saved. You can retry.';}finally{busy=false;btn.disabled=false;}};
+load();
+</script></body></html>
