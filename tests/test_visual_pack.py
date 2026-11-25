@@ -29,6 +29,36 @@ class PackTests(unittest.TestCase):
             self.assertEqual(anchored["pack_sha256"], control["pack_sha256"])
         self.assertEqual(a["requests"][0]["images"][1:], a["requests"][1]["images"][1:])
 
+    def test_pinned_contract_overrides_reference_and_rejects_draft_or_changed_bytes(self):
+        import hashlib
+        import shutil
+        import tempfile
+        d = S / "examples/demo"
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td) / "demo"
+            shutil.copytree(d, tmp)
+            contract = tmp / "contract.json"
+            spec = json.loads((S / "examples/consistency/style-contract.json").read_text())
+            contract.write_text(json.dumps(spec))
+            pack_path = tmp / "visual-pack.json"
+            pack = json.loads(pack_path.read_text())
+            pack["style_contract"] = {"revision": spec["revision"], "sha256": hashlib.sha256(contract.read_bytes()).hexdigest()}
+            pack_path.write_text(json.dumps(pack))
+            brief = tmp / "visual-brief.json"
+            with self.assertRaisesRegex(ValueError, "pass it with"):
+                compile_pack(pack_path, brief)
+            result = compile_pack(pack_path, brief, written_spec=contract)
+            self.assertEqual(result["requests"][0]["style_contract"], pack["style_contract"])
+            self.assertIn("overrides any conflicting", result["requests"][0]["prompt"])
+            self.assertIn("#173c3c", result["requests"][0]["prompt"])
+            contract.write_text(json.dumps(spec) + " ")
+            with self.assertRaisesRegex(ValueError, "pin the exact"):
+                compile_pack(pack_path, brief, written_spec=contract)
+            spec["status"] = "proposed"
+            contract.write_text(json.dumps(spec))
+            with self.assertRaisesRegex(ValueError, "approved contract"):
+                compile_pack(pack_path, brief, written_spec=contract)
+
     def test_refuses_changed_or_uncleared_reference(self):
         d = S / "examples/demo"
         row = json.loads((d / "visual-pack.json").read_text())["references"][0]

@@ -33,3 +33,12 @@ python3 check_roundtrip.py  # Chrome, override --chrome if necessary
 ```
 
 Review output labels and state against the source fixture, independently of visual metrics. A higher visual score must not compensate for an incorrect status, value or action.
+
+## Exact style contract
+
+The color-distance report above is exploratory, not an acceptance threshold. The
+[approved Fieldbook fixture contract](style-contract.json) governs exact style.
+The Style Contract check passed all 21 properties at 1200×800 and 390×844;
+the drift variant failed six properties, including colors, radii, and padding.
+Extraction from the built demo produced a separate proposal and did not change
+the approved file.

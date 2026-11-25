@@ -32,7 +32,7 @@ def asset(root, row):
     return dict(row)
 
 
-def compile_pack(pack_path, brief_path, screen=None, condition="anchored"):
+def compile_pack(pack_path, brief_path, screen=None, condition="anchored", written_spec=None):
     root = pack_path.resolve().parent
     pack = read_json(pack_path)
     context = brief(brief_path)
@@ -42,6 +42,18 @@ def compile_pack(pack_path, brief_path, screen=None, condition="anchored"):
         raise ValueError("Pack and brief refer to different products")
     if not pack["locks"] or not pack["product_class"] or not pack["tokens"]:
         raise ValueError("Include class, token values and invariants")
+    authoritative = None
+    if written_spec is not None:
+        contract = read_json(written_spec)
+        authoritative = {"revision": contract["revision"], "sha256": digest(written_spec.read_bytes())}
+        if (contract["schema"] != "xenia-style-contract-v1" or contract["status"] != "approved"
+                or contract["product"] != pack["product"]
+                or not isinstance(contract.get("rules"), list) or not contract["rules"]):
+            raise ValueError("Expected an approved contract for this product")
+        if pack.get("style_contract") != authoritative:
+            raise ValueError("Pack must pin the exact approved contract revision and SHA-256")
+    elif "style_contract" in pack:
+        raise ValueError("Pack pins a style contract; pass it with --spec")
     refs = {ref["id"]: asset(root, ref) for ref in pack["references"]}
     if len(refs) != len(pack["references"]):
         raise ValueError("Duplicate image reference")
@@ -101,6 +113,12 @@ def compile_pack(pack_path, brief_path, screen=None, condition="anchored"):
                     "Never change: " + "; ".join(pack["locks"]),
                     "Only vary: " + target["vary"],
                 ]
+                if authoritative:
+                    instructions += [
+                        "The following approved written contract overrides any conflicting text, brief or image styling. The raster is a concept; exact styles must be verified in the actual UI.",
+                        json.dumps([{"role": r["id"], "properties": r["properties"]} for r in contract["rules"]], sort_keys=True),
+                        "Experiment only on details the written contract does not specify. Never infer a new approved token from a reference image.",
+                    ]
                 if condition == "anchored":
                     instructions += [
                         "Image 2 is the approved shell. Preserve its visual grammar, navigation, typography, spacing, and surfaces.",
@@ -114,6 +132,8 @@ def compile_pack(pack_path, brief_path, screen=None, condition="anchored"):
                     "design_system_revision": pack["revision"], "pack_sha256": pack_hash,
                     "artifact_kind": "concept_only",
                 }
+                if authoritative:
+                    request["style_contract"] = authoritative
                 request["request_sha256"] = digest(json.dumps(request, sort_keys=True).encode())
                 requests.append(request)
     return {
@@ -130,9 +150,10 @@ def main():
     parser.add_argument("brief", type=Path)
     parser.add_argument("--screen")
     parser.add_argument("--condition", choices=("anchored", "source-only"), default="anchored")
+    parser.add_argument("--spec", type=Path)
     args = parser.parse_args()
     try:
-        result = compile_pack(args.pack, args.brief, args.screen, args.condition)
+        result = compile_pack(args.pack, args.brief, args.screen, args.condition, args.spec)
         print(json.dumps(result, indent=2, ensure_ascii=False))
         return 1 if result["missing_inputs"] else 0
     except (OSError, TypeError, KeyError, ValueError) as exc:

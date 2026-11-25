@@ -73,3 +73,33 @@ python3 scripts/preference_head.py predict /tmp/taste-head.json heldout-embeddin
 ```
 
 The margin above is illustrative; select it on validation, not held-out labels.
+
+## Authority and exact verification
+
+**Written spec > approved visual references > generated concepts.** Check specified
+color codes, fonts, sizing, borders, shadows and spacing exactly in the actual
+browser. A screenshot can illustrate or suggest a proposed spec; it cannot override
+one or prove exact conformance. Use taste/similarity only where the spec is silent.
+Changing a locked design choice means updating and reviewing the spec first.
+
+```bash
+node scripts/style_contract.mjs check examples/consistency/style-contract.json examples/consistency/roundtrip.html
+node scripts/style_contract.mjs extract examples/consistency/style-contract.json examples/consistency/roundtrip.html
+```
+
+The check exits 1 for drift or missing targets, 2 for invalid specs or failed
+inspection. Extraction creates a **proposal**, never mutates the locked file.
+For extraction-only selectors, use null property values in a proposed template.
+Use explicit longhand computed style values; equivalent color formats are
+normalized by the browser, with no distance threshold. Run per required
+viewport/state. Font-family is the resolved CSS stack, not proof of which glyph
+fallback painted a particular character. Finish browser interaction and text
+legibility checks separately.
+
+To require the written contract for generating concepts, save
+`style_contract: {revision, sha256}` in the visual pack and give `visual_pack.py`
+the same approved contract via `--spec`. Changes to that contract require a new
+revision and digest in the visual pack. The generation plan is not a shipping gate.
+
+For requests like “build me a UI like [product],” follow
+[Similar, not a copy](references/similar-not-copy.md).
