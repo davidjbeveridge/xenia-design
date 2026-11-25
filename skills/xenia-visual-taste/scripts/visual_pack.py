@@ -104,7 +104,8 @@ def compile_pack(pack_path, brief_path, screen=None, condition="anchored"):
                 if condition == "anchored":
                     instructions += [
                         "Image 2 is the approved shell. Preserve its visual grammar, navigation, typography, spacing, and surfaces.",
-                        "Remaining images are approved component plates. Reuse their component grammar, not their text or sample data.",
+                        "Remaining images are approved component plates. Reuse only their component grammar.",
+                        "Use only the current screen and target brief for labels, values, workflow states and actions. Never copy the shell or plate text, including placeholders. Flag any ambiguity for human review.",
                     ]
                 request = {
                     "screen": sid, "state": state, "viewport": viewport, "target_kind": spec.get("kind", "screen"),

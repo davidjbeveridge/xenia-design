@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Fieldbook component round trip</title>
+<style>
+*{box-sizing:border-box}
+:root{--canvas:#f7f8fa;--ink:#1f2933;--rule:#dce1e6;--warn:#fff9e7;--warn-line:#e0c36a;--status:#f5dda0;--teal:#173c3c;--radius:12px;--space:22px;--type:15px system-ui,sans-serif}
+body{margin:0;background:var(--canvas);color:var(--ink);font:var(--type)}
+header{height:62px;display:flex;justify-content:space-between;align-items:center;padding:0 44px;background:white;border-bottom:1px solid var(--rule)}
+main{width:min(1060px,calc(100% - 64px));margin:38px auto}
+h1{font-size:35px;letter-spacing:-1px}
+.panel{background:white;border:1px solid var(--rule);border-radius:var(--radius);padding:var(--space);margin:20px 0}
+.warning{background:var(--warn);border-color:var(--warn-line)}
+.badge{display:inline-block;background:var(--status);color:#503807;border-radius:15px;padding:4px 10px;font-size:13px}
+.action{display:inline-block;background:var(--teal);color:white;border-radius:7px;padding:10px 15px;font-weight:620;text-decoration:none}
+.action:focus-visible{outline:3px solid #215cb4;outline-offset:2px}
+table{border-collapse:collapse;width:100%;text-align:left} th,td{padding:10px 8px;border-bottom:1px solid var(--rule)}
+p{line-height:1.55}
+#drift .warning{background:#eeeefe;border-color:#9191d3;border-radius:24px}
+#drift .action{background:#654bba}
+#drift .panel:not(.warning){padding:12px;border-radius:22px}
+#measurement{display:none}
+@media(max-width:600px){main{width:calc(100% - 32px)}header{padding:0 16px}}
+</style>
+<header><b>Fieldbook</b><span>Workspace / Paper trading</span></header>
+<main id="root"></main><pre id="measurement"></pre>
+<script>
+const root = document.querySelector("#root");
+function warning() {
+  return `<section class="panel warning" data-role="panel" aria-label="Stop status">
+  <span class="badge" data-role="badge">Awaiting workstation acknowledgement</span>
+  <p>Stop requested at 14:32 UTC. Existing positions stay open.</p>
+  <a class="action" data-role="action" href="#events">View events</a></section>`;
+}
+function events() {
+  return `<section id="events" class="panel" data-role="events"><h2>Events</h2>
+  <table><thead><tr><th scope="col">Time (UTC)</th><th scope="col">Event</th></tr></thead>
+  <tbody><tr><td>14:32</td><td>Stop request accepted by Relay</td></tr>
+  <tr><td>14:29</td><td>Last workstation check-in</td></tr></tbody></table></section>`;
+}
+const mode = location.search.slice(1) || "composed";
+function render(kind) {
+  root.id = kind;
+  root.innerHTML = kind === "isolated" ? warning() :
+    `<h1>Deployment activity</h1><p>Stop requested. Scheduler not confirmed stopped.</p>` + warning() + events();
+}
+const props = ["backgroundColor","color","borderTopColor","borderTopWidth","borderRadius","paddingTop","paddingLeft","fontFamily","fontSize","fontWeight"];
+function measure() {
+  const elements = Object.fromEntries([...root.querySelectorAll("[data-role]")].map(el => {
+    const style = getComputedStyle(el), box = el.getBoundingClientRect(), parent = root.getBoundingClientRect();
+    return [el.dataset.role,{styles:Object.fromEntries(props.map(k=>[k,style[k]])),width:box.width,left:box.left-parent.left,overflow:el.scrollWidth>el.clientWidth}];
+  }));
+  return {elements,wording:root.querySelector("[data-role=panel]").textContent.trim().replace(/\s+/g," "),
+    eventTarget:!!root.querySelector("#events"), viewport:innerWidth};
+}
+const m={};
+for(const kind of ["isolated","composed","drift"]){render(kind);m[kind]=measure();}
+render(mode);
+if (mode === "neutral") {
+  root.querySelector("h1").textContent = "Page title";
+  root.querySelector("p").textContent = "Workspace context";
+  root.querySelector(".badge").textContent = "Status label";
+  root.querySelector(".warning p").textContent = "Short explanatory message.";
+  root.querySelector(".action").textContent = "Primary action";
+  root.querySelector("#events h2").textContent = "Section title";
+  for (const [i, td] of [...root.querySelectorAll("td,th")].entries()) td.textContent = i < 2 ? "Column label" : "Row value";
+}
+document.querySelector("#measurement").textContent=JSON.stringify(m);
+</script></html>

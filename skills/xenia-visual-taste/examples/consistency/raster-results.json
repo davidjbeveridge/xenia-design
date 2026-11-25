@@ -1,0 +1,209 @@
+{
+  "approved": {
+    "swatches": {
+      "canvas": [
+        247,
+        248,
+        250
+      ],
+      "warning": [
+        255,
+        249,
+        231
+      ],
+      "primary": [
+        23,
+        60,
+        60
+      ]
+    },
+    "height": 800,
+    "width": 1200,
+    "sha256": "999e2703407d417db9987ccbb93195dcf74285df2d69b5e10b4958216ac69d6a"
+  },
+  "stop_anchored": {
+    "swatches": {
+      "canvas": [
+        245,
+        247,
+        252
+      ],
+      "warning": [
+        254,
+        247,
+        229
+      ],
+      "primary": [
+        25,
+        65,
+        65
+      ]
+    },
+    "height": 1024,
+    "width": 1536,
+    "sha256": "5ecb2b74d50df91820612f9e3818fcce0af7d8120febee8b45bd87b12b189027",
+    "rgb_distance_by_role": {
+      "canvas": 3.0,
+      "primary": 7.35,
+      "warning": 3.0
+    },
+    "mean_rgb_distance": 4.45,
+    "warning_width_pct_error": 0.01
+  },
+  "stop_control": {
+    "swatches": {
+      "canvas": [
+        240,
+        244,
+        249
+      ],
+      "warning": [
+        254,
+        243,
+        226
+      ],
+      "primary": [
+        3,
+        113,
+        117
+      ]
+    },
+    "height": 1024,
+    "width": 1536,
+    "sha256": "258abe0071a640d2d8e40b54cdefb7756fc0470d5ac13496156590c2d16aae4e",
+    "rgb_distance_by_role": {
+      "canvas": 8.12,
+      "primary": 80.36,
+      "warning": 7.87
+    },
+    "mean_rgb_distance": 32.12,
+    "warning_width_pct_error": 4.09
+  },
+  "revision_anchored": {
+    "swatches": {
+      "canvas": [
+        242,
+        245,
+        250
+      ],
+      "warning": [
+        254,
+        248,
+        230
+      ],
+      "primary": [
+        22,
+        61,
+        60
+      ]
+    },
+    "height": 1024,
+    "width": 1536,
+    "sha256": "bbea1ff81a3207422ec7109c99ffbedb09edc6f3de8a01f5e36fa1aa536671eb",
+    "rgb_distance_by_role": {
+      "canvas": 5.83,
+      "primary": 1.41,
+      "warning": 1.73
+    },
+    "mean_rgb_distance": 2.99,
+    "warning_width_pct_error": 0.08
+  },
+  "revision_control": {
+    "swatches": {
+      "canvas": [
+        243,
+        245,
+        250
+      ],
+      "warning": [
+        254,
+        244,
+        229
+      ],
+      "primary": [
+        1,
+        108,
+        116
+      ]
+    },
+    "height": 1024,
+    "width": 1536,
+    "sha256": "92ebb01789191f6e597940540e47bfd6ad08d8acf781a46de5f973401e08fe52",
+    "rgb_distance_by_role": {
+      "canvas": 5.0,
+      "primary": 76.97,
+      "warning": 5.48
+    },
+    "mean_rgb_distance": 29.15,
+    "warning_width_pct_error": 4.09
+  },
+  "approved_plate": {
+    "swatches": {
+      "warning": [
+        255,
+        249,
+        231
+      ],
+      "primary": [
+        23,
+        60,
+        60
+      ]
+    },
+    "height": 168,
+    "width": 1060,
+    "sha256": "15365b7bc2b80de966b37aba96e3d047707e13453dd1d4f50148a36b78891fc9"
+  },
+  "extracted_concept": {
+    "swatches": {
+      "warning": [
+        254,
+        249,
+        233
+      ],
+      "primary": [
+        24,
+        62,
+        61
+      ]
+    },
+    "height": 724,
+    "width": 2172,
+    "sha256": "791758858bd8acd503ba3ddfd772c778dcec5e4904395f4e94eedf063113fd4e",
+    "rgb_distance_by_role": {
+      "primary": 2.45,
+      "warning": 2.24
+    },
+    "mean_rgb_distance": 2.35,
+    "warning_width_pct_error": 0.0
+  },
+  "revision_neutral": {
+    "swatches": {
+      "canvas": [
+        243,
+        245,
+        250
+      ],
+      "warning": [
+        254,
+        247,
+        229
+      ],
+      "primary": [
+        2,
+        61,
+        55
+      ]
+    },
+    "height": 1024,
+    "width": 1536,
+    "sha256": "e1a2a7c5f7a016ea6b3fa7b2ee9edac672127fe47142c8cdbf83a6e63e58eb48",
+    "rgb_distance_by_role": {
+      "canvas": 5.0,
+      "primary": 21.61,
+      "warning": 3.0
+    },
+    "mean_rgb_distance": 9.87,
+    "warning_width_pct_error": 0.18
+  }
+}

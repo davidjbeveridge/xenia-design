@@ -1,0 +1,72 @@
+{
+  "1200": {
+    "actual_viewport": 1200,
+    "same_role_checks": 30,
+    "same_role_mismatches": {},
+    "negative_control_mismatches": {
+      "panel.backgroundColor": [
+        "rgb(255, 249, 231)",
+        "rgb(238, 238, 254)"
+      ],
+      "panel.borderTopColor": [
+        "rgb(224, 195, 106)",
+        "rgb(145, 145, 211)"
+      ],
+      "panel.borderRadius": [
+        "12px",
+        "24px"
+      ],
+      "action.backgroundColor": [
+        "rgb(23, 60, 60)",
+        "rgb(101, 75, 186)"
+      ]
+    },
+    "cross_role_shared_tokens": {
+      "borderRadius": true,
+      "paddingTop": true,
+      "paddingLeft": true,
+      "fontFamily": true,
+      "borderTopWidth": true
+    },
+    "cross_role_distinct_semantic_fill": true,
+    "aligned_panel_bounds": true,
+    "copy_preserved": true,
+    "event_target_present": true,
+    "comp_overflow": false
+  },
+  "500": {
+    "actual_viewport": 500,
+    "same_role_checks": 30,
+    "same_role_mismatches": {},
+    "negative_control_mismatches": {
+      "panel.backgroundColor": [
+        "rgb(255, 249, 231)",
+        "rgb(238, 238, 254)"
+      ],
+      "panel.borderTopColor": [
+        "rgb(224, 195, 106)",
+        "rgb(145, 145, 211)"
+      ],
+      "panel.borderRadius": [
+        "12px",
+        "24px"
+      ],
+      "action.backgroundColor": [
+        "rgb(23, 60, 60)",
+        "rgb(101, 75, 186)"
+      ]
+    },
+    "cross_role_shared_tokens": {
+      "borderRadius": true,
+      "paddingTop": true,
+      "paddingLeft": true,
+      "fontFamily": true,
+      "borderTopWidth": true
+    },
+    "cross_role_distinct_semantic_fill": true,
+    "aligned_panel_bounds": true,
+    "copy_preserved": true,
+    "event_target_present": true,
+    "comp_overflow": false
+  }
+}
