@@ -1,0 +1,168 @@
+{
+  "approved": {
+    "file": "../demo/review-a.png",
+    "points": {
+      "canvas": [
+        35,
+        195
+      ],
+      "warning": [
+        940,
+        341
+      ],
+      "primary": [
+        100,
+        366
+      ]
+    },
+    "warning_bounds": [
+      70,
+      1130
+    ]
+  },
+  "stop_anchored": {
+    "file": "stop-anchored.png",
+    "points": {
+      "canvas": [
+        35,
+        240
+      ],
+      "warning": [
+        1250,
+        455
+      ],
+      "primary": [
+        130,
+        477
+      ]
+    },
+    "reference": "approved",
+    "warning_bounds": [
+      90,
+      1447
+    ]
+  },
+  "stop_control": {
+    "file": "stop-control.png",
+    "points": {
+      "canvas": [
+        35,
+        240
+      ],
+      "warning": [
+        1120,
+        650
+      ],
+      "primary": [
+        1246,
+        584
+      ]
+    },
+    "reference": "approved",
+    "warning_bounds": [
+      122,
+      1416
+    ]
+  },
+  "revision_anchored": {
+    "file": "revision-anchored.png",
+    "points": {
+      "canvas": [
+        35,
+        240
+      ],
+      "warning": [
+        1250,
+        625
+      ],
+      "primary": [
+        130,
+        611
+      ]
+    },
+    "reference": "approved",
+    "warning_bounds": [
+      89,
+      1447
+    ]
+  },
+  "revision_control": {
+    "file": "revision-control.png",
+    "points": {
+      "canvas": [
+        35,
+        240
+      ],
+      "warning": [
+        1250,
+        590
+      ],
+      "primary": [
+        1215,
+        713
+      ]
+    },
+    "reference": "approved",
+    "warning_bounds": [
+      122,
+      1416
+    ]
+  },
+  "approved_plate": {
+    "file": "../demo/status-plate.png",
+    "points": {
+      "warning": [
+        780,
+        114
+      ],
+      "primary": [
+        30,
+        132
+      ]
+    },
+    "warning_bounds": [
+      0,
+      1060
+    ]
+  },
+  "extracted_concept": {
+    "file": "status-concept.png",
+    "points": {
+      "warning": [
+        1570,
+        430
+      ],
+      "primary": [
+        65,
+        462
+      ]
+    },
+    "reference": "approved_plate",
+    "warning_bounds": [
+      0,
+      2172
+    ]
+  },
+  "revision_neutral": {
+    "file": "revision-neutral.png",
+    "points": {
+      "canvas": [
+        35,
+        240
+      ],
+      "warning": [
+        1250,
+        610
+      ],
+      "primary": [
+        130,
+        606
+      ]
+    },
+    "reference": "approved",
+    "warning_bounds": [
+      92,
+      1446
+    ]
+  }
+}

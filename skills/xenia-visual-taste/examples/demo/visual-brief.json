@@ -1,0 +1,7 @@
+{
+  "project": "Synthetic Paper Workbench",
+  "screens": [
+    {"id":"paper-stop", "task":"Decide whether the Paper scheduler has stopped", "states":["stop awaiting workstation"], "components":["Paper mode label","scheduler status","open positions status","remote stop acknowledgement"]},
+    {"id":"revision-review", "task":"Decide whether to promote a strategy revision", "states":["candidate exceeds risk limit"], "components":["Paper mode label","risk limit","revision comparison","review controls"]}
+  ]
+}

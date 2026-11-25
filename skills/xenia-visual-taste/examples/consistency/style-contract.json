@@ -1,0 +1,53 @@
+{
+  "schema": "xenia-style-contract-v1",
+  "revision": "fieldbook-v1",
+  "product": "Synthetic Paper Workbench",
+  "status": "approved",
+  "rules": [
+    {
+      "id": "warning",
+      "selector": ".warning",
+      "properties": {
+        "background-color": "#fff9e7",
+        "border-top-color": "#e0c36a",
+        "border-top-width": "1px",
+        "border-top-style": "solid",
+        "border-top-left-radius": "12px",
+        "padding-left": "22px",
+        "box-shadow": "none",
+        "font-family": "system-ui, sans-serif",
+        "font-size": "15px"
+      }
+    },
+    {
+      "id": "action",
+      "selector": ".action",
+      "properties": {
+        "color": "#ffffff",
+        "background-color": "#173c3c",
+        "border-top-left-radius": "7px",
+        "font-weight": "620",
+        "font-size": "15px"
+      }
+    },
+    {
+      "id": "badge",
+      "selector": ".badge",
+      "properties": {
+        "background-color": "#f5dda0",
+        "color": "#503807",
+        "font-size": "13px"
+      }
+    },
+    {
+      "id": "events",
+      "selector": "#events",
+      "properties": {
+        "background-color": "#fff",
+        "border-top-color": "#dce1e6",
+        "border-top-left-radius": "12px",
+        "padding-left": "22px"
+      }
+    }
+  ]
+}
