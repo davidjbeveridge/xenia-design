@@ -1,0 +1,87 @@
+{
+  "schema": "xenia-visual-pack-v1",
+  "revision": "synthetic-paper-v1",
+  "product": "Synthetic Paper Workbench",
+  "product_class": "dense Paper trading workstation",
+  "tokens": {
+    "type": "system sans; tabular numerals for figures",
+    "density": "compact, readable rows",
+    "surface": "light cool gray workspace, white panels, thin cool gray rules",
+    "status": "labeled semantic color; never color alone",
+    "action": "deep teal primary action, labeled amber warning, dark ink"
+  },
+  "locks": [
+    "Persistent Paper environment marker",
+    "No execution implied until acknowledged",
+    "Numeric figures and labels must match source content",
+    "One shared navigation and type hierarchy"
+  ],
+  "viewports": {
+    "desktop": [
+      1200,
+      800
+    ]
+  },
+  "references": [
+    {
+      "id": "stop-current",
+      "image": "stop-b.png",
+      "role": "source",
+      "viewport": "desktop",
+      "rights": "owned",
+      "sha256": "b3e72e214f42b5e2989cd887c815d569b3608ddae18fad0b6b5e760d3776e9a0"
+    },
+    {
+      "id": "revision-current",
+      "image": "review-b.png",
+      "role": "source",
+      "viewport": "desktop",
+      "rights": "owned",
+      "sha256": "61cbea5a5ea2c61be38dd674856efe81cf4138794576f9fb8b713b70b77e5b66"
+    },
+    {
+      "id": "shell-a",
+      "image": "review-a.png",
+      "role": "shell",
+      "viewport": "desktop",
+      "rights": "owned",
+      "sha256": "999e2703407d417db9987ccbb93195dcf74285df2d69b5e10b4958216ac69d6a"
+    },
+    {
+      "id": "status-pattern-a",
+      "image": "status-plate.png",
+      "role": "components",
+      "viewport": "desktop",
+      "rights": "owned",
+      "sha256": "15365b7bc2b80de966b37aba96e3d047707e13453dd1d4f50148a36b78891fc9"
+    }
+  ],
+  "approved_references": [
+    "shell-a",
+    "status-pattern-a"
+  ],
+  "targets": [
+    {
+      "screen": "paper-stop",
+      "state": "stop awaiting workstation",
+      "viewport": "desktop",
+      "source": "stop-current",
+      "shell": "shell-a",
+      "parts": [
+        "status-pattern-a"
+      ],
+      "vary": "Group pending status, receipt and last check-in; make it clear what is pending without changing any state or values."
+    },
+    {
+      "screen": "revision-review",
+      "state": "candidate exceeds risk limit",
+      "viewport": "desktop",
+      "source": "revision-current",
+      "shell": "shell-a",
+      "parts": [
+        "status-pattern-a"
+      ],
+      "vary": "Make the 8.0% limit, 9.4% candidate and 5.1% current evidence easy to compare; do not alter controls."
+    }
+  ]
+}

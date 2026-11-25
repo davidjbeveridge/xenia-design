@@ -47,3 +47,29 @@ Evidence includes `design_system_revision` and `renders[]`; each row has
 `rendered` counts), relative `image`, and covered `components`. The command
 lists every missing state or component, fails on gaps, and rejects mixed system
 revisions. A generated concept cannot clear this gate.
+
+## Visual design system and offline generation plans
+
+Use one approved visual pack (actual shell and component images, plus exact tokens)
+for all sibling screens and states. The [visual-system workflow](references/visual-system.md)
+covers visual anchors, repeatable edits, design-to-code, and a controlled consistency test.
+
+```bash
+python3 scripts/visual_pack.py examples/demo/visual-pack.json examples/demo/visual-brief.json > /tmp/anchored.json
+python3 scripts/visual_pack.py examples/demo/visual-pack.json examples/demo/visual-brief.json --condition source-only > /tmp/source-only.json
+```
+
+Plans identify the source and approved visual references in upload order, lock
+their hashes, and report missing inputs for each state and viewport. They do not
+call a provider or count as rendered implementation. Resolve image paths against
+the pack directory; no remote upload without authorization. Render shared
+components in code and use the existing coverage command to audit implementation.
+
+Optional preference baseline (frozen embeddings computed separately, no chatbot fine-tuning):
+
+```bash
+python3 scripts/preference_head.py train labeled-embeddings.jsonl --encoder exact-encoder-revision --product-class YOUR_CLASS > /tmp/taste-head.json
+python3 scripts/preference_head.py predict /tmp/taste-head.json heldout-embeddings.jsonl --margin 0.1
+```
+
+The margin above is illustrative; select it on validation, not held-out labels.
