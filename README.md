@@ -105,7 +105,7 @@ $xenia Fix the AI UI smells in this interface without changing behavior.
 $xenia-ui-smell-repair Audit and repair unnecessary decoration and misleading copy.
 ```
 
-[UI Smell Repair](skills/xenia-ui-smell-repair/SKILL.md) combines source signals, rendered inspection, and targeted repairs. It preserves useful states, accessibility, and intentional identity rather than enforcing a universal minimalist aesthetic.
+[UI Smell Repair](skills/xenia-ui-smell-repair/SKILL.md) requires contextual semantic review and visual inspection of actual screenshots, uses source signals as supplemental leads, and implements targeted repairs. It preserves useful states, accessibility, and intentional identity rather than enforcing a universal minimalist aesthetic.
 
 ## Bring the tools you already use
 

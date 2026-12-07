@@ -51,7 +51,7 @@ Design continuity, rest, interruption, reversal, loading, and fallback states. D
 
 ## 3. Deliver
 
-Run structural/ornamental `xenia-subtraction`, contextual `xenia-ai-tell-audit`, and `xenia-copy-polish`. On interfaces, apply `xenia-ui-smell-repair` to confirmed findings in the same pass; reuse scans, copy work and rendered evidence rather than duplicating them. Discover and apply installed writing skills and project voice guidance. Remove unnecessary words, not useful meaning or personality. Rebalance after deletion and re-render after copy changes.
+Run structural/ornamental `xenia-subtraction`, contextual `xenia-ai-tell-audit`, and `xenia-copy-polish`. On interfaces, apply `xenia-ui-smell-repair` in the same pass, requiring both contextual semantic review and actual screenshot inspection with vision to discover findings independently of scanner hits; reuse scans, copy work and fresh rendered evidence rather than duplicating them. Discover and apply installed writing skills and project voice guidance. Remove unnecessary words, not useful meaning or personality. Rebalance after deletion and re-render after copy changes.
 
 Polish each component, page, frame, or panel and their relationships. Check required breakpoints and widths between them, actual output dimensions, content extremes, relevant states, and real media playback/listening. Choose list/grid/diagram/imagery deliberately. Preserve purposeful richness rather than flattening the direction into a generic template.
 

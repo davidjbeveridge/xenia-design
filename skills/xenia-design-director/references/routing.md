@@ -28,4 +28,4 @@ Recompute all protected checks after every candidate, including brand-restoratio
 
 ## UI smell repair
 
-Route requests to remove AI slop, fix generic UI conventions or repair unmotivated decoration to [xenia-ui-smell-repair](../../xenia-ui-smell-repair/SKILL.md). Use the focused-fix route for authorized edits and critique-only for audit requests. Reuse the AI-tell scan and proof; do not reopen identity or run separate discovery. Confirm actual user-facing defects before editing, preserve functional and intentional patterns, and stop after scoped verification.
+Route requests to remove AI slop, fix generic UI conventions or repair unmotivated decoration to [xenia-ui-smell-repair](../../xenia-ui-smell-repair/SKILL.md). Use the focused-fix route for authorized edits and critique-only for audit requests. Reuse the AI-tell scan and proof; do not reopen identity or run separate discovery. Require both semantic review of actual content/structure/state and visual inspection of actual screenshots, with source scanning supplemental. Confirm actual user-facing defects before editing, preserve functional and intentional patterns, and stop after scoped verification.
