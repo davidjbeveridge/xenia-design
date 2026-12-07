@@ -60,7 +60,7 @@ For repository-scoped installation, Claude Code, upgrades and optional dependenc
 
 ## One invocation. A whole studio.
 
-The suite contains 24 namespaced skills plus the `xenia` entry point. Specialists are also directly callable.
+The suite contains 25 namespaced skills plus the `xenia` entry point. Specialists are also directly callable.
 
 | When you need… | Start here |
 |---|---|
@@ -72,7 +72,7 @@ The suite contains 24 namespaced skills plus the `xenia` entry point. Specialist
 | Real experiments and preserved variants | `xenia-experience-lab` |
 | An executable design contract | `xenia-brief-forge` |
 | Images, motion or music | `xenia-media-router` and the enrichment skills |
-| A sharper, more deliberate finish | `xenia-critic-loop`, `xenia-subtraction`, `xenia-ai-tell-audit`, `xenia-copy-polish` |
+| A sharper, more deliberate finish | `xenia-critic-loop`, `xenia-subtraction`, `xenia-ai-tell-audit`, `xenia-ui-smell-repair`, `xenia-copy-polish` |
 | Rendered evidence and a handoff decision | `xenia-web-proof`, `xenia-production-gate` |
 
 The director scales the process to the task. A small fix stays small. A flagship experience gets room to explore.
@@ -97,6 +97,15 @@ $xenia-make-it-pop Make this title sequence much more arresting.
 Scope stays independent of intensity. Explicit identity constraints, "a little", "no motion", and "show options first" still apply. Print, imagery, presentations, audiovisual work, and focused components are not forced into website conventions. The director recognizes the phrase in design-feedback context; the specialist remains explicitly callable rather than enabling all leaf skills implicitly.
 
 See [evaluation scenarios](skills/xenia-make-it-pop/references/acceptance.md) for the before/after review cases. Structural checks verify packaging and instructions; actual creative success requires inspecting the result.
+
+## Repair UI smells
+
+```text
+$xenia Fix the AI UI smells in this interface without changing behavior.
+$xenia-ui-smell-repair Audit and repair unnecessary decoration and misleading copy.
+```
+
+[UI Smell Repair](skills/xenia-ui-smell-repair/SKILL.md) combines source signals, rendered inspection, and targeted repairs. It preserves useful states, accessibility, and intentional identity rather than enforcing a universal minimalist aesthetic.
 
 ## Bring the tools you already use
 

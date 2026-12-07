@@ -21,6 +21,8 @@ Select **Studio** for collaborative discovery, reviews, and 'show options first'
 
 For "make it pop", "more wow", or comparable requests for greater impact on existing work, read [Make It Pop](../xenia-make-it-pop/SKILL.md) before choosing a treatment. Diagnose reimagine/recompose/amplify, establish attention targets, and explore beyond ordinary polish without expanding scope or overriding protected identity. Reuse this run and the selected collaboration mode; do not repeat the discovery pipeline.
 
+For requests to remove generic AI styling, fix UI smells, or clean up gratuitous UI conventions, route directly to [UI Smell Repair](../xenia-ui-smell-repair/SKILL.md). Keep audit-only requests read-only; execute authorized focused repairs without reopening discovery or identity.
+
 ## Initialize once
 
 Use `scripts/runbook.py init` with the actual task axes, `--mode`, repeatable `--medium`, and `--delivery-stage concept|prototype|production`. Existing CLI flags and legacy records remain supported. Keep task evidence in the run record's `workflow`; approved durable facts stay in the existing project contract. Load only the stage's relevant specialists. Read [the workflow](references/workflow.md), [medium adaptations](references/medium-adapters.md), and [handoff contract](references/run-contract.md) as needed.
@@ -49,7 +51,7 @@ Design continuity, rest, interruption, reversal, loading, and fallback states. D
 
 ## 3. Deliver
 
-Run structural/ornamental `xenia-subtraction`, contextual `xenia-ai-tell-audit`, and `xenia-copy-polish`. Discover and apply installed writing skills and project voice guidance. Remove unnecessary words, not useful meaning or personality. Rebalance after deletion and re-render after copy changes.
+Run structural/ornamental `xenia-subtraction`, contextual `xenia-ai-tell-audit`, and `xenia-copy-polish`. On interfaces, apply `xenia-ui-smell-repair` to confirmed findings in the same pass; reuse scans, copy work and rendered evidence rather than duplicating them. Discover and apply installed writing skills and project voice guidance. Remove unnecessary words, not useful meaning or personality. Rebalance after deletion and re-render after copy changes.
 
 Polish each component, page, frame, or panel and their relationships. Check required breakpoints and widths between them, actual output dimensions, content extremes, relevant states, and real media playback/listening. Choose list/grid/diagram/imagery deliberately. Preserve purposeful richness rather than flattening the direction into a generic template.
 
