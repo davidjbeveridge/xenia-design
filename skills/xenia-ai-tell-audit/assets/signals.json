@@ -1,7 +1,38 @@
 {
   "version": 1,
-  "source_extensions": [".css", ".scss", ".sass", ".less", ".html", ".htm", ".js", ".jsx", ".mjs", ".cjs", ".ts", ".tsx", ".vue", ".svelte", ".astro", ".mdx"],
-  "exclude_directories": [".git", ".hg", ".svn", "node_modules", "dist", "build", "coverage", ".next", ".nuxt", ".svelte-kit", ".output", "vendor", "target"],
+  "source_extensions": [
+    ".css",
+    ".scss",
+    ".sass",
+    ".less",
+    ".html",
+    ".htm",
+    ".js",
+    ".jsx",
+    ".mjs",
+    ".cjs",
+    ".ts",
+    ".tsx",
+    ".vue",
+    ".svelte",
+    ".astro",
+    ".mdx"
+  ],
+  "exclude_directories": [
+    ".git",
+    ".hg",
+    ".svn",
+    "node_modules",
+    "dist",
+    "build",
+    "coverage",
+    ".next",
+    ".nuxt",
+    ".svelte-kit",
+    ".output",
+    "vendor",
+    "target"
+  ],
   "signals": [
     {
       "id": "gradient-declaration",
@@ -100,27 +131,99 @@
       "severity": "low",
       "description": "Generic CTA; inspect whether it tells the user what will happen.",
       "pattern": ">\\s*(?:Get started|Learn more|Explore more|Discover more|Try now)\\s*<"
+    },
+    {
+      "id": "ui-smell-eyebrow",
+      "category": "decoration",
+      "severity": "low",
+      "description": "Candidate ornamental pre-heading or tactical label; confirm visible context.",
+      "pattern": "\\b(?:eyebrow|overline|kicker|section[-_]index|tactical[-_]label)\\b|>\\s*(?:\\d{2}\\s*(?:—|//)|//\\s*[A-Z])"
+    },
+    {
+      "id": "ui-smell-implementation-copy",
+      "category": "copy",
+      "severity": "low",
+      "description": "Possible implementation detail in visible copy; distinguish legitimate user-facing disclosure.",
+      "pattern": "\\b(?:built with (?:react|vue|hugo|next\\.?js|tailwind)|written (?:in|from) (?:neovim|typescript)|(?:100%\\s+)?client[- ]side (?:webassembly|processing)|real services,? no mocks|processed locally in (?:your|the) browser)\\b"
+    },
+    {
+      "id": "ui-smell-status",
+      "category": "component-anatomy",
+      "severity": "low",
+      "description": "Candidate ornamental status text or state label; check actual runtime state.",
+      "pattern": ">\\s*(?:active|verified|live|synced|system ready|operational)\\s*<|\\b(?:status[-_]dot|pulse[-_]dot|animate-pulse|animate-ping)\\b"
+    },
+    {
+      "id": "ui-smell-default-violet",
+      "category": "surface",
+      "severity": "low",
+      "description": "Common default violet palette candidate; compare brand and usage.",
+      "pattern": "#(?:6366f1|8b5cf6|a855f7)\\b|(?:bg|text|from|via|to|border)-(?:indigo|violet|purple)-(?:400|500|600)\\b"
+    },
+    {
+      "id": "ui-smell-card-structure",
+      "category": "component-anatomy",
+      "severity": "low",
+      "description": "Possible ornamental card anatomy or uniform responsive grid; verify rendered grouping.",
+      "pattern": "\\b(?:card[-_](?:notch|tab|fingernail)|(?:notched|tabbed)[-_]card)\\b|repeat\\s*\\(\\s*auto-(?:fit|fill)\\s*,\\s*minmax\\s*\\("
+    },
+    {
+      "id": "ui-smell-emoji",
+      "category": "decoration",
+      "severity": "low",
+      "description": "Emoji in source; confirm whether it is unnecessary interface ornament rather than content.",
+      "pattern": "[🚀✨💡🔥🎉⚡🎯]"
+    },
+    {
+      "id": "ui-smell-slogan",
+      "category": "copy",
+      "severity": "low",
+      "description": "Candidate empty promotional framing or repetitive slogan; check concrete product meaning.",
+      "pattern": "\\b(?:it's not just|it’s not just|more than just|your command center|unleash today's potential|experience the power of|your pace[.!]\\s*your progress)\\b"
+    },
+    {
+      "id": "ui-smell-countertrend",
+      "category": "surface",
+      "severity": "low",
+      "description": "Candidate editorial/earthy styling; only meaningful as a contextual cluster.",
+      "pattern": "#fbf9f5\\b|\\b(?:Fraunces|Playfair(?: Display)?|Cormorant(?: Garamond)?|JetBrains Mono|terracotta|oatmeal)\\b"
     }
   ],
   "cluster_rules": [
     {
       "id": "synthetic-saas-surface",
       "description": "Gradient/glass/glow/full-radius styling appears together.",
-      "requires_any": ["gradient-declaration", "backdrop-blur", "glow-shadow", "extreme-radius"],
+      "requires_any": [
+        "gradient-declaration",
+        "backdrop-blur",
+        "glow-shadow",
+        "extreme-radius"
+      ],
       "minimum_distinct": 3,
       "severity": "high"
     },
     {
       "id": "ambient-decoration-stack",
       "description": "Persistent motion and decorative sparkles/blobs appear together.",
-      "requires_any": ["sparkle-decoration", "ambient-blob-language", "infinite-animation", "large-blur"],
+      "requires_any": [
+        "sparkle-decoration",
+        "ambient-blob-language",
+        "infinite-animation",
+        "large-blur"
+      ],
       "minimum_distinct": 3,
       "severity": "medium"
     },
     {
       "id": "generic-ai-voice",
       "description": "Multiple families of interchangeable AI-product copy appear together.",
-      "requires_any": ["generic-ai-marketing-copy", "future-now-copy", "vague-quality-copy", "ai-powered-label", "generic-cta"],
+      "requires_any": [
+        "generic-ai-marketing-copy",
+        "future-now-copy",
+        "vague-quality-copy",
+        "ai-powered-label",
+        "generic-cta"
+      ],
       "minimum_distinct": 3,
       "severity": "high"
     }

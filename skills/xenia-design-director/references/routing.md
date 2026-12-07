@@ -25,3 +25,7 @@ A focused fix may explore several ambitious local mechanisms inside its existing
 Record the attention hierarchy and what must survive before refinement. Send those protected strengths to the brief, critic, and subtraction pass. Compare the actual baseline and revision under matching conditions. Repeated "more pop" means reassess the remaining weakness, not automatically add more saturation, scale, or motion.
 
 Recompute all protected checks after every candidate, including brand-restoration passes. Final production verification uses `--require-preservation` and the existing workflow record; the recorded `revision_skill` also enforces preservation automatically. Missing items, stopped motion, changed protected values, stale evidence, and unresolved item-specific inspections fail independently of critique and generic waivers. Do not remove the marker, change the plan, or rebaseline to hide a regression.
+
+## UI smell repair
+
+Route requests to remove AI slop, fix generic UI conventions or repair unmotivated decoration to [xenia-ui-smell-repair](../../xenia-ui-smell-repair/SKILL.md). Use the focused-fix route for authorized edits and critique-only for audit requests. Reuse the AI-tell scan and proof; do not reopen identity or run separate discovery. Require both semantic review of actual content/structure/state and visual inspection of actual screenshots, with source scanning supplemental. Confirm actual user-facing defects before editing, preserve functional and intentional patterns, and stop after scoped verification.

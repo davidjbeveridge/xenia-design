@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xenia UI Smell Repair"
+  short_description: "Detects and fixes unmotivated UI patterns while preserving useful design."
+  default_prompt: "Perform a contextual semantic review and inspect actual screenshots with vision, fix confirmed UI smells, preserve identity and behavior, then verify both meaning and rendered appearance."
+policy:
+  allow_implicit_invocation: false
